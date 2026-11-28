@@ -107,12 +107,12 @@ export default function MuseInfoPage() {
               Claude / Muse については、別のハブで解説しています。
             </p>
             <Link
-              href="/claude-info"
+              href="/claude-code-info"
               onClick={() => playCyberClick()}
               onMouseEnter={() => playCyberHover()}
               className="inline-flex items-center gap-1.5 text-sm font-bold text-violet-700 hover:text-violet-900"
             >
-              Claude情報局へ
+              Claude Code情報局へ
               <ArrowRight size={16} />
             </Link>
           </div>
