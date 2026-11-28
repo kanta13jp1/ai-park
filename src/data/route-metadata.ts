@@ -57,6 +57,11 @@ export const ROUTE_METADATA: Record<string, RouteMetaEntry> = {
     description:
       "Meta のパーソナルAIエージェント Muse の概要・できること・安全とプライバシ・料金プラン・公式リンクFAQ（社内お知らせ等は工事中）",
   },
+  "/codex-info": {
+    title: "Codex 情報局",
+    description:
+      "OpenAI Codex のサーフェス（CLI / IDE / Cloud / アプリ）・最新モデル・AGENTS.md と設定・Skills / MCP・サンドボックスと承認・料金プラン・FAQ（社内お知らせ等は工事中）",
+  },
   "/contact": {
     title: "お問い合わせ・ライセンスFAQ",
     description: "AI推進担当への相談窓口、AI Office Hour 予約メモ作成、アカウント・ライセンスFAQ",

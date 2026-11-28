@@ -32,6 +32,7 @@ export const navigationSections: NavSection[] = [
       { name: "Antigravity情報局", href: "/antigravity-info", icon: "💡", badge: "🚧 工事中" },
       { name: "Claude情報局", href: "/claude-info", icon: "🧡", badge: "🚧 工事中" },
       { name: "Muse情報局", href: "/muse-info", icon: "✨", badge: "🚧 工事中" },
+      { name: "Codex情報局", href: "/codex-info", icon: "🤖", badge: "🚧 工事中" },
       { name: "AWS・クラウド情報局", href: "/aws-info", icon: "☁️", badge: "🚧 工事中" },
       { name: "GCP情報局", href: "/gcp-info", icon: "🌐", badge: "🚧 工事中" },
       { name: "Azure情報局", href: "/azure-info", icon: "🔷", badge: "🚧 工事中" },
