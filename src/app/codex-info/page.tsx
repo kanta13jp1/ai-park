@@ -131,12 +131,12 @@ export default function CodexInfoPage() {
               Claude / Muse、Meta の Muse については、それぞれ別のハブで解説しています。
             </p>
             <Link
-              href="/claude-info"
+              href="/claude-code-info"
               onClick={() => playCyberClick()}
               onMouseEnter={() => playCyberHover()}
               className="inline-flex items-center gap-1.5 text-sm font-bold text-teal-700 hover:text-teal-900"
             >
-              Claude情報局へ
+              Claude Code情報局へ
               <ArrowRight size={16} />
             </Link>
             <Link
@@ -350,18 +350,18 @@ export default function CodexInfoPage() {
               </div>
               <div className="grid gap-4 md:grid-cols-2">
                 <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
-                  <h3 className="font-bold text-gray-900">Claude情報局（Anthropic）</h3>
+                  <h3 className="font-bold text-gray-900">Claude Code情報局（Anthropic）</h3>
                   <p className="mt-2 text-sm leading-6 text-gray-600">
-                    Anthropic の Claude / Muse の製品全体像・最新モデル比較・機能解説・実務実行例を公式仕様ベースで整理した情報局です。
+                    Anthropic のコーディングエージェント Claude Code の導入・サーフェス・機能解説・実務実行例・料金プランを公式仕様ベースで整理した情報局です。
                   </p>
                   <Link
-                    href="/claude-info"
+                    href="/claude-code-info"
                     onClick={() => playCyberClick()}
                     onMouseEnter={() => playCyberHover()}
                     className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-teal-700 hover:text-teal-900"
                   >
                     <BookOpen className="h-4 w-4" aria-hidden="true" />
-                    Claude情報局を見る
+                    Claude Code情報局を見る
                   </Link>
                 </div>
                 <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
