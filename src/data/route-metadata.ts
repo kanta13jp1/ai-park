@@ -47,10 +47,10 @@ export const ROUTE_METADATA: Record<string, RouteMetaEntry> = {
     title: "AI Park カレンダー",
     description: "社内AI勉強会やイベント予定の共有カレンダー（社内Googleアカウントで表示）",
   },
-  "/claude-info": {
-    title: "Claude 情報局",
+  "/claude-code-info": {
+    title: "Claude Code 情報局",
     description:
-      "Anthropic Claude の製品全体像・最新モデル比較・Muse 機能解説・実務実行例・リファレンスFAQ（社内お知らせ等は工事中）",
+      "Anthropic のコーディングエージェント Claude Code の導入・サーフェス（CLI / IDE / デスクトップ / Web）・CLAUDE.md と設定・サブエージェント / Skills / Hooks / MCP・権限モード・料金プラン・FAQ（社内お知らせ等は工事中）",
   },
   "/muse-info": {
     title: "Muse 情報局",

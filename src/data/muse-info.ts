@@ -10,7 +10,7 @@
 //   ※ 上記2ページは自動取得（HTTP GET）で 400 を返すため、本サイトのリンク集には含めず出典としてのみ明記する。
 // ※ 架空の社内制度・数値・事例は記載せず、公式発表で確認できる内容のみを掲載しています。
 // ※ 本ページの Muse は Meta のパーソナルAIエージェント Muse であり、
-//    Anthropic の Claude / Muse（/claude-info）とは別製品です。
+//    Anthropic の Claude / Muse（/claude-code-info）とは別製品です。
 
 export const MUSE_NEWSROOM_URL =
   "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/";
