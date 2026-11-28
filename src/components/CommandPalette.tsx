@@ -221,11 +221,11 @@ const paletteItems: PaletteItem[] = [
     icon: Sparkles,
   },
   {
-    id: "claude-info",
-    title: "Claude情報局",
+    id: "claude-code-info",
+    title: "Claude Code情報局",
     category: "ツール & ガイド",
-    href: "/claude-info",
-    description: "Claude 製品全体像・最新モデル比較・Muse 機能解説・実務実行例・FAQ（社内お知らせ等は工事中）",
+    href: "/claude-code-info",
+    description: "Anthropic Claude Code の導入・CLAUDE.md と設定・サブエージェント / Skills / MCP・権限モード・実務実行例・FAQ（社内お知らせ等は工事中）",
     icon: Sparkles,
   },
   {

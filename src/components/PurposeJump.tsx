@@ -49,7 +49,7 @@ const jumpSections: JumpSection[] = [
       { name: "教育用コンテンツ", href: "/learning", desc: "初級編チートシート・Academy への案内" },
       { name: "AI活用インタビュー", href: "/interviews", desc: "社内のAI活用事例の取材記事（取材の立候補を受付中）", badge: "📋 準備中" },
       { name: "Antigravity情報局", href: "/antigravity-info", desc: "機能解説・Agent Swarms (/swarm) 並列運用・実務の実行例・FAQ", badge: "🚧 工事中" },
-      { name: "Claude情報局", href: "/claude-info", desc: "製品全体像・最新モデル比較・Muse 機能解説・実務の実行例・FAQ", badge: "🚧 工事中" },
+      { name: "Claude Code情報局", href: "/claude-code-info", desc: "Anthropic Claude Code の導入・コマンド・CLAUDE.md・Skills / MCP・権限モード・実務の実行例・FAQ", badge: "🚧 工事中" },
       { name: "Muse情報局", href: "/muse-info", desc: "Meta のパーソナルAIエージェント Muse の概要・できること・安全・料金プラン・FAQ", badge: "🚧 工事中" },
       { name: "Codex情報局", href: "/codex-info", desc: "OpenAI Codex のサーフェス・最新モデル・AGENTS.md と設定・Skills / MCP・FAQ", badge: "🚧 工事中" },
       { name: "AWS・クラウド情報局", href: "/aws-info", desc: "CLF-C02・AIF-C01・SAA-C03・DVA-C03・SOA-C03・SAP-C03（全6資格）統合学習ハブ・比較表・練習クイズ（社内利用ルール等は準備中）", badge: "🚧 工事中" },
