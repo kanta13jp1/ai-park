@@ -332,6 +332,18 @@ export const featureStatusMaster: FeatureStatusItem[] = [
     releaseCondition: "社内向けのお知らせ・よくある質問の作成",
   },
   {
+    id: "muse-info",
+    name: "Muse情報局",
+    href: "/muse-info",
+    isVerified: false,
+    status: "in_development",
+    evidence: "",
+    currentBadge: "🚧 工事中",
+    disclaimer: "【一部工事中】Meta Muse の公式発表に基づく概要・できること・安全とプライバシ・FAQ を掲載中。社内向けのお知らせ・社内固有のFAQは準備中です。",
+    releaseDate: "未定",
+    releaseCondition: "社内向けのお知らせ・よくある質問の作成",
+  },
+  {
     id: "mcp-hub",
     name: "MCP 外部ツール連携",
     href: "/mcp-hub",
