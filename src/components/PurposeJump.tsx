@@ -51,6 +51,7 @@ const jumpSections: JumpSection[] = [
       { name: "Antigravity情報局", href: "/antigravity-info", desc: "機能解説・Agent Swarms (/swarm) 並列運用・実務の実行例・FAQ", badge: "🚧 工事中" },
       { name: "Claude情報局", href: "/claude-info", desc: "製品全体像・最新モデル比較・Muse 機能解説・実務の実行例・FAQ", badge: "🚧 工事中" },
       { name: "Muse情報局", href: "/muse-info", desc: "Meta のパーソナルAIエージェント Muse の概要・できること・安全・料金プラン・FAQ", badge: "🚧 工事中" },
+      { name: "Codex情報局", href: "/codex-info", desc: "OpenAI Codex のサーフェス・最新モデル・AGENTS.md と設定・Skills / MCP・FAQ", badge: "🚧 工事中" },
       { name: "AWS・クラウド情報局", href: "/aws-info", desc: "CLF-C02・AIF-C01・SAA-C03・DVA-C03・SOA-C03・SAP-C03（全6資格）統合学習ハブ・比較表・練習クイズ（社内利用ルール等は準備中）", badge: "🚧 工事中" },
       { name: "GCP・Google Cloud情報局", href: "/gcp-info", desc: "CDL・GAIL・ACE・ADP・PCA・PDE・PMLE・PCSE・PCDE・PCD・PCNE（全11資格）統合学習ハブ（社内利用ルール等は準備中）", badge: "🚧 工事中" },
       { name: "Azure・Microsoft Azure情報局", href: "/azure-info", desc: "AZ-900・AI-900・DP-900・SC-900・AZ-104・AI-103・AI-200・AZ-305（全8資格）統合学習ハブ", badge: "🚧 工事中" },

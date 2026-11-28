@@ -237,6 +237,14 @@ const paletteItems: PaletteItem[] = [
     icon: Sparkles,
   },
   {
+    id: "codex-info",
+    title: "Codex情報局",
+    category: "ツール & ガイド",
+    href: "/codex-info",
+    description: "OpenAI Codex のサーフェス・最新モデル・AGENTS.md と設定・Skills / MCP・料金プラン・FAQ（社内お知らせ等は工事中）",
+    icon: Sparkles,
+  },
+  {
     id: "safety-checker",
     title: "社内AI入力 セルフチェック診断ツール",
     category: "ガバナンス & サポート",
