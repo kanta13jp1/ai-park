@@ -99,6 +99,18 @@ export default function HowToPage() {
       highlights: "Meta 公式発表に基づく Muse の概要・機能・安全/プライバシ解説ハブ（社内お知らせ等は準備中）",
     },
     {
+      id: "codex-info",
+      title: "Codex情報局",
+      desc: "OpenAI Codex のサーフェス・最新モデル・AGENTS.md と設定・Skills / MCP の機能解説・実務の実行例はこちら！",
+      icon: <Sparkles className="text-teal-600" size={32} />,
+      iconBg: "bg-teal-50 border-teal-100",
+      href: "/codex-info",
+      badge: "🚧 工事中",
+      badgeColor: "bg-teal-100 text-teal-700",
+      tags: ["Codex", "OpenAI", "AGENTS.md", "MCP"],
+      highlights: "OpenAI 公式ドキュメントに基づく Codex のサーフェス・モデル・機能解説ハブ（社内お知らせ等は準備中）",
+    },
+    {
       id: "aws-info",
       title: "AWS・クラウド情報局",
       desc: "CLF-C02・AIF-C01・SAA-C03・DVA-C03・SOA-C03・SAP-C03（AWS認定 全6資格）の要点整理・比較表・模擬試験！",
@@ -501,6 +513,19 @@ export default function HowToPage() {
                   <span className="flex items-center gap-2">
                     <Sparkles size={16} className="text-violet-300" />
                     Muse情報局
+                  </span>
+                  <ChevronRight size={14} className="text-slate-400 group-hover/q:text-white group-hover/q:translate-x-0.5 transition-transform" />
+                </Link>
+
+                <Link
+                  href="/codex-info"
+                  onClick={() => playCyberClick()}
+                  onMouseEnter={() => playCyberHover()}
+                  className="flex items-center justify-between gap-3 px-4 py-3 bg-white/5 hover:bg-white/15 border border-white/10 rounded-2xl text-xs font-bold text-white transition-all group/q active:scale-95 shadow-2xs"
+                >
+                  <span className="flex items-center gap-2">
+                    <Sparkles size={16} className="text-teal-300" />
+                    Codex情報局
                   </span>
                   <ChevronRight size={14} className="text-slate-400 group-hover/q:text-white group-hover/q:translate-x-0.5 transition-transform" />
                 </Link>
