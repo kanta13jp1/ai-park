@@ -70,6 +70,13 @@ const siteSearchIndex: SearchIndexItem[] = [
     keywords: ["情報局", "antigravity", "機能解説", "実行例", "ショートカット", "faq", "skills", "rules", "mcp", "agy", "cli", "subagents", "sandbox", "browser", "テンプレート", "相談", "office hour", "サポート", "swarm", "/swarm", "agent swarms", "並列", "ワークスペース", "共有ボード", "workspace", "share", "branch", "run_workflow", "ワークフロー診断", "youtube", "公式動画", "動画学習", "進捗管理", "mission report", "liftoff", "shorts", "ライブ配信"],
   },
   {
+    title: "Claude情報局",
+    category: "サポート",
+    href: "/claude-info",
+    description: "Claude 製品全体像・最新モデル比較・Muse 機能解説・実務の実行例・コマンド早見表/設定テンプレート・FAQ を掲載中（社内向けお知らせ・社内FAQは工事中）",
+    keywords: ["情報局", "claude", "anthropic", "Muse", "opus", "sonnet", "haiku", "fable", "モデル比較", "機能解説", "実行例", "コマンド", "faq", "claude.md", "サブエージェント", "skills", "mcp", "hooks", "権限", "設定", "テンプレート", "相談", "サポート"],
+  },
+  {
     title: "AWS・クラウド情報局 (全6資格: CLF-C02/AIF-C01/SAA-C03/DVA-C03/SOA-C03/SAP-C03)",
     category: "資格・クラウド",
     href: "/aws-info",
