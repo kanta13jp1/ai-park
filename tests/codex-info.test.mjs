@@ -201,21 +201,21 @@ test("codex-info page enforces WAI-ARIA APG and button hygiene", () => {
     "tabIndex={selected ? 0 : -1}",
     '<caption className="sr-only">',
     "cx-",
-    'href="/claude-info"',
+    'href="/claude-code-info"',
     'href="/muse-info"',
   ]) {
     assert.ok(pageSrc.includes(token), `codex-info/page.tsx missing required token: ${token}`);
   }
 });
 
-test("codex-info is registered in route-metadata SSOT, layout, feature-status, and navigation (claude-info / muse-info coexist)", () => {
+test("codex-info is registered in route-metadata SSOT, layout, feature-status, and navigation (claude-code-info / muse-info coexist)", () => {
   const layoutSrc = fs.readFileSync(path.join(rootDir, "src", "app", "codex-info", "layout.tsx"), "utf8");
   assert.match(layoutSrc, /export const metadata:\s*Metadata\s*=\s*getRouteMetadata\("\/codex-info"\)/);
 
   const metaSrc = fs.readFileSync(path.join(rootDir, "src", "data", "route-metadata.ts"), "utf8");
   assert.ok(metaSrc.includes('"/codex-info"'), "route-metadata.ts missing /codex-info");
   // 既存ハブの登録が残っていること（共存確認）
-  assert.ok(metaSrc.includes('"/claude-info"'), "route-metadata.ts must keep /claude-info");
+  assert.ok(metaSrc.includes('"/claude-code-info"'), "route-metadata.ts must keep /claude-code-info");
   assert.ok(metaSrc.includes('"/muse-info"'), "route-metadata.ts must keep /muse-info");
 
   // 未検証機能として正直に登録されていること（isVerified: false を単一レコード内に限定して検査）
@@ -230,7 +230,7 @@ test("codex-info is registered in route-metadata SSOT, layout, feature-status, a
     /id:\s*"codex-info"[^}]*?currentBadge:\s*"🚧 工事中"/,
     "feature-status.ts must register codex-info with the under-construction badge"
   );
-  assert.match(featureSrc, /id:\s*"claude-info"[^}]*?isVerified:\s*false/, "feature-status.ts must keep claude-info");
+  assert.match(featureSrc, /id:\s*"claude-code-info"[^}]*?isVerified:\s*false/, "feature-status.ts must keep claude-code-info");
   assert.match(featureSrc, /id:\s*"muse-info"[^}]*?isVerified:\s*false/, "feature-status.ts must keep muse-info");
 
   const navSrc = fs.readFileSync(path.join(rootDir, "src", "data", "navigation.ts"), "utf8");
@@ -239,27 +239,27 @@ test("codex-info is registered in route-metadata SSOT, layout, feature-status, a
     /href:\s*"\/codex-info"[^}]*?badge:\s*"🚧 工事中"/,
     "navigation.ts must link /codex-info with the under-construction badge"
   );
-  assert.ok(navSrc.includes('href: "/claude-info"'), "navigation.ts must keep /claude-info");
+  assert.ok(navSrc.includes('href: "/claude-code-info"'), "navigation.ts must keep /claude-code-info");
   assert.ok(navSrc.includes('href: "/muse-info"'), "navigation.ts must keep /muse-info");
 
   const paletteSrc = fs.readFileSync(path.join(rootDir, "src", "components", "CommandPalette.tsx"), "utf8");
   assert.ok(paletteSrc.includes('href: "/codex-info"'), "CommandPalette.tsx missing /codex-info");
-  assert.ok(paletteSrc.includes('href: "/claude-info"'), "CommandPalette.tsx must keep /claude-info");
+  assert.ok(paletteSrc.includes('href: "/claude-code-info"'), "CommandPalette.tsx must keep /claude-code-info");
   assert.ok(paletteSrc.includes('href: "/muse-info"'), "CommandPalette.tsx must keep /muse-info");
 
   const purposeSrc = fs.readFileSync(path.join(rootDir, "src", "components", "PurposeJump.tsx"), "utf8");
   assert.ok(purposeSrc.includes('href: "/codex-info"'), "PurposeJump.tsx missing /codex-info");
-  assert.ok(purposeSrc.includes('href: "/claude-info"'), "PurposeJump.tsx must keep /claude-info");
+  assert.ok(purposeSrc.includes('href: "/claude-code-info"'), "PurposeJump.tsx must keep /claude-code-info");
   assert.ok(purposeSrc.includes('href: "/muse-info"'), "PurposeJump.tsx must keep /muse-info");
 
   const omniSrc = fs.readFileSync(path.join(rootDir, "src", "components", "SiteOmnisearch.tsx"), "utf8");
   assert.ok(omniSrc.includes('href: "/codex-info"'), "SiteOmnisearch.tsx missing /codex-info");
-  assert.ok(omniSrc.includes('href: "/claude-info"'), "SiteOmnisearch.tsx must keep /claude-info");
+  assert.ok(omniSrc.includes('href: "/claude-code-info"'), "SiteOmnisearch.tsx must keep /claude-code-info");
   assert.ok(omniSrc.includes('href: "/muse-info"'), "SiteOmnisearch.tsx must keep /muse-info");
 
   const howToSrc = fs.readFileSync(path.join(rootDir, "src", "app", "how-to", "page.tsx"), "utf8");
   assert.ok(howToSrc.includes('href: "/codex-info"'), "how-to/page.tsx resource card missing /codex-info");
   assert.ok(howToSrc.includes('href="/codex-info"'), "how-to/page.tsx quick link missing /codex-info");
-  assert.ok(howToSrc.includes('href: "/claude-info"'), "how-to/page.tsx must keep /claude-info");
+  assert.ok(howToSrc.includes('href: "/claude-code-info"'), "how-to/page.tsx must keep /claude-code-info");
   assert.ok(howToSrc.includes('href: "/muse-info"'), "how-to/page.tsx must keep /muse-info");
 });

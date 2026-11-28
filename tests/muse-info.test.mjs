@@ -110,8 +110,8 @@ test("muse-info external URLs use only the verified Meta Newsroom host and avoid
   assertUniqueNonEmptyIds(mod.officialDocLinks, "href", "officialDocLinks");
 
   assert.equal(raw.includes("https://muse.ai"), false, "muse.ai must not be used as a link target");
-  assert.equal(raw.includes("claude-code-info"), false, "Abandoned claude-code-info hub must not be referenced");
-  assert.equal(raw.includes("Muse 情報局"), false, "Abandoned Muse hub title must not be referenced");
+  assert.ok(raw.includes("/claude-code-info"), "muse-info.ts must point readers to the Claude Code hub at /claude-code-info");
+  assert.equal(raw.includes("Muse 情報局"), false, "The Claude Code hub title must not be shortened to Muse 情報局");
 
   assert.equal(/@ml-mightylink\.com/i.test(raw), false, "Employee email domain must not appear");
   assert.equal(/\b0\d{1,3}-\d{2,4}-\d{4}\b/.test(raw), false, "Raw phone number must not appear");
@@ -180,15 +180,16 @@ test("muse-info page enforces WAI-ARIA APG and button hygiene", () => {
   }
 });
 
-test("muse-info is registered in route-metadata SSOT, layout, feature-status, and navigation; claude-info coexists", () => {
+test("muse-info is registered in route-metadata SSOT, layout, feature-status, and navigation; claude-code-info coexists", () => {
   const layoutSrc = fs.readFileSync(path.join(rootDir, "src", "app", "muse-info", "layout.tsx"), "utf8");
   assert.match(layoutSrc, /export const metadata:\s*Metadata\s*=\s*getRouteMetadata\("\/muse-info"\)/);
 
   const metaSrc = fs.readFileSync(path.join(rootDir, "src", "data", "route-metadata.ts"), "utf8");
   assert.ok(metaSrc.includes('"/muse-info"'), "route-metadata.ts missing /muse-info");
   assert.match(metaSrc, /"\/muse-info":\s*\{\s*title:\s*"Muse 情報局"/, "route-metadata.ts must title /muse-info as Muse 情報局");
-  // 既存の Anthropic Claude ハブと共存すること
-  assert.ok(metaSrc.includes('"/claude-info"'), "route-metadata.ts must keep /claude-info");
+  // 既存の Anthropic Claude Code ハブと共存すること（旧 /claude-info は廃止済み）
+  assert.ok(metaSrc.includes('"/claude-code-info"'), "route-metadata.ts must keep /claude-code-info");
+  assert.equal(metaSrc.includes('"/claude-info"'), false, "route-metadata.ts must not keep the legacy /claude-info route");
 
   const featureSrc = fs.readFileSync(path.join(rootDir, "src", "data", "feature-status.ts"), "utf8");
   assert.match(
@@ -209,9 +210,9 @@ test("muse-info is registered in route-metadata SSOT, layout, feature-status, an
     "navigation.ts must link /muse-info with the under-construction badge"
   );
 
-  // 廃止した claude-code-info への登録が残っていないこと
+  // Claude Code ハブが各レジストリに登録されていること
   for (const file of ["src/data/route-metadata.ts", "src/data/feature-status.ts", "src/data/navigation.ts"]) {
     const src = fs.readFileSync(path.join(rootDir, file), "utf8");
-    assert.equal(src.includes("claude-code-info"), false, `${file} must not reference claude-code-info`);
+    assert.equal(src.includes("claude-code-info"), true, `${file} must reference claude-code-info`);
   }
 });
