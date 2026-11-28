@@ -229,6 +229,14 @@ const paletteItems: PaletteItem[] = [
     icon: Sparkles,
   },
   {
+    id: "muse-info",
+    title: "Muse情報局",
+    category: "ツール & ガイド",
+    href: "/muse-info",
+    description: "Meta Muse の概要・できること・安全とプライバシ・料金プラン・FAQ（社内お知らせ等は工事中）",
+    icon: Sparkles,
+  },
+  {
     id: "safety-checker",
     title: "社内AI入力 セルフチェック診断ツール",
     category: "ガバナンス & サポート",

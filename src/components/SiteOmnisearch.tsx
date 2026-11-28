@@ -77,6 +77,13 @@ const siteSearchIndex: SearchIndexItem[] = [
     keywords: ["情報局", "claude", "anthropic", "Muse", "opus", "sonnet", "haiku", "fable", "モデル比較", "機能解説", "実行例", "コマンド", "faq", "claude.md", "サブエージェント", "skills", "mcp", "hooks", "権限", "設定", "テンプレート", "相談", "サポート"],
   },
   {
+    title: "Muse情報局",
+    category: "サポート",
+    href: "/muse-info",
+    description: "Meta のパーソナルAIエージェント Muse の概要・できること・安全とプライバシ・料金プラン・FAQ を掲載中（社内向けお知らせ・社内FAQは工事中）",
+    keywords: ["情報局", "muse", "meta", "ミューズ", "パーソナルaiエージェント", "aiエージェント", "secure vm", "sentinel", "料金プラン", "power", "maximum", "faq", "相談", "サポート"],
+  },
+  {
     title: "AWS・クラウド情報局 (全6資格: CLF-C02/AIF-C01/SAA-C03/DVA-C03/SOA-C03/SAP-C03)",
     category: "資格・クラウド",
     href: "/aws-info",
