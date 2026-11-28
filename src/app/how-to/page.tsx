@@ -75,16 +75,16 @@ export default function HowToPage() {
       highlights: "社内のAI活用事例の取材記事（準備中。取材の立候補を受付中）",
     },
     {
-      id: "claude-info",
-      title: "Claude情報局",
-      desc: "Claude の製品全体像・最新モデル比較・Muse の機能解説・実務の実行例はこちら！",
+      id: "claude-code-info",
+      title: "Claude Code情報局",
+      desc: "Anthropic のコーディングエージェント Claude Code の導入・コマンド・CLAUDE.md・Skills / MCP の解説はこちら！",
       icon: <Sparkles className="text-orange-600" size={32} />,
       iconBg: "bg-orange-50 border-orange-100",
-      href: "/claude-info",
+      href: "/claude-code-info",
       badge: "🚧 工事中",
       badgeColor: "bg-orange-100 text-orange-700",
-      tags: ["Muse", "モデル比較", "CLAUDE.md", "MCP"],
-      highlights: "Anthropic 公式ドキュメントに基づく製品・モデル・Muse 機能解説ハブ（社内お知らせ等は準備中）",
+      tags: ["Claude Code", "CLAUDE.md", "Skills", "MCP"],
+      highlights: "Anthropic 公式ドキュメントに基づく Claude Code 機能解説ハブ（社内お知らせ等は準備中）",
     },
     {
       id: "muse-info",
@@ -492,14 +492,14 @@ export default function HowToPage() {
                 </Link>
 
                 <Link
-                  href="/claude-info"
+                  href="/claude-code-info"
                   onClick={() => playCyberClick()}
                   onMouseEnter={() => playCyberHover()}
                   className="flex items-center justify-between gap-3 px-4 py-3 bg-white/5 hover:bg-white/15 border border-white/10 rounded-2xl text-xs font-bold text-white transition-all group/q active:scale-95 shadow-2xs"
                 >
                   <span className="flex items-center gap-2">
                     <Sparkles size={16} className="text-orange-300" />
-                    Claude情報局
+                    Claude Code情報局
                   </span>
                   <ChevronRight size={14} className="text-slate-400 group-hover/q:text-white group-hover/q:translate-x-0.5 transition-transform" />
                 </Link>
