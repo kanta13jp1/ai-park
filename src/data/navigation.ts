@@ -30,6 +30,7 @@ export const navigationSections: NavSection[] = [
       { name: "教育用コンテンツ", href: "/learning", icon: "✍️" },
       { name: "AI活用インタビュー", href: "/interviews", icon: "🎙️", badge: "📋 準備中" },
       { name: "Antigravity情報局", href: "/antigravity-info", icon: "💡", badge: "🚧 工事中" },
+      { name: "Claude情報局", href: "/claude-info", icon: "🧡", badge: "🚧 工事中" },
       { name: "AWS・クラウド情報局", href: "/aws-info", icon: "☁️", badge: "🚧 工事中" },
       { name: "GCP情報局", href: "/gcp-info", icon: "🌐", badge: "🚧 工事中" },
       { name: "Azure情報局", href: "/azure-info", icon: "🔷", badge: "🚧 工事中" },

@@ -47,6 +47,11 @@ export const ROUTE_METADATA: Record<string, RouteMetaEntry> = {
     title: "AI Park カレンダー",
     description: "社内AI勉強会やイベント予定の共有カレンダー（社内Googleアカウントで表示）",
   },
+  "/claude-info": {
+    title: "Claude 情報局",
+    description:
+      "Anthropic Claude の製品全体像・最新モデル比較・Muse 機能解説・実務実行例・リファレンスFAQ（社内お知らせ等は工事中）",
+  },
   "/contact": {
     title: "お問い合わせ・ライセンスFAQ",
     description: "AI推進担当への相談窓口、AI Office Hour 予約メモ作成、アカウント・ライセンスFAQ",
