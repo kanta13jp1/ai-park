@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-11-28T06:49:16.319Z",
-  "lastSyncedAtFormatted": "2026/11/28 15:49:16",
+  "lastSyncedAt": "2026-11-28T19:39:53.239Z",
+  "lastSyncedAtFormatted": "2026/11/29 4:39:53",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 55,
+  "totalCount": 54,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -366,31 +366,6 @@
         "UI/UX",
         "Design System",
         "デザイン連携"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-importai-import-ai-482-huawei-kernel-benchmarks",
-      "title": "Import AI: Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-      "date": "2026/11/23",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Could the scientific method be emergent?",
-      "impactForStaff": "Import AI「Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
-      "recommendedFor": [
-        "エンジニア",
-        "リサーチャー",
-        "企画担当"
-      ],
-      "sourceName": "Import AI Official Feed",
-      "sourceUrl": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-      "tags": [
-        "Import AI",
-        "AI Research",
-        "AI安全性",
-        "先端動向"
       ],
       "isLiveSynced": true
     },
