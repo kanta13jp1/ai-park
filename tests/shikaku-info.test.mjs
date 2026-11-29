@@ -179,3 +179,108 @@ test("shikaku-info is registered in route-metadata SSOT and layout", () => {
   assert.ok(metaSrc.includes('"/muse-info"'), "route-metadata.ts must keep /muse-info");
   assert.ok(metaSrc.includes('"/ipa-info"'), "route-metadata.ts must keep /ipa-info");
 });
+
+async function loadStudy() {
+  const studyPath = path.join(rootDir, "src", "data", "shikaku-study.ts");
+  return import(pathToFileURL(studyPath).href);
+}
+
+test("shikaku study content (AWS-hub format) covers all 16 certifications with steps, domains, topics", async () => {
+  const mod = await loadData();
+  const study = await loadStudy();
+
+  const certIds = mod.shikakuCategories.flatMap((c) => c.certifications.map((cert) => cert.id));
+  assert.equal(study.shikakuStudyContents.length, 16, "study content must cover 16 certifications");
+
+  const seen = new Set();
+  for (const content of study.shikakuStudyContents) {
+    assert.ok(certIds.includes(content.certId), `study content for unknown cert: ${content.certId}`);
+    assert.ok(!seen.has(content.certId), `duplicate study content: ${content.certId}`);
+    seen.add(content.certId);
+    assert.ok(study.shikakuStudyByCertId[content.certId] === content, `index missing: ${content.certId}`);
+
+    assert.ok(content.basis.trim().length > 0, `${content.certId}: basis (official source) required`);
+    assert.ok(content.steps.length >= 3, `${content.certId}: needs at least 3 study steps`);
+    content.steps.forEach((s, i) => {
+      assert.equal(s.step, i + 1, `${content.certId}: steps must be numbered from 1`);
+      assert.ok(s.title.trim().length > 0 && s.detail.trim().length > 0, `${content.certId}: step text`);
+    });
+
+    assert.ok(content.domains.length >= 3, `${content.certId}: needs at least 3 domains`);
+    const domainIds = new Set();
+    const topicIds = new Set();
+    content.domains.forEach((domain, i) => {
+      assert.equal(domain.number, i + 1, `${content.certId}: domains numbered from 1`);
+      assert.ok(!domainIds.has(domain.id), `${content.certId}: duplicate domain id ${domain.id}`);
+      domainIds.add(domain.id);
+      assert.ok(domain.title.trim().length > 0 && domain.summary.trim().length > 0, `${content.certId}/${domain.id}: domain text`);
+      assert.ok(domain.topics.length >= 1, `${content.certId}/${domain.id}: needs topics`);
+      for (const topic of domain.topics) {
+        assert.ok(!topicIds.has(topic.id), `${content.certId}: duplicate topic id ${topic.id}`);
+        topicIds.add(topic.id);
+        assert.ok(topic.subjects.length >= 1, `${content.certId}/${topic.id}: subjects required`);
+        assert.ok(topic.keyPoints.length >= 2, `${content.certId}/${topic.id}: needs at least 2 key points`);
+        assert.ok(topic.examTip.trim().length > 0, `${content.certId}/${topic.id}: examTip required`);
+        for (const text of [topic.title, topic.examTip, ...topic.keyPoints]) {
+          assert.ok(!/`/.test(text), `${content.certId}/${topic.id}: raw backtick in study text`);
+        }
+      }
+    });
+  }
+  assert.deepEqual([...seen].sort(), [...certIds].sort(), "study content cert ids must match the 16 certifications");
+});
+
+test("shikaku practice questions exist for the 5 major certifications and are well-formed with sources", async () => {
+  const study = await loadStudy();
+  const majors = ["nissho-boki", "takken", "gyoseishoshi", "fp-ginoushi", "it-passport"];
+
+  let total = 0;
+  for (const content of study.shikakuStudyContents) {
+    const questions = content.questions ?? [];
+    if (majors.includes(content.certId)) {
+      assert.ok(questions.length >= 4, `${content.certId}: major cert needs at least 4 practice questions`);
+    }
+    const domainIds = new Set(content.domains.map((d) => d.id));
+    const questionIds = new Set();
+    for (const q of questions) {
+      total += 1;
+      assert.ok(!questionIds.has(q.id), `${content.certId}: duplicate question id ${q.id}`);
+      questionIds.add(q.id);
+      assert.ok(domainIds.has(q.domainId), `${q.id}: domainId must reference an existing domain`);
+      assert.ok(["基礎", "標準", "応用"].includes(q.difficulty), `${q.id}: difficulty`);
+      assert.equal(q.selectCount, 1, `${q.id}: selectCount`);
+      assert.ok(q.question.trim().length > 0, `${q.id}: question text`);
+      assert.ok(q.options.length >= 4, `${q.id}: needs at least 4 options`);
+      assert.ok(q.options.every((o) => o.trim().length > 0), `${q.id}: options must be non-empty`);
+      assert.equal(q.correctIndices.length, q.selectCount, `${q.id}: correctIndices length`);
+      for (const idx of q.correctIndices) {
+        assert.ok(Number.isInteger(idx) && idx >= 0 && idx < q.options.length, `${q.id}: correctIndex out of range`);
+      }
+      assert.ok(q.explanation.trim().length > 0, `${q.id}: explanation required`);
+      assert.ok(q.keywords.length >= 1, `${q.id}: keywords required`);
+      assert.ok(q.source.trim().length > 0, `${q.id}: source attribution required`);
+      assert.ok(!/`/.test(q.question) && !/`/.test(q.explanation), `${q.id}: raw backtick in question text`);
+    }
+    for (const pitfall of content.pitfalls ?? []) {
+      assert.ok(pitfall.trap.trim().length > 0, `${content.certId}: pitfall trap`);
+      assert.ok(pitfall.whyWrong.trim().length > 0, `${content.certId}: pitfall whyWrong`);
+      assert.ok(pitfall.correctApproach.trim().length > 0, `${content.certId}: pitfall correctApproach`);
+    }
+  }
+  assert.ok(total >= 20, `Expected at least 20 practice questions in total, got ${total}`);
+});
+
+test("shikaku-info page renders the study content sections", () => {
+  const pageSrc = fs.readFileSync(path.join(rootDir, "src", "app", "shikaku-info", "page.tsx"), "utf8");
+  for (const token of [
+    "shikakuStudyByCertId",
+    "StudyContentBlock",
+    "学習ステップ",
+    "出題分野と単元・要点",
+    "確認問題",
+    "解答・解説を見る",
+    "試験のコツ",
+  ]) {
+    assert.ok(pageSrc.includes(token), `shikaku-info/page.tsx missing study-content token: ${token}`);
+  }
+});
