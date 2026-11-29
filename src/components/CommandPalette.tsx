@@ -245,6 +245,14 @@ const paletteItems: PaletteItem[] = [
     icon: Sparkles,
   },
   {
+    id: "shikaku-info",
+    title: "資格情報局",
+    category: "ツール & ガイド",
+    href: "/shikaku-info",
+    description: "法務・税務・財務・経理などの資格の公式試験情報・過去問題/サンプル問題へのリンク集・学習コンテンツの置き場（学習コンテンツは工事中）",
+    icon: Sparkles,
+  },
+  {
     id: "safety-checker",
     title: "社内AI入力 セルフチェック診断ツール",
     category: "ガバナンス & サポート",

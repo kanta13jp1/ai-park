@@ -52,6 +52,7 @@ const jumpSections: JumpSection[] = [
       { name: "Claude Code情報局", href: "/claude-code-info", desc: "Anthropic Claude Code の導入・コマンド・CLAUDE.md・Skills / MCP・権限モード・実務の実行例・FAQ", badge: "🚧 工事中" },
       { name: "Muse情報局", href: "/muse-info", desc: "Meta のパーソナルAIエージェント Muse の概要・できること・安全・料金プラン・FAQ", badge: "🚧 工事中" },
       { name: "Codex情報局", href: "/codex-info", desc: "OpenAI Codex のサーフェス・最新モデル・AGENTS.md と設定・Skills / MCP・FAQ", badge: "🚧 工事中" },
+      { name: "資格情報局", href: "/shikaku-info", desc: "法務・税務・財務・経理などの資格取得に向けた学習コンテンツの置き場・各資格の公式試験情報と過去問題へのリンク集", badge: "🚧 工事中" },
       { name: "AWS・クラウド情報局", href: "/aws-info", desc: "CLF-C02・AIF-C01・SAA-C03・DVA-C03・SOA-C03・SAP-C03（全6資格）統合学習ハブ・比較表・練習クイズ（社内利用ルール等は準備中）", badge: "🚧 工事中" },
       { name: "GCP・Google Cloud情報局", href: "/gcp-info", desc: "CDL・GAIL・ACE・ADP・PCA・PDE・PMLE・PCSE・PCDE・PCD・PCNE（全11資格）統合学習ハブ（社内利用ルール等は準備中）", badge: "🚧 工事中" },
       { name: "Azure・Microsoft Azure情報局", href: "/azure-info", desc: "AZ-900・AI-900・DP-900・SC-900・AZ-104・AI-103・AI-200・AZ-305（全8資格）統合学習ハブ", badge: "🚧 工事中" },
