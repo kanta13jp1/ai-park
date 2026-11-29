@@ -111,6 +111,18 @@ export default function HowToPage() {
       highlights: "OpenAI 公式ドキュメントに基づく Codex のサーフェス・モデル・機能解説ハブ（社内お知らせ等は準備中）",
     },
     {
+      id: "shikaku-info",
+      title: "資格情報局",
+      desc: "法務・税務・財務・経理などの資格取得に向けた学習コンテンツと、各資格の公式試験情報・過去問題へのリンク集はこちら！",
+      icon: <Sparkles className="text-emerald-600" size={32} />,
+      iconBg: "bg-emerald-50 border-emerald-100",
+      href: "/shikaku-info",
+      badge: "🚧 工事中",
+      badgeColor: "bg-emerald-100 text-emerald-700",
+      tags: ["資格", "法務・税務", "財務・経理", "公式リンク集"],
+      highlights: "実施団体の公式情報に基づく資格学習ハブ（学習コンテンツは準備中）",
+    },
+    {
       id: "aws-info",
       title: "AWS・クラウド情報局",
       desc: "CLF-C02・AIF-C01・SAA-C03・DVA-C03・SOA-C03・SAP-C03（AWS認定 全6資格）の要点整理・比較表・模擬試験！",
@@ -526,6 +538,19 @@ export default function HowToPage() {
                   <span className="flex items-center gap-2">
                     <Sparkles size={16} className="text-teal-300" />
                     Codex情報局
+                  </span>
+                  <ChevronRight size={14} className="text-slate-400 group-hover/q:text-white group-hover/q:translate-x-0.5 transition-transform" />
+                </Link>
+
+                <Link
+                  href="/shikaku-info"
+                  onClick={() => playCyberClick()}
+                  onMouseEnter={() => playCyberHover()}
+                  className="flex items-center justify-between gap-3 px-4 py-3 bg-white/5 hover:bg-white/15 border border-white/10 rounded-2xl text-xs font-bold text-white transition-all group/q active:scale-95 shadow-2xs"
+                >
+                  <span className="flex items-center gap-2">
+                    <Sparkles size={16} className="text-emerald-300" />
+                    資格情報局
                   </span>
                   <ChevronRight size={14} className="text-slate-400 group-hover/q:text-white group-hover/q:translate-x-0.5 transition-transform" />
                 </Link>
