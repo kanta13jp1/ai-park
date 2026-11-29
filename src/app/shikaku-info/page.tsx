@@ -7,9 +7,13 @@ import {
   ExternalLink,
   FileText,
   GraduationCap,
+  Lightbulb,
+  ListChecks,
   PiggyBank,
+  Route,
   Scale,
   Sparkles,
+  TriangleAlert,
 } from "lucide-react";
 import HeroBanner from "@/components/HeroBanner";
 import UnderConstructionAlert from "@/components/UnderConstructionAlert";
@@ -18,6 +22,11 @@ import {
   shikakuOverview,
   type ShikakuLink,
 } from "@/data/shikaku-info";
+import { shikakuStudyByCertId } from "@/data/shikaku-study";
+import type {
+  ShikakuStudyContent,
+  ShikakuStudyQuestion,
+} from "@/data/shikaku-types";
 
 const categoryIcons: Record<string, typeof Scale> = {
   legal: Scale,
@@ -55,6 +64,181 @@ function ExternalLinkList({ links }: { links: ShikakuLink[] }) {
   );
 }
 
+function StudyQuestionCard({ question, index }: { question: ShikakuStudyQuestion; index: number }) {
+  return (
+    <article className="rounded-xl border border-gray-200 bg-slate-50/70 p-4 space-y-3">
+      <p className="text-sm font-semibold text-slate-900">
+        問{index + 1}
+        <span className="ml-2 rounded-full bg-teal-100 px-2 py-0.5 text-xs font-medium text-teal-800">
+          {question.domainLabel}
+        </span>
+        <span className="ml-1.5 rounded-full bg-slate-200 px-2 py-0.5 text-xs font-medium text-slate-600">
+          {question.difficulty}
+        </span>
+      </p>
+      <p className="text-sm leading-relaxed text-slate-800">{question.question}</p>
+      <ol className="list-decimal space-y-1 pl-5 text-sm text-slate-700">
+        {question.options.map((option) => (
+          <li key={option}>{option}</li>
+        ))}
+      </ol>
+      <details className="rounded-lg border border-teal-200 bg-white px-3 py-2">
+        <summary className="cursor-pointer text-sm font-medium text-teal-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 rounded">
+          解答・解説を見る
+        </summary>
+        <div className="mt-2 space-y-2 text-sm leading-relaxed text-slate-700">
+          <p>
+            <span className="font-semibold text-slate-900">正解：</span>
+            {question.correctIndices.map((i) => `${i + 1}. ${question.options[i]}`).join("、")}
+          </p>
+          <p>{question.explanation}</p>
+          <p className="text-xs text-slate-500">
+            キーワード：{question.keywords.join(" / ")}
+          </p>
+          <p className="text-xs text-slate-500">出典：{question.source}（自作問題）</p>
+        </div>
+      </details>
+    </article>
+  );
+}
+
+function StudyContentBlock({
+  certName,
+  content,
+}: {
+  certName: string;
+  content: ShikakuStudyContent;
+}) {
+  const questionCount = content.questions?.length ?? 0;
+  return (
+    <section
+      id={`study-${content.certId}`}
+      aria-labelledby={`study-${content.certId}-heading`}
+      className="scroll-mt-24 rounded-2xl border border-teal-100 bg-white p-5 shadow-sm space-y-5"
+    >
+      <div className="space-y-1">
+        <h3
+          id={`study-${content.certId}-heading`}
+          className="flex items-center gap-2 text-base font-bold text-slate-900"
+        >
+          <BookOpen className="text-teal-600" size={18} aria-hidden="true" />
+          {certName} の学習コンテンツ
+        </h3>
+        <p className="text-xs leading-relaxed text-slate-500">根拠：{content.basis}</p>
+      </div>
+
+      {/* 学習ステップ */}
+      <div className="space-y-2">
+        <h4 className="flex items-center gap-1.5 text-sm font-semibold text-slate-800">
+          <Route className="text-teal-600" size={15} aria-hidden="true" />
+          学習ステップ
+        </h4>
+        <ol className="space-y-2">
+          {content.steps.map((step) => (
+            <li key={step.step} className="flex min-w-0 items-start gap-3 text-sm">
+              <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-teal-600 text-xs font-bold text-white">
+                {step.step}
+              </span>
+              <span className="min-w-0">
+                <span className="font-semibold text-slate-900">{step.title}</span>
+                <span className="block leading-relaxed text-slate-600">{step.detail}</span>
+              </span>
+            </li>
+          ))}
+        </ol>
+      </div>
+
+      {/* 出題分野と単元 */}
+      <div className="space-y-3">
+        <h4 className="flex items-center gap-1.5 text-sm font-semibold text-slate-800">
+          <ListChecks className="text-teal-600" size={15} aria-hidden="true" />
+          出題分野と単元・要点
+        </h4>
+        {content.domains.map((domain) => (
+          <div key={domain.id} className="rounded-xl border border-gray-200 p-4 space-y-3">
+            <div className="space-y-1">
+              <h5 className="text-sm font-bold text-slate-900">
+                分野{domain.number}：{domain.title}
+              </h5>
+              <p className="text-sm leading-relaxed text-slate-600">{domain.summary}</p>
+            </div>
+            {domain.topics.map((topic) => (
+              <div key={topic.id} className="space-y-2 border-t border-dashed border-gray-200 pt-3">
+                <p className="text-sm font-semibold text-slate-800">{topic.title}</p>
+                <ul className="flex flex-wrap gap-1.5" aria-label="対象論点">
+                  {topic.subjects.map((subject) => (
+                    <li
+                      key={subject}
+                      className="rounded-full bg-slate-100 px-2 py-0.5 text-xs text-slate-600"
+                    >
+                      {subject}
+                    </li>
+                  ))}
+                </ul>
+                <ul className="space-y-1">
+                  {topic.keyPoints.map((point) => (
+                    <li
+                      key={point}
+                      className="flex min-w-0 items-start gap-2 text-sm leading-relaxed text-slate-700"
+                    >
+                      <CheckCircle2 className="mt-0.5 shrink-0 text-teal-600" size={14} aria-hidden="true" />
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="flex items-start gap-2 rounded-lg bg-amber-50 px-3 py-2 text-sm leading-relaxed text-amber-900">
+                  <Lightbulb className="mt-0.5 shrink-0" size={14} aria-hidden="true" />
+                  <span>
+                    <span className="font-semibold">試験のコツ：</span>
+                    {topic.examTip}
+                  </span>
+                </p>
+              </div>
+            ))}
+          </div>
+        ))}
+      </div>
+
+      {/* 確認問題 */}
+      {questionCount > 0 ? (
+        <div className="space-y-3">
+          <h4 className="flex items-center gap-1.5 text-sm font-semibold text-slate-800">
+            <ListChecks className="text-teal-600" size={15} aria-hidden="true" />
+            確認問題（自作・全{questionCount}問）
+          </h4>
+          <div className="grid gap-3 lg:grid-cols-2">
+            {content.questions?.map((question, i) => (
+              <StudyQuestionCard key={question.id} question={question} index={i} />
+            ))}
+          </div>
+        </div>
+      ) : null}
+
+      {/* よくある誤解 */}
+      {content.pitfalls && content.pitfalls.length > 0 ? (
+        <div className="space-y-2">
+          <h4 className="flex items-center gap-1.5 text-sm font-semibold text-slate-800">
+            <TriangleAlert className="text-amber-500" size={15} aria-hidden="true" />
+            よくある誤解
+          </h4>
+          <ul className="space-y-2">
+            {content.pitfalls.map((pitfall) => (
+              <li key={pitfall.id} className="rounded-xl border border-amber-200 bg-amber-50/60 p-4 space-y-1 text-sm leading-relaxed">
+                <p className="font-semibold text-slate-900">{pitfall.trap}</p>
+                <p className="text-slate-700">{pitfall.whyWrong}</p>
+                <p className="text-slate-700">
+                  <span className="font-semibold">正しい押さえ方：</span>
+                  {pitfall.correctApproach}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+    </section>
+  );
+}
+
 export default function ShikakuInfoPage() {
   return (
     <div className="flex-1 flex flex-col bg-slate-50/70 min-h-screen">
@@ -64,12 +248,12 @@ export default function ShikakuInfoPage() {
       />
 
       <div className="max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
-        {/* 工事中の誠実な注記（学習コンテンツは順次追加予定） */}
+        {/* 工事中の誠実な注記（学習コンテンツは順次拡充中） */}
         <UnderConstructionAlert
-          title="🚧 工事中（公式リンク集を公開中）"
+          title="🚧 工事中（学習コンテンツを順次拡充中）"
           statusType="construction"
-          message="資格取得の学習コンテンツを集める場所として開設しました。現在は各資格の公式リンク集（試験情報・過去問題・サンプル問題・出題範囲）を公開中です。資格ごとの学習コンテンツは順次追加していきます。"
-          prepDetails="学習コンテンツ（解説・演習・学習の進め方）を順次追加予定"
+          message="各資格の公式リンク集に加え、資格ごとの学習コンテンツ（学習ステップと、出題範囲に基づく単元・要点）を全16資格に掲載しました。確認問題は主要5資格（日商簿記・宅建士・行政書士・FP技能士・ITパスポート）から掲載しています。対象資格の拡大と問題の拡充は順次行います。"
+          prepDetails="確認問題の対象資格の拡大、分野別演習と用語フラッシュカードの追加"
           releaseDate="未定"
         />
 
@@ -186,8 +370,28 @@ export default function ShikakuInfoPage() {
                         </Link>
                       </p>
                     ) : null}
+
+                    <p className="mt-auto">
+                      <a
+                        href={`#study-${cert.id}`}
+                        className="inline-flex items-center gap-1 rounded-lg bg-teal-600 px-3 py-1.5 text-sm font-medium text-white transition hover:bg-teal-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-500 focus-visible:ring-offset-2"
+                      >
+                        <BookOpen size={14} aria-hidden="true" />
+                        学習コンテンツ（単元・要点）へ
+                      </a>
+                    </p>
                   </article>
                 ))}
+              </div>
+
+              {/* 資格ごとの学習コンテンツ（AWS情報局と同じ形式: 学習ステップ/単元と要点/確認問題） */}
+              <div className="space-y-4">
+                {category.certifications.map((cert) => {
+                  const study = shikakuStudyByCertId[cert.id];
+                  return study ? (
+                    <StudyContentBlock key={cert.id} certName={cert.name} content={study} />
+                  ) : null;
+                })}
               </div>
             </section>
           );
