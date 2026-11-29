@@ -122,6 +122,11 @@ export const ROUTE_METADATA: Record<string, RouteMetaEntry> = {
     title: "開発ロードマップ & 実装スケジュール",
     description: "AI Park の準備中・PoC中・工事中機能の解除条件と開発マイルストーン一覧",
   },
+  "/shikaku-info": {
+    title: "資格情報局",
+    description:
+      "法務・税務・財務・経理などの資格取得に向けた学習コンテンツの置き場。各資格の実施団体による公式の試験情報・過去問題・サンプル問題・出題範囲へのリンク集（学習コンテンツは工事中）",
+  },
   "/skills-hub": {
     title: "社内Skillsカタログ",
     description: "AI Park 実運用 Skills（4件）、カスタマイズ機能比較、SKILL.md スターターテンプレート",

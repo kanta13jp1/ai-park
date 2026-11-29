@@ -356,6 +356,18 @@ export const featureStatusMaster: FeatureStatusItem[] = [
     releaseCondition: "社内向けのお知らせ・よくある質問の作成",
   },
   {
+    id: "shikaku-info",
+    name: "資格情報局",
+    href: "/shikaku-info",
+    isVerified: false,
+    status: "in_development",
+    evidence: "",
+    currentBadge: "🚧 工事中",
+    disclaimer: "【一部工事中】法務・税務・財務・経理などの資格について、実施団体の公式試験情報と公式の過去問題・サンプル問題・出題範囲へのリンク集を掲載中。学習コンテンツ（解説・演習など）は準備中です。",
+    releaseDate: "未定",
+    releaseCondition: "学習コンテンツ（解説・演習など）の作成",
+  },
+  {
     id: "mcp-hub",
     name: "MCP 外部ツール連携",
     href: "/mcp-hub",
