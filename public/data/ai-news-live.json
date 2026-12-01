@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-11-30T06:50:35.433Z",
-  "lastSyncedAtFormatted": "2026/11/30 15:50:35",
+  "lastSyncedAt": "2026-12-01T01:21:48.352Z",
+  "lastSyncedAtFormatted": "2026/12/1 10:21:48",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 54,
@@ -17,47 +17,122 @@
   ],
   "items": [
     {
-      "id": "live-latentspace-ainews-inside-the-exploding-coding-data-market",
-      "title": "Latent Space: [AINews] Inside the exploding Coding Data Market",
-      "date": "2026/11/28",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "November 27, 2026 — How frontier labs buy training data.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Inside the exploding Coding Data Market」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "id": "live-openai-netomi-2026",
+      "title": "OpenAI: Netomi unlocks the agentic web for the enterprise",
+      "date": "2026/11/30",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Netomi unlocks the agentic web for the enterprise」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
       "recommendedFor": [
+        "全社員",
         "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
+        "ライター"
       ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/business/customer-stories/netomi-2026",
       "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
       ],
       "isLiveSynced": true
     },
     {
-      "id": "live-huggingface-video-trainium3",
-      "title": "Hugging Face: Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "date": "2026/11/27",
+      "id": "live-openai-people-must-remain-in-control-of-the-future",
+      "title": "OpenAI: People must remain in control of the future",
+      "date": "2026/11/30",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「People must remain in control of the future」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-smart-biz-it-dots",
+      "title": "OpenAI: Smart Biz iT builds a cyber coach for small businesses with dots",
+      "date": "2026/11/30",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Smart Biz iT builds a cyber coach for small businesses with dots」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-mistral-mistral-multimodal-embed",
+      "title": "Mistral AI: Introducing Mistral Multimodal Embed",
+      "date": "2026/11/30",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "impactForStaff": "Mistral AIの公式発表「Introducing Mistral Multimodal Embed」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "セキュリティ担当"
+      ],
+      "sourceName": "Mistral AI Official Feed",
+      "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "tags": [
+        "Mistral AI",
+        "Open Weights",
+        "基盤モデル",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-state-of-os-hf-fall-2026",
+      "title": "Hugging Face: State of Open Source on Hugging Face: Fall 2026",
+      "date": "2026/11/30",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "tech",
       "importanceLabel": "技術解説",
       "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Taking Trainium3 to the Track: Generating Videos with LTX-2.5」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "impactForStaff": "Hugging Face公式ブログ「State of Open Source on Hugging Face: Fall 2026」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
       "recommendedFor": [
         "エンジニア",
         "データサイエンティスト",
         "アーキテクト"
       ],
       "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/video-trainium3",
+      "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "tags": [
         "Hugging Face",
         "OSS AI",
@@ -67,22 +142,72 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-inside_the_ai_training_data_market_gabe_greenber",
-      "title": "Latent Space: Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "date": "2026/11/27",
+      "id": "live-huggingface-olmicro",
+      "title": "Hugging Face: Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "date": "2026/11/30",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Introducing Olmicro: Small, efficient hybrid models built in the open」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-ai-more-agents-fewer-blind-spots-inside-github-copi",
+      "title": "GitHub Blog (AI & ML): More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "date": "2026/11/30",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub公式AIブログ「More agents, fewer blind spots: Inside GitHub Copilot code review」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-ainews-situational-awareness-2-years-in-to-the-d",
+      "title": "Latent Space: [AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "date": "2026/11/30",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Inside the AI Training Data Market — Gabe Greenberg, G2i」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/",
+      "sourceUrl": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -92,27 +217,27 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-huggingface-llamacpp-amd-bench",
-      "title": "Hugging Face: Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "date": "2026/11/26",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
+      "id": "live-latentspace-your_brain_is_not_ram_your_personality_is_in_the",
+      "title": "Latent Space: 🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "date": "2026/11/30",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
+        "アーキテクト",
+        "AI推進担当"
       ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
       "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
       ],
       "isLiveSynced": true
     },
@@ -215,81 +340,6 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-gpt-6-models-demonstrate-intrinsic-protein-desig",
-      "title": "OpenAI: GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "date": "2026/11/24",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「GPT-6 models demonstrate intrinsic protein-design capabilities」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-searching-for-distant-planets-with-astra",
-      "title": "OpenAI: Searching for distant planets with Astra",
-      "date": "2026/11/24",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Searching for distant planets with Astra」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-intentful-dots",
-      "title": "OpenAI: How Intentful uses dots to make more time for growth",
-      "date": "2026/11/24",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Intentful uses dots to make more time for growth」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/business/customer-stories/intentful-dots",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
       ],
       "isLiveSynced": true
     },
@@ -471,31 +521,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-github-ai-build-once-run-on-any-agent-a-practical-guide-to",
-      "title": "GitHub Blog (AI & ML): Build once, run on any agent: A practical guide to agent skills",
-      "date": "2026/11/12",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills...",
-      "impactForStaff": "GitHub公式AIブログ「Build once, run on any agent: A practical guide to agent skills」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-deepmind-20261110-0",
       "title": "Google DeepMind: Gemini 4 Carbon is now available",
       "date": "2026/11/10",
@@ -668,31 +693,6 @@
         "Plugins",
         "公式ブログ"
       ]
-    },
-    {
-      "id": "live-mistral-mistral-large-4-oss",
-      "title": "Mistral AI: Le Chonk: Built for Coders, Trusted by Defenders.",
-      "date": "2026/10/29",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe.",
-      "impactForStaff": "Mistral AIの公式発表「Le Chonk: Built for Coders, Trusted by Defenders.」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "セキュリティ担当"
-      ],
-      "sourceName": "Mistral AI Official Feed",
-      "sourceUrl": "https://mistral.ai/news/mistral-large-4-oss/",
-      "tags": [
-        "Mistral AI",
-        "Open Weights",
-        "基盤モデル",
-        "公式発表"
-      ],
-      "isLiveSynced": true
     },
     {
       "id": "news-20261005-langchain-own-your-intelligence",
