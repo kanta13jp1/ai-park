@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-01T01:21:48.352Z",
-  "lastSyncedAtFormatted": "2026/12/1 10:21:48",
+  "lastSyncedAt": "2026-12-02T01:31:52.791Z",
+  "lastSyncedAtFormatted": "2026/12/2 10:31:52",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 54,
@@ -16,6 +16,231 @@
     "Import AI Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-ainews-amazon-ergo-1-1t-a55b-new-us-open-weights",
+      "title": "Latent Space: [AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "date": "2026/12/02",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 1, 2026 — Amazon, the open frontier lab?",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-deepmind-cellgemma-predicting-cell-responses-to-help-acce",
+      "title": "Google DeepMind: CellGemma: Predicting cell responses to help accelerate cancer research",
+      "date": "2026/12/01",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Google DeepMindの最新知能・推論モデル「CellGemma: Predicting cell responses to help accelerate cancer research」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "企画・データ推進"
+      ],
+      "sourceName": "Google DeepMind Official Feed",
+      "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "tags": [
+        "Google DeepMind",
+        "Frontier AI",
+        "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-deepmind-scientific-data-curation-citation-verification-w",
+      "title": "Google DeepMind: Accurate scientific data curation and citation verification with Google Antigravity",
+      "date": "2026/12/01",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Accurate scientific data curation and citation verification with Google Antigravity」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "企画・データ推進"
+      ],
+      "sourceName": "Google DeepMind Official Feed",
+      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "tags": [
+        "Google DeepMind",
+        "Frontier AI",
+        "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-openai-aws-reinvent-2026",
+      "title": "OpenAI: OpenAI and AWS expand partnership at re:Invent",
+      "date": "2026/12/01",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「OpenAI and AWS expand partnership at re:Invent」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-mistral-voxtral-transcribe-3-tech-deep-dive",
+      "title": "Mistral AI: Voxtral Transcribe 3: Under the hood.",
+      "date": "2026/12/01",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+      "impactForStaff": "Mistral AIの公式発表「Voxtral Transcribe 3: Under the hood.」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "セキュリティ担当"
+      ],
+      "sourceName": "Mistral AI Official Feed",
+      "sourceUrl": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+      "tags": [
+        "Mistral AI",
+        "Open Weights",
+        "基盤モデル",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-dr-tulu2",
+      "title": "Hugging Face: Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "date": "2026/12/01",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Introducing DR Tulu 2: An open deep research agent trained in diverse simulated...」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-cuga-lessons-from-vakra",
+      "title": "Hugging Face: Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "date": "2026/12/01",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Harness Engineering Through Configuration: What VAKRA Taught CUGA」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-figma-australia-team-collaboration-ai-adoption",
+      "title": "Figma Blog: Australia is one of Figma’s most collaborative and AI-forward markets",
+      "date": "2026/12/01",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "According to Figma’s new research, Australia is ahead of the global average on team collaboration and AI adoption. The quality of AI output is the next challenge.",
+      "impactForStaff": "Figma公式ブログ「Australia is one of Figma’s most collaborative and AI-forward markets」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
+      "recommendedFor": [
+        "デザイナー",
+        "フロントエンド開発者",
+        "プロダクトマネージャー"
+      ],
+      "sourceName": "Figma Blog Official Feed",
+      "sourceUrl": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
+      "tags": [
+        "Figma",
+        "UI/UX",
+        "Design System",
+        "デザイン連携"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-how_gemini_4_put_google_deepmind_back_at_the_fro",
+      "title": "Latent Space: How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "date": "2026/12/01",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-openai-netomi-2026",
       "title": "OpenAI: Netomi unlocks the agentic web for the enterprise",
@@ -67,31 +292,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-smart-biz-it-dots",
-      "title": "OpenAI: Smart Biz iT builds a cyber coach for small businesses with dots",
-      "date": "2026/11/30",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Smart Biz iT builds a cyber coach for small businesses with dots」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-mistral-mistral-multimodal-embed",
       "title": "Mistral AI: Introducing Mistral Multimodal Embed",
       "date": "2026/11/30",
@@ -117,56 +317,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-huggingface-state-of-os-hf-fall-2026",
-      "title": "Hugging Face: State of Open Source on Hugging Face: Fall 2026",
-      "date": "2026/11/30",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「State of Open Source on Hugging Face: Fall 2026」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-olmicro",
-      "title": "Hugging Face: Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "date": "2026/11/30",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Introducing Olmicro: Small, efficient hybrid models built in the open」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/allenai/olmicro",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-github-ai-more-agents-fewer-blind-spots-inside-github-copi",
       "title": "GitHub Blog (AI & ML): More agents, fewer blind spots: Inside GitHub Copilot code review",
       "date": "2026/11/30",
@@ -182,7 +332,7 @@
         "テックリード"
       ],
       "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "tags": [
         "GitHub",
         "AI Coding",
@@ -192,72 +342,22 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-ainews-situational-awareness-2-years-in-to-the-d",
-      "title": "Latent Space: [AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "id": "live-github-ai-private-vulnerability-reporting-is-reshaping-ope",
+      "title": "GitHub Blog (AI & ML): Private vulnerability reporting is reshaping open source security on GitHub",
       "date": "2026/11/30",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-your_brain_is_not_ram_your_personality_is_in_the",
-      "title": "Latent Space: 🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "date": "2026/11/30",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-how-to-choose-the-next-safe-step-in-application-",
-      "title": "GitHub Blog (AI & ML): How to choose the next safe step in application modernization",
-      "date": "2026/11/25",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. The post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub公式AIブログ「How to choose the next safe step in application modernization」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability...",
+      "impactForStaff": "GitHub公式AIブログ「Private vulnerability reporting is reshaping open source security on GitHub」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
       "recommendedFor": [
         "全社員",
         "エンジニア",
         "テックリード"
       ],
       "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "sourceUrl": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "tags": [
         "GitHub",
         "AI Coding",
@@ -420,81 +520,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-figma-workflow-lab-specs-and-the-figma-agent",
-      "title": "Figma Blog: Workflow lab: Turning context into a plan with Specs and the Figma agent",
-      "date": "2026/11/20",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Bringing scattered context onto the canvas helps teams connect the diagrams, designs, and technical decisions they need to build, all in one place. This workflow shows how Specs and the Figma agent provide a container for that context so implementation is...",
-      "impactForStaff": "Figma公式ブログ「Workflow lab: Turning context into a plan with Specs and the Figma agent」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
-      "recommendedFor": [
-        "デザイナー",
-        "フロントエンド開発者",
-        "プロダクトマネージャー"
-      ],
-      "sourceName": "Figma Blog Official Feed",
-      "sourceUrl": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
-      "tags": [
-        "Figma",
-        "UI/UX",
-        "Design System",
-        "デザイン連携"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-deepmind-introducing-gemini-4-neon",
-      "title": "Google DeepMind: Introducing Gemini 4 Neon",
-      "date": "2026/11/18",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Introducing Gemini 4 Neon」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "企画・データ推進"
-      ],
-      "sourceName": "Google DeepMind Official Feed",
-      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "tags": [
-        "Google DeepMind",
-        "Frontier AI",
-        "Gemini",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-deepmind-genie-4-is-now-available",
-      "title": "Google DeepMind: Genie 4 is now available",
-      "date": "2026/11/18",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Genie 4 is now available」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "企画・データ推進"
-      ],
-      "sourceName": "Google DeepMind Official Feed",
-      "sourceUrl": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "tags": [
-        "Google DeepMind",
-        "Frontier AI",
-        "Gemini",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-antigravity-gemini-4-neon-in-google-antigravity",
       "title": "Google Antigravity: Gemini 4 Neon in Google Antigravity",
       "date": "2026/11/18",
@@ -644,31 +669,6 @@
         "音声対話",
         "公式ブログ"
       ]
-    },
-    {
-      "id": "live-mistral-build-with-studio",
-      "title": "Mistral AI: Le Chonk brings the brains. Studio puts it to work.",
-      "date": "2026/11/05",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.",
-      "impactForStaff": "Mistral AIの公式発表「Le Chonk brings the brains. Studio puts it to work.」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "セキュリティ担当"
-      ],
-      "sourceName": "Mistral AI Official Feed",
-      "sourceUrl": "https://mistral.ai/news/build-with-studio/",
-      "tags": [
-        "Mistral AI",
-        "Open Weights",
-        "基盤モデル",
-        "公式発表"
-      ],
-      "isLiveSynced": true
     },
     {
       "id": "live-antigravity-20261029-4",
