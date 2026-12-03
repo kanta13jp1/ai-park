@@ -30,6 +30,11 @@ export const ROUTE_METADATA: Record<string, RouteMetaEntry> = {
     title: "社内AIアンバサダー（準備中）",
     description: "第1期アンバサダーの公募・選定および相談窓口の案内ページ（準備中）",
   },
+  "/android-info": {
+    title: "Android 情報局",
+    description:
+      "Google の Android アプリ開発（Android Studio・Kotlin / Jetpack Compose・Google Play Console・Play App Signing・ターゲット API 要件・データ セーフティ申告・開発者登録と手数料）の公式仕様に基づく技術解説・実務の流れ・FAQ（社内お知らせ等は工事中）",
+  },
   "/antigravity-info": {
     title: "Antigravity 情報局",
     description:

@@ -245,6 +245,14 @@ const paletteItems: PaletteItem[] = [
     icon: Sparkles,
   },
   {
+    id: "android-info",
+    title: "Android情報局",
+    category: "ツール & ガイド",
+    href: "/android-info",
+    description: "Google Android 開発の入口（Android Studio / Kotlin / Jetpack Compose / Google Play Console / AOSP）・最新 Android バージョンと API レベル・開発者登録と手数料・技術解説・実務の流れ・FAQ（社内お知らせ等は工事中）",
+    icon: Sparkles,
+  },
+  {
     id: "ios-info",
     title: "iOS情報局",
     category: "ツール & ガイド",

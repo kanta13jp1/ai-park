@@ -91,6 +91,13 @@ const siteSearchIndex: SearchIndexItem[] = [
     keywords: ["情報局", "codex", "openai", "コーディングエージェント", "cli", "agents.md", "config.toml", "モデル比較", "機能解説", "実行例", "コマンド", "faq", "skills", "mcp", "hooks", "サンドボックス", "承認", "サブエージェント", "料金プラン", "相談", "サポート"],
   },
   {
+    title: "Android情報局",
+    category: "サポート",
+    href: "/android-info",
+    description: "Google の Android アプリ開発（Android Studio・Kotlin / Jetpack Compose・Google Play Console・Play App Signing・ターゲット API 要件・データ セーフティ申告・開発者登録と手数料・手続き早見表/チェックリスト・FAQ）を掲載中（社内向けお知らせ・社内FAQは工事中）",
+    keywords: ["情報局", "android", "アンドロイド", "google", "グーグル", "android studio", "kotlin", "コトリン", "jetpack compose", "compose", "google play", "play console", "play ストア", "aab", "app bundle", "署名", "play app signing", "ターゲットapi", "api レベル", "データセーフティ", "手数料", "開発者登録", "aosp", "faq", "相談", "サポート"],
+  },
+  {
     title: "iOS情報局",
     category: "サポート",
     href: "/ios-info",

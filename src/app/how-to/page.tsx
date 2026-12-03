@@ -111,6 +111,18 @@ export default function HowToPage() {
       highlights: "OpenAI 公式ドキュメントに基づく Codex のサーフェス・モデル・機能解説ハブ（社内お知らせ等は準備中）",
     },
     {
+      id: "android-info",
+      title: "Android情報局",
+      desc: "Google の Android アプリ開発（Android Studio・Kotlin / Jetpack Compose・Google Play Console・公開とテスト配布）の公式仕様に基づく技術解説・実務の流れはこちら！",
+      icon: <Sparkles className="text-green-600" size={32} />,
+      iconBg: "bg-green-50 border-green-100",
+      href: "/android-info",
+      badge: "🚧 工事中",
+      badgeColor: "bg-green-100 text-green-700",
+      tags: ["Android", "Google", "Kotlin", "Jetpack Compose", "Google Play"],
+      highlights: "Google 公式ドキュメントに基づく Android 開発の入口・技術解説・公開と配布の実務ハブ（社内お知らせ等は準備中）",
+    },
+    {
       id: "ios-info",
       title: "iOS情報局",
       desc: "Apple の iOS アプリ開発（Xcode・Swift / SwiftUI・App Store Connect・審査と配布）の公式仕様に基づく技術解説・実務の流れはこちら！",
@@ -550,6 +562,19 @@ export default function HowToPage() {
                   <span className="flex items-center gap-2">
                     <Sparkles size={16} className="text-teal-300" />
                     Codex情報局
+                  </span>
+                  <ChevronRight size={14} className="text-slate-400 group-hover/q:text-white group-hover/q:translate-x-0.5 transition-transform" />
+                </Link>
+
+                <Link
+                  href="/android-info"
+                  onClick={() => playCyberClick()}
+                  onMouseEnter={() => playCyberHover()}
+                  className="flex items-center justify-between gap-3 px-4 py-3 bg-white/5 hover:bg-white/15 border border-white/10 rounded-2xl text-xs font-bold text-white transition-all group/q active:scale-95 shadow-2xs"
+                >
+                  <span className="flex items-center gap-2">
+                    <Sparkles size={16} className="text-green-300" />
+                    Android情報局
                   </span>
                   <ChevronRight size={14} className="text-slate-400 group-hover/q:text-white group-hover/q:translate-x-0.5 transition-transform" />
                 </Link>
