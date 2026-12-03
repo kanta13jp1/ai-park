@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-02T01:31:52.791Z",
-  "lastSyncedAtFormatted": "2026/12/2 10:31:52",
+  "lastSyncedAt": "2026-12-03T06:31:10.082Z",
+  "lastSyncedAtFormatted": "2026/12/3 15:31:10",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 54,
@@ -17,27 +17,277 @@
   ],
   "items": [
     {
-      "id": "live-latentspace-ainews-amazon-ergo-1-1t-a55b-new-us-open-weights",
-      "title": "Latent Space: [AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "date": "2026/12/02",
+      "id": "live-huggingface-visionpsy2-blog",
+      "title": "Hugging Face: VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "date": "2026/12/03",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-ainews-nsa-frontier-labs-and-hyperscalers-raise-",
+      "title": "Latent Space: [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "date": "2026/12/03",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "December 1, 2026 — Amazon, the open frontier lab?",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "sourceUrl": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
       "tags": [
         "Latent Space",
         "AI Engineering",
         "Agentic AI",
         "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-why_llms_may_get_the_scientific_method_before_th",
+      "title": "Latent Space: 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "date": "2026/12/03",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri,...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-the-demand-for-frontier-intelligence",
+      "title": "OpenAI: The demand for frontier intelligence",
+      "date": "2026/12/02",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「The demand for frontier intelligence」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-leave-a-nest",
+      "title": "OpenAI: How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "date": "2026/12/02",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Leave a Nest’s CIO caught an outdated slide with his dot」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/business/customer-stories/leave-a-nest",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-expanding-our-salesforce-partnership",
+      "title": "OpenAI: OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "date": "2026/12/02",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT...」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-mistral-keyrings-textorca-watermark",
+      "title": "Mistral AI: Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "date": "2026/12/02",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Mistral AI 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Mistral AIの公式発表「Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a...」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "セキュリティ担当"
+      ],
+      "sourceName": "Mistral AI Official Feed",
+      "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "tags": [
+        "Mistral AI",
+        "Open Weights",
+        "基盤モデル",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-mistral-content-authenticity",
+      "title": "Mistral AI: Content authenticity and detection tools for generative AI transparency",
+      "date": "2026/12/02",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Mistral AI 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Mistral AIの公式発表「Content authenticity and detection tools for generative AI transparency」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "セキュリティ担当"
+      ],
+      "sourceName": "Mistral AI Official Feed",
+      "sourceUrl": "https://mistral.ai/news/content-authenticity/",
+      "tags": [
+        "Mistral AI",
+        "Open Weights",
+        "基盤モデル",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-molmoweb2",
+      "title": "Hugging Face: Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "date": "2026/12/02",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-ai-how-do-you-build-securely-when-ai-is-writing-mor",
+      "title": "GitHub Blog (AI & ML): How do you build securely when AI is writing more of the code?",
+      "date": "2026/12/02",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub...",
+      "impactForStaff": "GitHub公式AIブログ「How do you build securely when AI is writing more of the code?」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-figma-how-we-secure-figmas-multiplayer-agent-platform",
+      "title": "Figma Blog: How we secure Figma’s multiplayer agent platform",
+      "date": "2026/12/02",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent.",
+      "impactForStaff": "Figma公式ブログ「How we secure Figma’s multiplayer agent platform」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
+      "recommendedFor": [
+        "デザイナー",
+        "フロントエンド開発者",
+        "プロダクトマネージャー"
+      ],
+      "sourceName": "Figma Blog Official Feed",
+      "sourceUrl": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
+      "tags": [
+        "Figma",
+        "UI/UX",
+        "Design System",
+        "デザイン連携"
       ],
       "isLiveSynced": true
     },
@@ -92,106 +342,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-openai-aws-reinvent-2026",
-      "title": "OpenAI: OpenAI and AWS expand partnership at re:Invent",
-      "date": "2026/12/01",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「OpenAI and AWS expand partnership at re:Invent」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/openai-aws-reinvent-2026",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-mistral-voxtral-transcribe-3-tech-deep-dive",
-      "title": "Mistral AI: Voxtral Transcribe 3: Under the hood.",
-      "date": "2026/12/01",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
-      "impactForStaff": "Mistral AIの公式発表「Voxtral Transcribe 3: Under the hood.」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "セキュリティ担当"
-      ],
-      "sourceName": "Mistral AI Official Feed",
-      "sourceUrl": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
-      "tags": [
-        "Mistral AI",
-        "Open Weights",
-        "基盤モデル",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-dr-tulu2",
-      "title": "Hugging Face: Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "date": "2026/12/01",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Introducing DR Tulu 2: An open deep research agent trained in diverse simulated...」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-cuga-lessons-from-vakra",
-      "title": "Hugging Face: Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "date": "2026/12/01",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Harness Engineering Through Configuration: What VAKRA Taught CUGA」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-figma-australia-team-collaboration-ai-adoption",
       "title": "Figma Blog: Australia is one of Figma’s most collaborative and AI-forward markets",
       "date": "2026/12/01",
@@ -217,106 +367,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-how_gemini_4_put_google_deepmind_back_at_the_fro",
-      "title": "Latent Space: How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "date": "2026/12/01",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-netomi-2026",
-      "title": "OpenAI: Netomi unlocks the agentic web for the enterprise",
-      "date": "2026/11/30",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Netomi unlocks the agentic web for the enterprise」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/business/customer-stories/netomi-2026",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-people-must-remain-in-control-of-the-future",
-      "title": "OpenAI: People must remain in control of the future",
-      "date": "2026/11/30",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「People must remain in control of the future」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-mistral-mistral-multimodal-embed",
-      "title": "Mistral AI: Introducing Mistral Multimodal Embed",
-      "date": "2026/11/30",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
-      "impactForStaff": "Mistral AIの公式発表「Introducing Mistral Multimodal Embed」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "セキュリティ担当"
-      ],
-      "sourceName": "Mistral AI Official Feed",
-      "sourceUrl": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "tags": [
-        "Mistral AI",
-        "Open Weights",
-        "基盤モデル",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-github-ai-more-agents-fewer-blind-spots-inside-github-copi",
       "title": "GitHub Blog (AI & ML): More agents, fewer blind spots: Inside GitHub Copilot code review",
       "date": "2026/11/30",
@@ -333,31 +383,6 @@
       ],
       "sourceName": "GitHub Blog (AI & ML) Official Feed",
       "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-private-vulnerability-reporting-is-reshaping-ope",
-      "title": "GitHub Blog (AI & ML): Private vulnerability reporting is reshaping open source security on GitHub",
-      "date": "2026/11/30",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability...",
-      "impactForStaff": "GitHub公式AIブログ「Private vulnerability reporting is reshaping open source security on GitHub」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "tags": [
         "GitHub",
         "AI Coding",
@@ -491,31 +516,6 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-figma-introducing-figma-agent-in-figjam-and-slides",
-      "title": "Figma Blog: The Figma agent is now available in FigJam and Slides",
-      "date": "2026/11/23",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Whether you’re exploring an idea, preparing for a meeting, or presenting your designs, the Figma agent can help you move work forward.",
-      "impactForStaff": "Figma公式ブログ「The Figma agent is now available in FigJam and Slides」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
-      "recommendedFor": [
-        "デザイナー",
-        "フロントエンド開発者",
-        "プロダクトマネージャー"
-      ],
-      "sourceName": "Figma Blog Official Feed",
-      "sourceUrl": "https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/",
-      "tags": [
-        "Figma",
-        "UI/UX",
-        "Design System",
-        "デザイン連携"
       ],
       "isLiveSynced": true
     },
