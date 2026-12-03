@@ -245,6 +245,14 @@ const paletteItems: PaletteItem[] = [
     icon: Sparkles,
   },
   {
+    id: "ios-info",
+    title: "iOS情報局",
+    category: "ツール & ガイド",
+    href: "/ios-info",
+    description: "Apple iOS 開発の入口（Xcode / Swift Playgrounds / App Store Connect / TestFlight）・最新 iOS バージョン・メンバーシップ・技術解説・実務の流れ・FAQ（社内お知らせ等は工事中）",
+    icon: Sparkles,
+  },
+  {
     id: "shikaku-info",
     title: "資格情報局",
     category: "ツール & ガイド",

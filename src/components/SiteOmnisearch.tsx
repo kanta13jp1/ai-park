@@ -91,6 +91,13 @@ const siteSearchIndex: SearchIndexItem[] = [
     keywords: ["情報局", "codex", "openai", "コーディングエージェント", "cli", "agents.md", "config.toml", "モデル比較", "機能解説", "実行例", "コマンド", "faq", "skills", "mcp", "hooks", "サンドボックス", "承認", "サブエージェント", "料金プラン", "相談", "サポート"],
   },
   {
+    title: "iOS情報局",
+    category: "サポート",
+    href: "/ios-info",
+    description: "Apple の iOS アプリ開発（Xcode・Swift / SwiftUI・App Store Connect・TestFlight・審査ガイドライン・プライバシー申告・メンバーシップと料金・手続き早見表/チェックリスト・FAQ）を掲載中（社内向けお知らせ・社内FAQは工事中）",
+    keywords: ["情報局", "ios", "アイオーエス", "apple", "アップル", "iphone", "ipad", "xcode", "swift", "swiftui", "app store", "app store connect", "testflight", "審査", "ガイドライン", "プライバシー", "署名", "証明書", "開発者プログラム", "メンバーシップ", "wwdc", "faq", "相談", "サポート"],
+  },
+  {
     title: "資格情報局",
     category: "資格・学習",
     href: "/shikaku-info",

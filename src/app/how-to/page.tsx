@@ -111,6 +111,18 @@ export default function HowToPage() {
       highlights: "OpenAI 公式ドキュメントに基づく Codex のサーフェス・モデル・機能解説ハブ（社内お知らせ等は準備中）",
     },
     {
+      id: "ios-info",
+      title: "iOS情報局",
+      desc: "Apple の iOS アプリ開発（Xcode・Swift / SwiftUI・App Store Connect・審査と配布）の公式仕様に基づく技術解説・実務の流れはこちら！",
+      icon: <Sparkles className="text-blue-600" size={32} />,
+      iconBg: "bg-blue-50 border-blue-100",
+      href: "/ios-info",
+      badge: "🚧 工事中",
+      badgeColor: "bg-blue-100 text-blue-700",
+      tags: ["iOS", "Apple", "Xcode", "Swift", "SwiftUI"],
+      highlights: "Apple 公式ドキュメントに基づく iOS 開発の入口・技術解説・申請と配布の実務ハブ（社内お知らせ等は準備中）",
+    },
+    {
       id: "shikaku-info",
       title: "資格情報局",
       desc: "法務・税務・財務・経理などの資格取得に向けた学習コンテンツと、各資格の公式試験情報・過去問題へのリンク集はこちら！",
@@ -538,6 +550,19 @@ export default function HowToPage() {
                   <span className="flex items-center gap-2">
                     <Sparkles size={16} className="text-teal-300" />
                     Codex情報局
+                  </span>
+                  <ChevronRight size={14} className="text-slate-400 group-hover/q:text-white group-hover/q:translate-x-0.5 transition-transform" />
+                </Link>
+
+                <Link
+                  href="/ios-info"
+                  onClick={() => playCyberClick()}
+                  onMouseEnter={() => playCyberHover()}
+                  className="flex items-center justify-between gap-3 px-4 py-3 bg-white/5 hover:bg-white/15 border border-white/10 rounded-2xl text-xs font-bold text-white transition-all group/q active:scale-95 shadow-2xs"
+                >
+                  <span className="flex items-center gap-2">
+                    <Sparkles size={16} className="text-blue-300" />
+                    iOS情報局
                   </span>
                   <ChevronRight size={14} className="text-slate-400 group-hover/q:text-white group-hover/q:translate-x-0.5 transition-transform" />
                 </Link>

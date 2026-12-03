@@ -94,6 +94,11 @@ export const ROUTE_METADATA: Record<string, RouteMetaEntry> = {
     title: "現場のAI活用インタビュー（準備中）",
     description: "社内の実践者インタビュー記事の取材・公開に向けた準備および立候補受付ページ",
   },
+  "/ios-info": {
+    title: "iOS 情報局",
+    description:
+      "Apple の iOS アプリ開発（Xcode・Swift / SwiftUI・App Store Connect・TestFlight・審査ガイドライン・プライバシー申告・メンバーシップ）の公式仕様に基づく技術解説・実務の流れ・FAQ（社内お知らせ等は工事中）",
+  },
   "/ipa-info": {
     title: "情報処理技術者試験情報局",
     description: "IPA 情報処理技術者試験・安全確保支援士 全 13 区分（IP / SG / FE / AP / 高度9区分）統合学習ハブ",
