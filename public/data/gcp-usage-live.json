@@ -161,7 +161,7 @@
     "authVerified": false,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-04 07:44",
+    "lastAuditCheck": "2026-12-04 20:58",
     "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)",
     "lastSyncError": "invalid_rapt"
   }
