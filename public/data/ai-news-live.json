@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-03T06:31:10.082Z",
-  "lastSyncedAtFormatted": "2026/12/3 15:31:10",
+  "lastSyncedAt": "2026-12-04T07:35:34.569Z",
+  "lastSyncedAtFormatted": "2026/12/4 16:35:34",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 54,
@@ -17,22 +17,22 @@
   ],
   "items": [
     {
-      "id": "live-huggingface-visionpsy2-blog",
-      "title": "Hugging Face: VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "date": "2026/12/03",
+      "id": "live-huggingface-qwen4",
+      "title": "Hugging Face: Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "date": "2026/12/04",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "tech",
       "importanceLabel": "技術解説",
       "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "impactForStaff": "Hugging Face公式ブログ「Welcome Qwen 4: Cutting-edge intelligence on-device」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
       "recommendedFor": [
         "エンジニア",
         "データサイエンティスト",
         "アーキテクト"
       ],
       "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "sourceUrl": "https://huggingface.co/blog/qwen4",
       "tags": [
         "Hugging Face",
         "OSS AI",
@@ -42,22 +42,22 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-ainews-nsa-frontier-labs-and-hyperscalers-raise-",
-      "title": "Latent Space: [AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-      "date": "2026/12/03",
+      "id": "live-latentspace-ainews-bots-drive-cognition-to-78b-baseten-at-30",
+      "title": "Latent Space: [AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "date": "2026/12/04",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "sourceUrl": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -67,22 +67,22 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-why_llms_may_get_the_scientific_method_before_th",
-      "title": "Latent Space: 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "date": "2026/12/03",
+      "id": "live-latentspace-deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer",
+      "title": "Latent Space: Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "date": "2026/12/04",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri,...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+      "sourceUrl": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -92,22 +92,48 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-the-demand-for-frontier-intelligence",
-      "title": "OpenAI: The demand for frontier intelligence",
-      "date": "2026/12/02",
+      "id": "live-antigravity-autonomous-codebase-optimization-with-teamwork",
+      "title": "Google Antigravity: Autonomous Codebase Optimization with Antigravity & Gemini",
+      "date": "2026/12/03",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Google Antigravityの最新アップデート「Autonomous Codebase Optimization with Antigravity & Gemini」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "モバイル開発者",
+        "セキュリティ担当"
+      ],
+      "sourceName": "Google Antigravity Official Feed",
+      "sourceUrl": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork",
+      "tags": [
+        "Google Antigravity",
+        "Custom Agents",
+        "Plugins",
+        "公式ブログ"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-how-we-measure-alignment",
+      "title": "OpenAI: How we measure alignment",
+      "date": "2026/12/03",
       "category": "model",
       "categoryLabel": "基盤モデル・LLM",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「The demand for frontier intelligence」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How we measure alignment」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
       "recommendedFor": [
         "全社員",
         "エンジニア",
         "ライター"
       ],
       "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
       "tags": [
         "OpenAI",
         "ChatGPT",
@@ -117,22 +143,22 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-leave-a-nest",
-      "title": "OpenAI: How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "date": "2026/12/02",
+      "id": "live-openai-intuit",
+      "title": "OpenAI: Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "date": "2026/12/03",
       "category": "model",
       "categoryLabel": "基盤モデル・LLM",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Leave a Nest’s CIO caught an outdated slide with his dot」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Intuit and OpenAI build NightFalcon to secure complex workflows」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
       "recommendedFor": [
         "全社員",
         "エンジニア",
         "ライター"
       ],
       "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/business/customer-stories/leave-a-nest",
+      "sourceUrl": "https://openai.com/business/customer-stories/intuit",
       "tags": [
         "OpenAI",
         "ChatGPT",
@@ -142,27 +168,102 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-expanding-our-salesforce-partnership",
-      "title": "OpenAI: OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "date": "2026/12/02",
+      "id": "live-openai-pillsbury",
+      "title": "OpenAI: Pillsbury is rethinking access to its collective legal knowledge",
+      "date": "2026/12/03",
       "category": "model",
       "categoryLabel": "基盤モデル・LLM",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT...」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Pillsbury is rethinking access to its collective legal knowledge」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
       "recommendedFor": [
         "全社員",
         "エンジニア",
         "ライター"
       ],
       "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "sourceUrl": "https://openai.com/business/customer-stories/pillsbury",
       "tags": [
         "OpenAI",
         "ChatGPT",
         "Codex",
         "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-mistral-mistral-crash-dynamics",
+      "title": "Mistral AI: Introducing Mistral Crash Dynamics.",
+      "date": "2026/12/03",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "impactForStaff": "Mistral AIの公式発表「Introducing Mistral Crash Dynamics.」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "セキュリティ担当"
+      ],
+      "sourceName": "Mistral AI Official Feed",
+      "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
+      "tags": [
+        "Mistral AI",
+        "Open Weights",
+        "基盤モデル",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-molmo3",
+      "title": "Hugging Face: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "date": "2026/12/03",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-figma-how-to-prevent-drift-in-your-design-system",
+      "title": "Figma Blog: How to prevent drift in your design system",
+      "date": "2026/12/03",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Generated code can look right while losing the connections that make a design system maintainable. Here’s how to make sure your agent is using your components the way it should.",
+      "impactForStaff": "Figma公式ブログ「How to prevent drift in your design system」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
+      "recommendedFor": [
+        "デザイナー",
+        "フロントエンド開発者",
+        "プロダクトマネージャー"
+      ],
+      "sourceName": "Figma Blog Official Feed",
+      "sourceUrl": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/",
+      "tags": [
+        "Figma",
+        "UI/UX",
+        "Design System",
+        "デザイン連携"
       ],
       "isLiveSynced": true
     },
@@ -188,56 +289,6 @@
         "Open Weights",
         "基盤モデル",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-mistral-content-authenticity",
-      "title": "Mistral AI: Content authenticity and detection tools for generative AI transparency",
-      "date": "2026/12/02",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Mistral AI 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Mistral AIの公式発表「Content authenticity and detection tools for generative AI transparency」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "セキュリティ担当"
-      ],
-      "sourceName": "Mistral AI Official Feed",
-      "sourceUrl": "https://mistral.ai/news/content-authenticity/",
-      "tags": [
-        "Mistral AI",
-        "Open Weights",
-        "基盤モデル",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-molmoweb2",
-      "title": "Hugging Face: Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-      "date": "2026/12/02",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/allenai/molmoweb2",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
@@ -338,31 +389,6 @@
         "Frontier AI",
         "Gemini",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-figma-australia-team-collaboration-ai-adoption",
-      "title": "Figma Blog: Australia is one of Figma’s most collaborative and AI-forward markets",
-      "date": "2026/12/01",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "According to Figma’s new research, Australia is ahead of the global average on team collaboration and AI adoption. The quality of AI output is the next challenge.",
-      "impactForStaff": "Figma公式ブログ「Australia is one of Figma’s most collaborative and AI-forward markets」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
-      "recommendedFor": [
-        "デザイナー",
-        "フロントエンド開発者",
-        "プロダクトマネージャー"
-      ],
-      "sourceName": "Figma Blog Official Feed",
-      "sourceUrl": "https://www.figma.com/blog/australia-team-collaboration-ai-adoption/",
-      "tags": [
-        "Figma",
-        "UI/UX",
-        "Design System",
-        "デザイン連携"
       ],
       "isLiveSynced": true
     },
@@ -511,32 +537,6 @@
       ],
       "sourceName": "Google Antigravity Official Feed",
       "sourceUrl": "https://antigravity.google/blog/plugin-ecosystem-momentum",
-      "tags": [
-        "Google Antigravity",
-        "Custom Agents",
-        "Plugins",
-        "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-antigravity-gemini-4-neon-in-google-antigravity",
-      "title": "Google Antigravity: Gemini 4 Neon in Google Antigravity",
-      "date": "2026/11/18",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Google Antigravityの最新アップデート「Gemini 4 Neon in Google Antigravity」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "モバイル開発者",
-        "セキュリティ担当"
-      ],
-      "sourceName": "Google Antigravity Official Feed",
-      "sourceUrl": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity",
       "tags": [
         "Google Antigravity",
         "Custom Agents",
