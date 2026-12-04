@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-04T07:35:34.569Z",
-  "lastSyncedAtFormatted": "2026/12/4 16:35:34",
+  "lastSyncedAt": "2026-12-04T20:27:07.668Z",
+  "lastSyncedAtFormatted": "2026/12/5 5:27:07",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 54,
@@ -16,6 +16,56 @@
     "Import AI Official Feed"
   ],
   "items": [
+    {
+      "id": "live-openai-expanding-ai-access-california-government",
+      "title": "OpenAI: Expanding AI access for California’s public servants",
+      "date": "2026/12/04",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Expanding AI access for California’s public servants」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-ash-a-compact-robot-model",
+      "title": "Hugging Face: Ash: a leading Physical AI model built for the edge",
+      "date": "2026/12/04",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Ash: a leading Physical AI model built for the edge」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-huggingface-qwen4",
       "title": "Hugging Face: Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -42,22 +92,22 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-ainews-bots-drive-cognition-to-78b-baseten-at-30",
-      "title": "Latent Space: [AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "id": "live-latentspace-inside-ode-with-anthropic-s-1-5b-ai-services-bet",
+      "title": "Latent Space: Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
       "date": "2026/12/04",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "sourceUrl": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -67,22 +117,22 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer",
-      "title": "Latent Space: Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "id": "live-latentspace-inside_artificial_analysis_v5_how_the_ai_leaderb",
+      "title": "Latent Space: Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
       "date": "2026/12/04",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "sourceUrl": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -168,31 +218,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-pillsbury",
-      "title": "OpenAI: Pillsbury is rethinking access to its collective legal knowledge",
-      "date": "2026/12/03",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Pillsbury is rethinking access to its collective legal knowledge」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/business/customer-stories/pillsbury",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-mistral-mistral-crash-dynamics",
       "title": "Mistral AI: Introducing Mistral Crash Dynamics.",
       "date": "2026/12/03",
@@ -214,31 +239,6 @@
         "Open Weights",
         "基盤モデル",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-molmo3",
-      "title": "Hugging Face: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "date": "2026/12/03",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Molmo 3: Bringing 3D understanding and grounding to an open vision-language model」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/allenai/molmo3",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
