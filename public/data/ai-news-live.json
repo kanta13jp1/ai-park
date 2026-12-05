@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-05T06:35:00.887Z",
-  "lastSyncedAtFormatted": "2026/12/5 15:35:00",
+  "lastSyncedAt": "2026-12-05T19:59:54.108Z",
+  "lastSyncedAtFormatted": "2026/12/6 4:59:54",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 54,
@@ -16,6 +16,31 @@
     "Import AI Official Feed"
   ],
   "items": [
+    {
+      "id": "live-openai-joint-statement-recent-advances-cryptography",
+      "title": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "date": "2026/12/05",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Joint statement from OpenAI and Anthropic on recent advances in cryptography」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-ainews-anthropic-joins-openai-and-mai-to-shows-i",
       "title": "Latent Space: [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
@@ -189,31 +214,6 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-how-we-measure-alignment",
-      "title": "OpenAI: How we measure alignment",
-      "date": "2026/12/03",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How we measure alignment」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
       ],
       "isLiveSynced": true
     },
