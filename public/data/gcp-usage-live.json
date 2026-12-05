@@ -19,7 +19,7 @@
     "totalSpentUsd": 187.11,
     "grossCostUsd": 374,
     "trialDaysTotal": 90,
-    "trialDaysLeft": 26,
+    "trialDaysLeft": 25,
     "trialEndDate": "2026-12-31",
     "monthlyBudgetUsd": 50,
     "billingAccountStatus": "ACTIVE",
@@ -161,7 +161,7 @@
     "authVerified": false,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-05 14:05",
+    "lastAuditCheck": "2026-12-06 02:36",
     "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)",
     "lastSyncError": "invalid_rapt"
   }
