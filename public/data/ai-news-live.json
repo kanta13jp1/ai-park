@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-04T20:27:07.668Z",
-  "lastSyncedAtFormatted": "2026/12/5 5:27:07",
+  "lastSyncedAt": "2026-12-05T06:35:00.887Z",
+  "lastSyncedAtFormatted": "2026/12/5 15:35:00",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 54,
@@ -16,6 +16,31 @@
     "Import AI Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-ainews-anthropic-joins-openai-and-mai-to-shows-i",
+      "title": "Latent Space: [AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "date": "2026/12/05",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 4, 2026 — Is this loss?",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-openai-expanding-ai-access-california-government",
       "title": "OpenAI: Expanding AI access for California’s public servants",
@@ -33,6 +58,31 @@
       ],
       "sourceName": "OpenAI Official Feed",
       "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-sierra-internal-ai-codex",
+      "title": "OpenAI: Sierra completes 3 months of work in 2 days with Codex",
+      "date": "2026/12/04",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Sierra completes 3 months of work in 2 days with Codex」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "tags": [
         "OpenAI",
         "ChatGPT",
@@ -117,31 +167,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-inside_artificial_analysis_v5_how_the_ai_leaderb",
-      "title": "Latent Space: Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "date": "2026/12/04",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-antigravity-autonomous-codebase-optimization-with-teamwork",
       "title": "Google Antigravity: Autonomous Codebase Optimization with Antigravity & Gemini",
       "date": "2026/12/03",
@@ -184,31 +209,6 @@
       ],
       "sourceName": "OpenAI Official Feed",
       "sourceUrl": "https://openai.com/index/how-we-measure-alignment",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-intuit",
-      "title": "OpenAI: Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "date": "2026/12/03",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Intuit and OpenAI build NightFalcon to secure complex workflows」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/business/customer-stories/intuit",
       "tags": [
         "OpenAI",
         "ChatGPT",
