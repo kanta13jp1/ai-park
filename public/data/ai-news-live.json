@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-06T06:21:14.583Z",
-  "lastSyncedAtFormatted": "2026/12/6 15:21:14",
+  "lastSyncedAt": "2026-12-06T19:59:20.619Z",
+  "lastSyncedAtFormatted": "2026/12/7 4:59:20",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 54,
@@ -17,22 +17,22 @@
   ],
   "items": [
     {
-      "id": "live-latentspace-top_100_papers_of_2026_neurips_2026_preview_with",
-      "title": "Latent Space: Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "id": "live-latentspace-neurips_2026_preview_alphaxiv_s_top_100_papers_o",
+      "title": "Latent Space: NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "date": "2026/12/06",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+      "sourceUrl": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
       "tags": [
         "Latent Space",
         "AI Engineering",
