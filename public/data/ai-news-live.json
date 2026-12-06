@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-05T19:59:54.108Z",
-  "lastSyncedAtFormatted": "2026/12/6 4:59:54",
+  "lastSyncedAt": "2026-12-06T06:21:14.583Z",
+  "lastSyncedAtFormatted": "2026/12/6 15:21:14",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 54,
@@ -16,6 +16,31 @@
     "Import AI Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-top_100_papers_of_2026_neurips_2026_preview_with",
+      "title": "Latent Space: Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "date": "2026/12/06",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-openai-joint-statement-recent-advances-cryptography",
       "title": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -167,40 +192,15 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-inside-ode-with-anthropic-s-1-5b-ai-services-bet",
-      "title": "Latent Space: Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "date": "2026/12/04",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-antigravity-autonomous-codebase-optimization-with-teamwork",
-      "title": "Google Antigravity: Autonomous Codebase Optimization with Antigravity & Gemini",
+      "title": "Google Antigravity: Autonomous codebase optimization with Antigravity and Gemini",
       "date": "2026/12/03",
       "category": "google",
       "categoryLabel": "Google / Antigravity",
       "importance": "hot",
       "importanceLabel": "HOT 🔥",
       "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Google Antigravityの最新アップデート「Autonomous Codebase Optimization with Antigravity & Gemini」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
+      "impactForStaff": "Google Antigravityの最新アップデート「Autonomous codebase optimization with Antigravity and Gemini」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
       "recommendedFor": [
         "全社員",
         "エンジニア",
@@ -521,14 +521,14 @@
     },
     {
       "id": "live-antigravity-plugin-ecosystem-momentum",
-      "title": "Google Antigravity: Expanding the Antigravity Plugin Ecosystem",
+      "title": "Google Antigravity: Expanding the Antigravity plugin ecosystem",
       "date": "2026/11/23",
       "category": "google",
       "categoryLabel": "Google / Antigravity",
       "importance": "hot",
       "importanceLabel": "HOT 🔥",
       "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Google Antigravityの最新アップデート「Expanding the Antigravity Plugin Ecosystem」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
+      "impactForStaff": "Google Antigravityの最新アップデート「Expanding the Antigravity plugin ecosystem」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
       "recommendedFor": [
         "全社員",
         "エンジニア",
