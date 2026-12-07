@@ -2,7 +2,7 @@ export interface AINewsItem {
   id: string;
   title: string;
   date: string;
-  category: "internal" | "google" | "model" | "agent_mcp" | "industry";
+  category: "internal" | "google" | "model" | "agent_mcp" | "industry" | "muse";
   categoryLabel: string;
   importance: "hot" | "official" | "release" | "tech";
   importanceLabel: string;
@@ -21,6 +21,7 @@ export const aiNewsCategoryMaster = [
   { id: "model", label: "基盤モデル・LLM" },
   { id: "agent_mcp", label: "開発エージェント・MCP" },
   { id: "industry", label: "業界・最新技術" },
+  { id: "muse", label: "Meta / Muse" },
 ] as const;
 
 export const aiNewsMaster: AINewsItem[] = [

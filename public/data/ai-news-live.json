@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-07T06:50:29.278Z",
-  "lastSyncedAtFormatted": "2026/12/7 15:50:29",
+  "lastSyncedAt": "2026-12-07T10:47:07.864Z",
+  "lastSyncedAtFormatted": "2026/12/7 19:47:07",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 54,
+  "totalCount": 57,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -13,7 +13,8 @@
     "GitHub Blog (AI & ML) Official Feed",
     "Figma Blog Official Feed",
     "Latent Space Official Feed",
-    "Import AI Official Feed"
+    "Import AI Official Feed",
+    "Meta Newsroom (Muse) Official Feed"
   ],
   "items": [
     {
@@ -268,6 +269,30 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-meta-muse-meet-muse-charm-the-on-the-go-device-made-just-f",
+      "title": "Meta Newsroom (Muse): Meet Muse Charm, the First Device Made Just for Your Muse",
+      "date": "2026/12/03",
+      "category": "muse",
+      "categoryLabel": "Meta / Muse",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom.",
+      "impactForStaff": "Meta公式発表「Meet Muse Charm, the First Device Made Just for Your Muse」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Meta Newsroom (Muse) Official Feed",
+      "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+      "tags": [
+        "Meta",
+        "Muse",
+        "パーソナルAIエージェント",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-mistral-keyrings-textorca-watermark",
       "title": "Mistral AI: Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
       "date": "2026/12/02",
@@ -418,6 +443,31 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-importai-import-ai-483-googles-self-healing",
+      "title": "Import AI: Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "date": "2026/11/30",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "What else reaches back in time besides AI?",
+      "impactForStaff": "Import AI「Import AI 483: Google's self-healing datacenter; autonomous electrical engineering;...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
+      "recommendedFor": [
+        "エンジニア",
+        "リサーチャー",
+        "企画担当"
+      ],
+      "sourceName": "Import AI Official Feed",
+      "sourceUrl": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+      "tags": [
+        "Import AI",
+        "AI Research",
+        "AI安全性",
+        "先端動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-deepmind-interpreting-mass-spectra-with-google-antigravit",
       "title": "Google DeepMind: From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "date": "2026/11/24",
@@ -491,6 +541,30 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-meta-muse-introducing-muse-in-the-uk-a-personal-ai-agent-y",
+      "title": "Meta Newsroom (Muse): Introducing Muse in the UK: A Personal AI Agent You Control",
+      "date": "2026/11/24",
+      "category": "muse",
+      "categoryLabel": "Meta / Muse",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom.",
+      "impactForStaff": "Meta公式発表「Introducing Muse in the UK: A Personal AI Agent You Control」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Meta Newsroom (Muse) Official Feed",
+      "sourceUrl": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+      "tags": [
+        "Meta",
+        "Muse",
+        "パーソナルAIエージェント",
+        "公式発表"
       ],
       "isLiveSynced": true
     },

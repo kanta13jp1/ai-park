@@ -228,6 +228,12 @@ export default function AiNewsPage() {
             🤖 {label}
           </span>
         );
+      case "muse":
+        return (
+          <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-blue-50 text-blue-700 border border-blue-200/70">
+            ✨ {label}
+          </span>
+        );
       default:
         return (
           <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-slate-100 text-slate-700 border border-slate-200">

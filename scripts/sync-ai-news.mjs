@@ -1,7 +1,7 @@
 /**
  * sync-ai-news.mjs
  * 各社公式フィード（Google DeepMind, Google Antigravity, OpenAI, Mistral AI, Hugging Face,
- * GitHub AI, Figma, Latent Space, The Gradient, Import AI 等）を自動巡回し、
+ * GitHub AI, Figma, Latent Space, The Gradient, Import AI, Meta Newsroom 等）を自動巡回し、
  * 最新AIニュースを public/data/ai-news-live.json に自動反映するデータパイプラインスクリプト。
  * ベースニュースは src/data/ai-news.ts (aiNewsMaster) を唯一の情報源（SSOT）として参照する。
  */
@@ -255,6 +255,23 @@ const FEED_CONFIGS = [
       `Import AI「${formatTitleForQuote(title)}」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。`,
     tagGenerator: () => ['Import AI', 'AI Research', 'AI安全性', '先端動向'],
   },
+  {
+    // Meta Newsroom 公式RSS（https://about.fb.com/news/feed/）は Meta 全般のニュースを含むため、
+    // titleIncludes でタイトルに「Muse」を含む記事のみを取り込む（Muse 関連以外は対象外）。
+    feedId: 'meta-muse',
+    name: 'Meta Newsroom (Muse)',
+    url: 'https://about.fb.com/news/feed/',
+    titleIncludes: 'Muse',
+    category: 'muse',
+    categoryLabel: 'Meta / Muse',
+    defaultImportance: 'official',
+    defaultImportanceLabel: '公式発表',
+    maxItems: 3,
+    defaultAudience: ['全社員', 'エンジニア'],
+    impactGenerator: (title) =>
+      `Meta公式発表「${formatTitleForQuote(title)}」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。`,
+    tagGenerator: () => ['Meta', 'Muse', 'パーソナルAIエージェント', '公式発表'],
+  },
 ];
 
 async function fetchFeedSafe(config) {
@@ -281,8 +298,18 @@ async function fetchFeedSafe(config) {
     const parsed = parseFeedXml(xmlText);
     console.log(`[SUCCESS] Extracted ${parsed.length} items from ${config.name}`);
 
+    // titleIncludes 指定時は、タイトルにキーワードを含む記事のみを対象にする（大文字小文字を区別しない）
+    let candidates = parsed;
+    if (config.titleIncludes) {
+      const keyword = config.titleIncludes.toLowerCase();
+      candidates = parsed.filter((item) => item.title.toLowerCase().includes(keyword));
+      console.log(
+        `[INFO] titleIncludes "${config.titleIncludes}" matched ${candidates.length} items from ${config.name}`
+      );
+    }
+
     const limit = config.maxItems || 3;
-    return parsed.slice(0, limit).map((item, idx) => {
+    return candidates.slice(0, limit).map((item, idx) => {
       const urlSlug = (item.link || '')
         .split('?')[0]
         .replace(/\/$/, '')
