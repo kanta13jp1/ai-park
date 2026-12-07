@@ -253,6 +253,14 @@ const paletteItems: PaletteItem[] = [
     icon: Sparkles,
   },
   {
+    id: "github-info",
+    title: "GitHub情報局",
+    category: "ツール & ガイド",
+    href: "/github-info",
+    description: "GitHub の入口（GitHub Docs / Copilot / Actions / Codespaces / GitHub CLI）・プランと料金・プルリクエストとレビュー・セキュリティ機能・技術解説・実務の流れ・FAQ（社内お知らせ等は工事中）",
+    icon: Sparkles,
+  },
+  {
     id: "ios-info",
     title: "iOS情報局",
     category: "ツール & ガイド",

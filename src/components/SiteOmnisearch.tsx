@@ -98,6 +98,13 @@ const siteSearchIndex: SearchIndexItem[] = [
     keywords: ["情報局", "android", "アンドロイド", "google", "グーグル", "android studio", "kotlin", "コトリン", "jetpack compose", "compose", "google play", "play console", "play ストア", "aab", "app bundle", "署名", "play app signing", "ターゲットapi", "api レベル", "データセーフティ", "手数料", "開発者登録", "aosp", "faq", "相談", "サポート"],
   },
   {
+    title: "GitHub情報局",
+    category: "サポート",
+    href: "/github-info",
+    description: "GitHub（GitHub Docs・Copilot・Actions・Codespaces・GitHub CLI・プランと料金・プルリクエストとレビュー・Dependabot / コード スキャン / シークレット スキャン・手続き早見表/チェックリスト・FAQ）を掲載中（社内向けお知らせ・社内FAQは工事中）",
+    keywords: ["情報局", "github", "ギットハブ", "git", "ギット", "copilot", "コパイロット", "actions", "codespaces", "cli", "gh", "プルリクエスト", "pull request", "pr", "issue", "イシュー", "リポジトリ", "dependabot", "シークレットスキャン", "コードスキャン", "pages", "sponsors", "料金プラン", "faq", "相談", "サポート"],
+  },
+  {
     title: "iOS情報局",
     category: "サポート",
     href: "/ios-info",

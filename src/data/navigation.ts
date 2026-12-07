@@ -35,6 +35,7 @@ export const navigationSections: NavSection[] = [
       { name: "Codex情報局", href: "/codex-info", icon: "🤖", badge: "🚧 工事中" },
       { name: "Android情報局", href: "/android-info", icon: "🟢", badge: "🚧 工事中" },
       { name: "iOS情報局", href: "/ios-info", icon: "📱", badge: "🚧 工事中" },
+      { name: "GitHub情報局", href: "/github-info", icon: "🐙", badge: "🚧 工事中" },
       { name: "資格情報局", href: "/shikaku-info", icon: "📚", badge: "🚧 工事中" },
       { name: "AWS・クラウド情報局", href: "/aws-info", icon: "☁️", badge: "🚧 工事中" },
       { name: "GCP情報局", href: "/gcp-info", icon: "🌐", badge: "🚧 工事中" },

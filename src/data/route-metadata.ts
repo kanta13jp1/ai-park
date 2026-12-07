@@ -79,6 +79,11 @@ export const ROUTE_METADATA: Record<string, RouteMetaEntry> = {
     title: "GCP・Google Cloud情報局",
     description: "Google Cloud 認定全 11 資格（CDL / GAIL / ACE / ADP / PCA / PDE / PMLE / PCSE / PCDE / PCD / PCNE）統合学習ハブ",
   },
+  "/github-info": {
+    title: "GitHub 情報局",
+    description:
+      "GitHub（GitHub Docs・Copilot・Actions・Codespaces・GitHub CLI・プランと料金・Dependabot / コード スキャン / シークレット スキャン等のセキュリティ機能）の公式仕様に基づく技術解説・実務の流れ・FAQ（社内お知らせ等は工事中）",
+  },
   "/gemini-stats": {
     title: "Antigravity / Gemini 利用監視",
     description: "社内 Google Cloud プロジェクトの無料トライアル残高・課金推移・利用実績の自動同期ダッシュボード（β版）",

@@ -380,6 +380,18 @@ export const featureStatusMaster: FeatureStatusItem[] = [
     releaseCondition: "社内向けのお知らせ・よくある質問の作成",
   },
   {
+    id: "github-info",
+    name: "GitHub情報局",
+    href: "/github-info",
+    isVerified: false,
+    status: "in_development",
+    evidence: "",
+    currentBadge: "🚧 工事中",
+    disclaimer: "【一部工事中】GitHub 公式ドキュメントに基づく GitHub の技術解説・プランと料金・支援と課金の仕組み・実務の流れ・リファレンス/FAQ を掲載中。社内向けのお知らせ・社内固有のFAQは準備中です。",
+    releaseDate: "未定",
+    releaseCondition: "社内向けのお知らせ・よくある質問の作成",
+  },
+  {
     id: "shikaku-info",
     name: "資格情報局",
     href: "/shikaku-info",
