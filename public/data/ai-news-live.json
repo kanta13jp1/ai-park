@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-07T10:47:07.864Z",
-  "lastSyncedAtFormatted": "2026/12/7 19:47:07",
+  "lastSyncedAt": "2026-12-07T11:18:01.737Z",
+  "lastSyncedAtFormatted": "2026/12/7 20:18:01",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 57,
+  "totalCount": 66,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -14,9 +14,85 @@
     "Figma Blog Official Feed",
     "Latent Space Official Feed",
     "Import AI Official Feed",
-    "Meta Newsroom (Muse) Official Feed"
+    "Meta Newsroom (Muse) Official Feed",
+    "Claude Code Official Feed",
+    "OpenAI Codex Official Feed",
+    "Cursor Official Feed",
+    "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-openai-codex-rust-v01760-alpha33",
+      "title": "OpenAI Codex: 0.176.0-alpha.33",
+      "date": "2026/12/07",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.176.0-alpha.33</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.33」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01760-alpha32",
+      "title": "OpenAI Codex: 0.176.0-alpha.32",
+      "date": "2026/12/07",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.176.0-alpha.32</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.32」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-cursor-multiplayer-slack",
+      "title": "Cursor: Multiplayer Agents Everywhere you Work",
+      "date": "2026/12/07",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
+      "impactForStaff": "Cursorの公式アップデート「Multiplayer Agents Everywhere you Work」。AIエディタの新機能と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Cursor Official Feed",
+      "sourceUrl": "https://cursor.com/changelog/multiplayer-slack",
+      "tags": [
+        "Cursor",
+        "AI Coding",
+        "開発エージェント",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-aisys",
       "title": "Latent Space: The Case for AI Systems Engineering",
@@ -193,6 +269,78 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-claude-code-v21337",
+      "title": "Claude Code: v2.1.337",
+      "date": "2026/12/04",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>overflowY=\"scroll\"</code> for a mod's pane, unbound chords in <code>ui.key</code>, a spinner for a running <code>Progress</code>, and clickable file paths in a mod's Markdown</li> <li>Added <code>/plugin install...",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.337」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-copilot-2026-12-04-copilot-usage-metrics-api-adds-pull-r",
+      "title": "GitHub Copilot: Copilot usage metrics API adds user pull request activity",
+      "date": "2026/12/04",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull...",
+      "impactForStaff": "GitHub Copilotの公式アップデート「Copilot usage metrics API adds user pull request activity」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-copilot-2026-12-04-github-copilot-in-visual-studio-code-",
+      "title": "GitHub Copilot: GitHub Copilot in VS Code, November 2026 releases",
+      "date": "2026/12/04",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub Copilotの公式アップデート「GitHub Copilot in VS Code, November 2026 releases」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-antigravity-autonomous-codebase-optimization-with-teamwork",
       "title": "Google Antigravity: Autonomous codebase optimization with Antigravity and Gemini",
       "date": "2026/12/03",
@@ -288,6 +436,54 @@
         "Meta",
         "Muse",
         "パーソナルAIエージェント",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-claude-code-v21336",
+      "title": "Claude Code: v2.1.336",
+      "date": "2026/12/03",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console</li> <li>Added support for a base URL...",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.336」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-claude-code-v21335",
+      "title": "Claude Code: v2.1.335",
+      "date": "2026/12/03",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>claude mcp add --web</code> to add a remote MCP server as a claude.ai connector from your terminal, on paid plans</li> <li>Added Tab completion for <code>/model</code>, <code>/effort</code>, <code>/mcp</code>,...",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.335」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
         "公式発表"
       ],
       "isLiveSynced": true
@@ -743,6 +939,30 @@
         "音声対話",
         "公式ブログ"
       ]
+    },
+    {
+      "id": "live-cursor-voice-chat",
+      "title": "Cursor: Voice Chat with Agents",
+      "date": "2026/11/06",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Talk with your agents in a realtime voice call on desktop, web, and iOS.",
+      "impactForStaff": "Cursorの公式アップデート「Voice Chat with Agents」。AIエディタの新機能と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Cursor Official Feed",
+      "sourceUrl": "https://cursor.com/changelog/voice-chat",
+      "tags": [
+        "Cursor",
+        "AI Coding",
+        "開発エージェント",
+        "公式発表"
+      ],
+      "isLiveSynced": true
     },
     {
       "id": "live-antigravity-20261029-4",

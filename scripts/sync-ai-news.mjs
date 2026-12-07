@@ -1,7 +1,8 @@
 /**
  * sync-ai-news.mjs
  * 各社公式フィード（Google DeepMind, Google Antigravity, OpenAI, Mistral AI, Hugging Face,
- * GitHub AI, Figma, Latent Space, The Gradient, Import AI, Meta Newsroom 等）を自動巡回し、
+ * GitHub AI, Figma, Latent Space, The Gradient, Import AI, Meta Newsroom, Claude Code,
+ * OpenAI Codex, Cursor, GitHub Copilot 等）を自動巡回し、
  * 最新AIニュースを public/data/ai-news-live.json に自動反映するデータパイプラインスクリプト。
  * ベースニュースは src/data/ai-news.ts (aiNewsMaster) を唯一の情報源（SSOT）として参照する。
  */
@@ -271,6 +272,71 @@ const FEED_CONFIGS = [
     impactGenerator: (title) =>
       `Meta公式発表「${formatTitleForQuote(title)}」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。`,
     tagGenerator: () => ['Meta', 'Muse', 'パーソナルAIエージェント', '公式発表'],
+  },
+  {
+    // Anthropic 公式サイトにはニュースRSSが存在しない（/news/rss.xml 等は全て404）ため、
+    // Claude Code 公式GitHubリポジトリの releases Atom（製品専用フィード）を採用。フィルタ不要。
+    feedId: 'claude-code',
+    name: 'Claude Code',
+    url: 'https://github.com/anthropics/claude-code/releases.atom',
+    category: 'agent_mcp',
+    categoryLabel: '開発エージェント・MCP',
+    defaultImportance: 'official',
+    defaultImportanceLabel: '公式発表',
+    maxItems: 3,
+    defaultAudience: ['全社員', 'エンジニア'],
+    impactGenerator: (title) =>
+      `Anthropicの開発エージェント「Claude Code」の公式リリース「${formatTitleForQuote(title)}」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。`,
+    tagGenerator: () => ['Claude Code', 'Anthropic', 'AI Coding', '公式発表'],
+  },
+  {
+    // OpenAIニュースRSS（カテゴリ model）では拾えない Codex CLI の製品リリース専用ソース。
+    // 公式GitHubリポジトリの releases Atom を採用（既存OpenAIフィードとの重複はURL・タイトルで排除される）。
+    feedId: 'openai-codex',
+    name: 'OpenAI Codex',
+    url: 'https://github.com/openai/codex/releases.atom',
+    category: 'agent_mcp',
+    categoryLabel: '開発エージェント・MCP',
+    defaultImportance: 'official',
+    defaultImportanceLabel: '公式発表',
+    maxItems: 2,
+    defaultAudience: ['全社員', 'エンジニア'],
+    impactGenerator: (title) =>
+      `OpenAIの開発エージェント「Codex」の公式リリース「${formatTitleForQuote(title)}」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。`,
+    tagGenerator: () => ['OpenAI Codex', 'OpenAI', 'AI Coding', '公式発表'],
+  },
+  {
+    // Cursor 公式 Changelog の RSS（製品アップデート専用）。公式ブログRSSは存在しない（404）。
+    feedId: 'cursor',
+    name: 'Cursor',
+    url: 'https://cursor.com/changelog/rss.xml',
+    category: 'agent_mcp',
+    categoryLabel: '開発エージェント・MCP',
+    defaultImportance: 'official',
+    defaultImportanceLabel: '公式発表',
+    maxItems: 2,
+    defaultAudience: ['全社員', 'エンジニア'],
+    impactGenerator: (title) =>
+      `Cursorの公式アップデート「${formatTitleForQuote(title)}」。AIエディタの新機能と開発ワークフロー改善の観点で確認します。`,
+    tagGenerator: () => ['Cursor', 'AI Coding', '開発エージェント', '公式発表'],
+  },
+  {
+    // GitHub Changelog 公式RSSは GitHub 全般の変更を含むため、
+    // titleIncludes でタイトルに「Copilot」を含む記事のみを取り込む。
+    // 既存の GitHub Blog (AI & ML) フィードとは配信パス・URLが異なり実質重複しない。
+    feedId: 'github-copilot',
+    name: 'GitHub Copilot',
+    url: 'https://github.blog/changelog/feed/',
+    titleIncludes: 'Copilot',
+    category: 'agent_mcp',
+    categoryLabel: '開発エージェント・MCP',
+    defaultImportance: 'official',
+    defaultImportanceLabel: '公式発表',
+    maxItems: 2,
+    defaultAudience: ['全社員', 'エンジニア'],
+    impactGenerator: (title) =>
+      `GitHub Copilotの公式アップデート「${formatTitleForQuote(title)}」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。`,
+    tagGenerator: () => ['GitHub Copilot', 'GitHub', 'AI Coding', '公式発表'],
   },
 ];
 
