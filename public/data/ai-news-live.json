@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-08T01:29:45.646Z",
-  "lastSyncedAtFormatted": "2026/12/8 10:29:45",
+  "lastSyncedAt": "2026-12-08T17:49:29.690Z",
+  "lastSyncedAtFormatted": "2026/12/9 2:49:29",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 65,
+  "totalCount": 64,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -22,21 +22,170 @@
   ],
   "items": [
     {
-      "id": "live-openai-codex-rust-v01760-alpha38",
-      "title": "OpenAI Codex: 0.176.0-alpha.38",
+      "id": "live-deepmind-nano-banana-3-brings-precise-creative-control-to",
+      "title": "Google DeepMind: Nano Banana 3 brings precise creative control to your images",
+      "date": "2026/12/08",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Nano Banana 3 brings precise creative control to your images」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "企画・データ推進"
+      ],
+      "sourceName": "Google DeepMind Official Feed",
+      "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "tags": [
+        "Google DeepMind",
+        "Frontier AI",
+        "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-millennium-expands-openai-access",
+      "title": "OpenAI: Millennium expands access to OpenAI models and expertise",
+      "date": "2026/12/08",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Millennium expands access to OpenAI models and expertise」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/millennium-expands-openai-access",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-ssh-post-quantum",
+      "title": "Hugging Face: Post-quantum SSH on the Hub",
+      "date": "2026/12/08",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Post-quantum SSH on the Hub」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-apify",
+      "title": "Latent Space: ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "date": "2026/12/08",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/apify/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-time-travel",
+      "title": "Latent Space: How Web Time Travel Helps Post-Train Models in Forecasting",
+      "date": "2026/12/08",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「How Web Time Travel Helps Post-Train Models in Forecasting」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/time-travel/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01760-alpha44",
+      "title": "OpenAI Codex: rust-v0.176.0-alpha.44",
       "date": "2026/12/08",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.176.0-alpha.38</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.38」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.176.0-alpha.44</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.176.0-alpha.44」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01760-alpha43",
+      "title": "OpenAI Codex: 0.176.0-alpha.43",
+      "date": "2026/12/08",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.176.0-alpha.43</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.43」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -96,31 +245,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-multiply",
-      "title": "Latent Space: 🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-      "date": "2026/12/07",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/multiply/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-meta-muse-meet-muse-your-personal-ai-agent-now-in-the-eu",
       "title": "Meta Newsroom (Muse): Meet Muse: Your Personal AI Agent, Now in the EU",
       "date": "2026/12/07",
@@ -169,30 +293,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01760-alpha37",
-      "title": "OpenAI Codex: 0.176.0-alpha.37",
-      "date": "2026/12/07",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.176.0-alpha.37</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.37」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-cursor-multiplayer-slack",
       "title": "Cursor: Multiplayer Agents Everywhere you Work",
       "date": "2026/12/07",
@@ -213,31 +313,6 @@
         "AI Coding",
         "開発エージェント",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-aisys",
-      "title": "Latent Space: The Case for AI Systems Engineering",
-      "date": "2026/12/06",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "A systems thinking approach to AI Engineering",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「The Case for AI Systems Engineering」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/aisys/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
       ],
       "isLiveSynced": true
     },
@@ -288,56 +363,6 @@
         "ChatGPT",
         "Codex",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-sierra-internal-ai-codex",
-      "title": "OpenAI: Sierra completes 3 months of work in 2 days with Codex",
-      "date": "2026/12/04",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Sierra completes 3 months of work in 2 days with Codex」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-ash-a-compact-robot-model",
-      "title": "Hugging Face: Ash: a leading Physical AI model built for the edge",
-      "date": "2026/12/04",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Ash: a leading Physical AI model built for the edge」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
@@ -421,7 +446,7 @@
       "categoryLabel": "Google / Antigravity",
       "importance": "hot",
       "importanceLabel": "HOT 🔥",
-      "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "summary": "Agents in Google Antigravity, powered by Gemini, deliver up to 2.69× speedups on DeepSeek-V4 TPU kernels, find candidate scheduling changes that cut TPU…",
       "impactForStaff": "Google Antigravityの最新アップデート「Autonomous codebase optimization with Antigravity and Gemini」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
       "recommendedFor": [
         "全社員",
@@ -486,30 +511,6 @@
         "UI/UX",
         "Design System",
         "デザイン連携"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-meta-muse-meet-muse-charm-the-on-the-go-device-made-just-f",
-      "title": "Meta Newsroom (Muse): Meet Muse Charm, the First Device Made Just for Your Muse",
-      "date": "2026/12/03",
-      "category": "muse",
-      "categoryLabel": "Meta / Muse",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Muse Charm, the first physical device that helps you talk to your Muse, is now available for purchase through Muse or at Meta Lab stores. The post Meet Muse Charm, the First Device Made Just for Your Muse appeared first on Meta Newsroom.",
-      "impactForStaff": "Meta公式発表「Meet Muse Charm, the First Device Made Just for Your Muse」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Meta Newsroom (Muse) Official Feed",
-      "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
-      "tags": [
-        "Meta",
-        "Muse",
-        "パーソナルAIエージェント",
-        "公式発表"
       ],
       "isLiveSynced": true
     },
@@ -695,7 +696,7 @@
       "categoryLabel": "Google / Antigravity",
       "importance": "hot",
       "importanceLabel": "HOT 🔥",
-      "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "summary": "In 2017, Hollywood special effects made pop-culture history by digitally erasing Henry Cavill's mustache.",
       "impactForStaff": "Google Antigravityの最新アップデート「Leveling up game development for a good cause」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
       "recommendedFor": [
         "全社員",
@@ -721,7 +722,7 @@
       "categoryLabel": "Google / Antigravity",
       "importance": "hot",
       "importanceLabel": "HOT 🔥",
-      "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "summary": "Today, we are adding MCP Apps support to Google Antigravity. When an agent calls a Model Context Protocol (MCP) tool today, the response normally comes back…",
       "impactForStaff": "Google Antigravityの最新アップデート「Bringing MCP Apps to Antigravity」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
       "recommendedFor": [
         "全社員",
@@ -740,31 +741,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-deepmind-finding-faster-quantum-algorithms-with-agents-an",
-      "title": "Google DeepMind: Finding faster quantum algorithms with agents and formal verification",
-      "date": "2026/11/23",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Finding faster quantum algorithms with agents and formal verification」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "企画・データ推進"
-      ],
-      "sourceName": "Google DeepMind Official Feed",
-      "sourceUrl": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "tags": [
-        "Google DeepMind",
-        "Frontier AI",
-        "Gemini",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-antigravity-plugin-ecosystem-momentum",
       "title": "Google Antigravity: Expanding the Antigravity plugin ecosystem",
       "date": "2026/11/23",
@@ -772,7 +748,7 @@
       "categoryLabel": "Google / Antigravity",
       "importance": "hot",
       "importanceLabel": "HOT 🔥",
-      "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "summary": "Recently, we launched the Plugin Marketplace in Antigravity with plugins from third-party partners and Google developer platforms. Since then, partners and…",
       "impactForStaff": "Google Antigravityの最新アップデート「Expanding the Antigravity plugin ecosystem」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
       "recommendedFor": [
         "全社員",
