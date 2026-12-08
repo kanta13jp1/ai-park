@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-07T11:18:01.737Z",
-  "lastSyncedAtFormatted": "2026/12/7 20:18:01",
+  "lastSyncedAt": "2026-12-08T01:29:45.646Z",
+  "lastSyncedAtFormatted": "2026/12/8 10:29:45",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 66,
+  "totalCount": 65,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -22,21 +22,21 @@
   ],
   "items": [
     {
-      "id": "live-openai-codex-rust-v01760-alpha33",
-      "title": "OpenAI Codex: 0.176.0-alpha.33",
-      "date": "2026/12/07",
+      "id": "live-openai-codex-rust-v01760-alpha38",
+      "title": "OpenAI Codex: 0.176.0-alpha.38",
+      "date": "2026/12/08",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.176.0-alpha.33</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.33」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.176.0-alpha.38</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.38」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -46,21 +46,144 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01760-alpha32",
-      "title": "OpenAI Codex: 0.176.0-alpha.32",
+      "id": "live-huggingface-harness-adapters-for-all",
+      "title": "Hugging Face: Harness Adapters for All, Now!",
+      "date": "2026/12/07",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Harness Adapters for All, Now!」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-ai-copilot-fusion-1-among-coding-agents-at-one-thir",
+      "title": "GitHub Blog (AI & ML): Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "date": "2026/12/07",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at...",
+      "impactForStaff": "GitHub公式AIブログ「Copilot Fusion: #1 among coding agents, at one-third the cost」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-multiply",
+      "title": "Latent Space: 🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "date": "2026/12/07",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/multiply/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-meta-muse-meet-muse-your-personal-ai-agent-now-in-the-eu",
+      "title": "Meta Newsroom (Muse): Meet Muse: Your Personal AI Agent, Now in the EU",
+      "date": "2026/12/07",
+      "category": "muse",
+      "categoryLabel": "Meta / Muse",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta’s...",
+      "impactForStaff": "Meta公式発表「Meet Muse: Your Personal AI Agent, Now in the EU」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Meta Newsroom (Muse) Official Feed",
+      "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "tags": [
+        "Meta",
+        "Muse",
+        "パーソナルAIエージェント",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-claude-code-v21339",
+      "title": "Claude Code: v2.1.339",
       "date": "2026/12/07",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.176.0-alpha.32</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.32」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<h2>What's changed</h2> <ul> <li>Added Haiku 5.5 to <code>/model</code> on Bedrock, Vertex and Foundry</li> <li>Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit,...",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.339」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01760-alpha37",
+      "title": "OpenAI Codex: 0.176.0-alpha.37",
+      "date": "2026/12/07",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.176.0-alpha.37</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.37」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -110,31 +233,6 @@
       ],
       "sourceName": "Latent Space Official Feed",
       "sourceUrl": "https://latent.space/p/aisys/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-neurips_2026_preview_alphaxiv_s_top_100_papers_o",
-      "title": "Latent Space: NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "date": "2026/12/06",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -235,31 +333,6 @@
       ],
       "sourceName": "Hugging Face Official Feed",
       "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-qwen4",
-      "title": "Hugging Face: Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "date": "2026/12/04",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Welcome Qwen 4: Cutting-edge intelligence on-device」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/qwen4",
       "tags": [
         "Hugging Face",
         "OSS AI",
@@ -465,30 +538,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-claude-code-v21335",
-      "title": "Claude Code: v2.1.335",
-      "date": "2026/12/03",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>claude mcp add --web</code> to add a remote MCP server as a claude.ai connector from your terminal, on paid plans</li> <li>Added Tab completion for <code>/model</code>, <code>/effort</code>, <code>/mcp</code>,...",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.335」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-mistral-keyrings-textorca-watermark",
       "title": "Mistral AI: Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
       "date": "2026/12/02",
@@ -614,56 +663,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-github-ai-more-agents-fewer-blind-spots-inside-github-copi",
-      "title": "GitHub Blog (AI & ML): More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "date": "2026/11/30",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub公式AIブログ「More agents, fewer blind spots: Inside GitHub Copilot code review」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-importai-import-ai-483-googles-self-healing",
-      "title": "Import AI: Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-      "date": "2026/11/30",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "What else reaches back in time besides AI?",
-      "impactForStaff": "Import AI「Import AI 483: Google's self-healing datacenter; autonomous electrical engineering;...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
-      "recommendedFor": [
-        "エンジニア",
-        "リサーチャー",
-        "企画担当"
-      ],
-      "sourceName": "Import AI Official Feed",
-      "sourceUrl": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-      "tags": [
-        "Import AI",
-        "AI Research",
-        "AI安全性",
-        "先端動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-deepmind-interpreting-mass-spectra-with-google-antigravit",
       "title": "Google DeepMind: From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "date": "2026/11/24",
@@ -737,30 +736,6 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-meta-muse-introducing-muse-in-the-uk-a-personal-ai-agent-y",
-      "title": "Meta Newsroom (Muse): Introducing Muse in the UK: A Personal AI Agent You Control",
-      "date": "2026/11/24",
-      "category": "muse",
-      "categoryLabel": "Meta / Muse",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Muse is now in the UK: a personal AI agent that doesn't just answer questions, but one that you can task to get things done on your behalf The post Introducing Muse in the UK: A Personal AI Agent You Control appeared first on Meta Newsroom.",
-      "impactForStaff": "Meta公式発表「Introducing Muse in the UK: A Personal AI Agent You Control」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Meta Newsroom (Muse) Official Feed",
-      "sourceUrl": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
-      "tags": [
-        "Meta",
-        "Muse",
-        "パーソナルAIエージェント",
-        "公式発表"
       ],
       "isLiveSynced": true
     },
