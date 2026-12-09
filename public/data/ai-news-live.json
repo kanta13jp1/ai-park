@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-08T17:49:29.690Z",
-  "lastSyncedAtFormatted": "2026/12/9 2:49:29",
+  "lastSyncedAt": "2026-12-09T03:23:06.000Z",
+  "lastSyncedAtFormatted": "2026/12/9 12:23:06",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 64,
@@ -22,6 +22,79 @@
   ],
   "items": [
     {
+      "id": "live-figma-inside-a-figma-pms-ai-toolkit",
+      "title": "Figma Blog: Inside a Figma PM’s AI toolkit",
+      "date": "2026/12/09",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his experiments became a shared toolkit for other PMs.",
+      "impactForStaff": "Figma公式ブログ「Inside a Figma PM’s AI toolkit」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
+      "recommendedFor": [
+        "デザイナー",
+        "フロントエンド開発者",
+        "プロダクトマネージャー"
+      ],
+      "sourceName": "Figma Blog Official Feed",
+      "sourceUrl": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+      "tags": [
+        "Figma",
+        "UI/UX",
+        "Design System",
+        "デザイン連携"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01770-alpha1",
+      "title": "OpenAI Codex: 0.177.0-alpha.1",
+      "date": "2026/12/09",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.177.0-alpha.1</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.0-alpha.1」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01760-alpha45",
+      "title": "OpenAI Codex: 0.176.0-alpha.45",
+      "date": "2026/12/09",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.176.0-alpha.45</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.45」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-deepmind-nano-banana-3-brings-precise-creative-control-to",
       "title": "Google DeepMind: Nano Banana 3 brings precise creative control to your images",
       "date": "2026/12/08",
@@ -42,6 +115,82 @@
         "Google DeepMind",
         "Frontier AI",
         "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-antigravity-nano-banana-3",
+      "title": "Google Antigravity: Nano Banana 3 in Google Antigravity",
+      "date": "2026/12/08",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "Starting today, Nano Banana 3 is rolling out in Google Antigravity.",
+      "impactForStaff": "Google Antigravityの最新アップデート「Nano Banana 3 in Google Antigravity」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "モバイル開発者",
+        "セキュリティ担当"
+      ],
+      "sourceName": "Google Antigravity Official Feed",
+      "sourceUrl": "https://antigravity.google/blog/nano-banana-3",
+      "tags": [
+        "Google Antigravity",
+        "Custom Agents",
+        "Plugins",
+        "公式ブログ"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-vulnerability-response-with-ai",
+      "title": "OpenAI: Scaling a coordinated response to critical vulnerabilities",
+      "date": "2026/12/08",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Scaling a coordinated response to critical vulnerabilities」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/vulnerability-response-with-ai",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-perplexity-builds-and-secures-codex",
+      "title": "OpenAI: Perplexity builds and secures AI search with Codex and Daybreak",
+      "date": "2026/12/08",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Perplexity builds and secures AI search with Codex and Daybreak」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
         "公式発表"
       ],
       "isLiveSynced": true
@@ -72,6 +221,31 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-huggingface-specter3",
+      "title": "Hugging Face: SPECTER3: Embeddings for scientific search and patent retrieval",
+      "date": "2026/12/08",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「SPECTER3: Embeddings for scientific search and patent retrieval」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/allenai/specter3",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-huggingface-ssh-post-quantum",
       "title": "Hugging Face: Post-quantum SSH on the Hub",
       "date": "2026/12/08",
@@ -92,6 +266,31 @@
         "Hugging Face",
         "OSS AI",
         "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-ai-secure-your-repository-in-two-minutes-gh-secure",
+      "title": "GitHub Blog (AI & ML): Secure your repository in two minutes with gh secure",
+      "date": "2026/12/08",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub公式AIブログ「Secure your repository in two minutes with gh secure」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
         "技術解説"
       ],
       "isLiveSynced": true
@@ -147,75 +346,26 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01760-alpha44",
-      "title": "OpenAI Codex: rust-v0.176.0-alpha.44",
+      "id": "live-claude-code-v21340",
+      "title": "Claude Code: v2.1.340",
       "date": "2026/12/08",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.176.0-alpha.44</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.176.0-alpha.44」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>lockedEffortLevel</code> to managed settings, so admins can lock the effort level for their organization</li> <li>Added Google sign-in in <code>/login</code> for organizations that use Vertex AI and are managed...",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.340」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
       "tags": [
-        "OpenAI Codex",
-        "OpenAI",
+        "Claude Code",
+        "Anthropic",
         "AI Coding",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01760-alpha43",
-      "title": "OpenAI Codex: 0.176.0-alpha.43",
-      "date": "2026/12/08",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.176.0-alpha.43</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.43」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-harness-adapters-for-all",
-      "title": "Hugging Face: Harness Adapters for All, Now!",
-      "date": "2026/12/07",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Harness Adapters for All, Now!」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/harness-adapters-for-all",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
@@ -312,56 +462,6 @@
         "Cursor",
         "AI Coding",
         "開発エージェント",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-joint-statement-recent-advances-cryptography",
-      "title": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "date": "2026/12/05",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Joint statement from OpenAI and Anthropic on recent advances in cryptography」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-expanding-ai-access-california-government",
-      "title": "OpenAI: Expanding AI access for California’s public servants",
-      "date": "2026/12/04",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Expanding AI access for California’s public servants」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/expanding-ai-access-california-government",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
         "公式発表"
       ],
       "isLiveSynced": true
@@ -515,30 +615,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-claude-code-v21336",
-      "title": "Claude Code: v2.1.336",
-      "date": "2026/12/03",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console</li> <li>Added support for a base URL...",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.336」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-mistral-keyrings-textorca-watermark",
       "title": "Mistral AI: Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
       "date": "2026/12/02",
@@ -560,56 +636,6 @@
         "Open Weights",
         "基盤モデル",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-how-do-you-build-securely-when-ai-is-writing-mor",
-      "title": "GitHub Blog (AI & ML): How do you build securely when AI is writing more of the code?",
-      "date": "2026/12/02",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. The post How do you build securely when AI is writing more of the code? appeared first on The GitHub...",
-      "impactForStaff": "GitHub公式AIブログ「How do you build securely when AI is writing more of the code?」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-figma-how-we-secure-figmas-multiplayer-agent-platform",
-      "title": "Figma Blog: How we secure Figma’s multiplayer agent platform",
-      "date": "2026/12/02",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Sandboxing untrusted code is familiar, but giving it authority to act on behalf of a user in a shared file isn’t. Here’s how we isolate and limit agents in Figma Make and the Figma agent.",
-      "impactForStaff": "Figma公式ブログ「How we secure Figma’s multiplayer agent platform」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
-      "recommendedFor": [
-        "デザイナー",
-        "フロントエンド開発者",
-        "プロダクトマネージャー"
-      ],
-      "sourceName": "Figma Blog Official Feed",
-      "sourceUrl": "https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/",
-      "tags": [
-        "Figma",
-        "UI/UX",
-        "Design System",
-        "デザイン連携"
       ],
       "isLiveSynced": true
     },
@@ -722,7 +748,7 @@
       "categoryLabel": "Google / Antigravity",
       "importance": "hot",
       "importanceLabel": "HOT 🔥",
-      "summary": "Today, we are adding MCP Apps support to Google Antigravity. When an agent calls a Model Context Protocol (MCP) tool today, the response normally comes back…",
+      "summary": "Today, we are adding MCP Apps support to Google Antigravity.",
       "impactForStaff": "Google Antigravityの最新アップデート「Bringing MCP Apps to Antigravity」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
       "recommendedFor": [
         "全社員",
@@ -732,32 +758,6 @@
       ],
       "sourceName": "Google Antigravity Official Feed",
       "sourceUrl": "https://antigravity.google/blog/mcp-apps-in-antigravity",
-      "tags": [
-        "Google Antigravity",
-        "Custom Agents",
-        "Plugins",
-        "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-antigravity-plugin-ecosystem-momentum",
-      "title": "Google Antigravity: Expanding the Antigravity plugin ecosystem",
-      "date": "2026/11/23",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Recently, we launched the Plugin Marketplace in Antigravity with plugins from third-party partners and Google developer platforms. Since then, partners and…",
-      "impactForStaff": "Google Antigravityの最新アップデート「Expanding the Antigravity plugin ecosystem」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "モバイル開発者",
-        "セキュリティ担当"
-      ],
-      "sourceName": "Google Antigravity Official Feed",
-      "sourceUrl": "https://antigravity.google/blog/plugin-ecosystem-momentum",
       "tags": [
         "Google Antigravity",
         "Custom Agents",
