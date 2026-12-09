@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-09T03:23:06.000Z",
-  "lastSyncedAtFormatted": "2026/12/9 12:23:06",
+  "lastSyncedAt": "2026-12-09T20:09:29.037Z",
+  "lastSyncedAtFormatted": "2026/12/10 5:09:29",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 64,
@@ -21,6 +21,131 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-openai-mazda-openai-automotive-design-astra",
+      "title": "OpenAI: How Mazda and OpenAI are rethinking automotive design with Astra",
+      "date": "2026/12/09",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Mazda and OpenAI are rethinking automotive design with Astra」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-lenovo-nvidia-hackathon-thinkstation-pgx",
+      "title": "Hugging Face: What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "date": "2026/12/09",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation...」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-cuga-agents-that-wake-up",
+      "title": "Hugging Face: Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "date": "2026/12/09",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Agents That Wake Up: How CUGA Listens, Acts and Reports Back」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-ai-podcast-from-algoraves-to-quantum-computing",
+      "title": "GitHub Blog (AI & ML): Creative coding from algoraves to quantum computing",
+      "date": "2026/12/09",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub公式AIブログ「Creative coding from algoraves to quantum computing」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-ai-2026-12-10-12-years-of-the-github-security-bug-b",
+      "title": "GitHub Blog (AI & ML): 12 years of the GitHub Security Bug Bounty program",
+      "date": "2026/12/09",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug...",
+      "impactForStaff": "GitHub公式AIブログ「12 years of the GitHub Security Bug Bounty program」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-figma-inside-a-figma-pms-ai-toolkit",
       "title": "Figma Blog: Inside a Figma PM’s AI toolkit",
@@ -47,21 +172,46 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01770-alpha1",
-      "title": "OpenAI Codex: 0.177.0-alpha.1",
+      "id": "live-latentspace-ainews-nano-banana-3-editability-is-all-you-need",
+      "title": "Latent Space: [AINews] Nano Banana 3: Editability is All You Need",
+      "date": "2026/12/09",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Nano Banana 3: Editability is All You Need」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01770-alpha3",
+      "title": "OpenAI Codex: rust-v0.177.0-alpha.3",
       "date": "2026/12/09",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.177.0-alpha.1</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.0-alpha.1」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.177.0-alpha.3</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.177.0-alpha.3」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -71,21 +221,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01760-alpha45",
-      "title": "OpenAI Codex: 0.176.0-alpha.45",
+      "id": "live-openai-codex-rust-v01770-alpha2",
+      "title": "OpenAI Codex: 0.177.0-alpha.2",
       "date": "2026/12/09",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.176.0-alpha.45</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.176.0-alpha.45」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.177.0-alpha.2</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.0-alpha.2」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -196,106 +346,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-millennium-expands-openai-access",
-      "title": "OpenAI: Millennium expands access to OpenAI models and expertise",
-      "date": "2026/12/08",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Millennium expands access to OpenAI models and expertise」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/millennium-expands-openai-access",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-specter3",
-      "title": "Hugging Face: SPECTER3: Embeddings for scientific search and patent retrieval",
-      "date": "2026/12/08",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「SPECTER3: Embeddings for scientific search and patent retrieval」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/allenai/specter3",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-ssh-post-quantum",
-      "title": "Hugging Face: Post-quantum SSH on the Hub",
-      "date": "2026/12/08",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Post-quantum SSH on the Hub」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/ssh-post-quantum",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-secure-your-repository-in-two-minutes-gh-secure",
-      "title": "GitHub Blog (AI & ML): Secure your repository in two minutes with gh secure",
-      "date": "2026/12/08",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub公式AIブログ「Secure your repository in two minutes with gh secure」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-latentspace-apify",
       "title": "Latent Space: ⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
       "date": "2026/12/08",
@@ -312,31 +362,6 @@
       ],
       "sourceName": "Latent Space Official Feed",
       "sourceUrl": "https://latent.space/p/apify/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-time-travel",
-      "title": "Latent Space: How Web Time Travel Helps Post-Train Models in Forecasting",
-      "date": "2026/12/08",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「How Web Time Travel Helps Post-Train Models in Forecasting」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/time-travel/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -366,31 +391,6 @@
         "Anthropic",
         "AI Coding",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-copilot-fusion-1-among-coding-agents-at-one-thir",
-      "title": "GitHub Blog (AI & ML): Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "date": "2026/12/07",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at...",
-      "impactForStaff": "GitHub公式AIブログ「Copilot Fusion: #1 among coding agents, at one-third the cost」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
@@ -467,6 +467,30 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-github-copilot-2026-12-07-github-copilot-in-visual-studio-novem",
+      "title": "GitHub Copilot: GitHub Copilot in Visual Studio — November update",
+      "date": "2026/12/07",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update. The post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub Copilotの公式アップデート「GitHub Copilot in Visual Studio — November update」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-claude-code-v21337",
       "title": "Claude Code: v2.1.337",
       "date": "2026/12/04",
@@ -506,30 +530,6 @@
       ],
       "sourceName": "GitHub Copilot Official Feed",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-04-github-copilot-in-visual-studio-code-",
-      "title": "GitHub Copilot: GitHub Copilot in VS Code, November 2026 releases",
-      "date": "2026/12/04",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub Copilotの公式アップデート「GitHub Copilot in VS Code, November 2026 releases」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
       "tags": [
         "GitHub Copilot",
         "GitHub",
