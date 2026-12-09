@@ -117,7 +117,7 @@ test("ios-info external URLs use official Apple / Swift hosts, are unique, and a
   const mod = await loadData();
   const raw = fs.readFileSync(path.join(rootDir, "src", "data", "ios-info.ts"), "utf8");
 
-  const allowedHosts = new Set(["developer.apple.com", "support.apple.com", "www.swift.org"]);
+  const allowedHosts = new Set(["developer.apple.com", "support.apple.com", "www.swift.org", "apps.apple.com"]);
 
   const urls = collectUrls(mod);
   for (const url of urls) {
@@ -137,6 +137,8 @@ test("ios-info external URLs use official Apple / Swift hosts, are unique, and a
   assert.equal(raw.includes("compare-memberships"), false, "Redirecting URL compare-memberships must not be used");
   assert.equal(raw.includes("developer.apple.com/download/all"), false, "Sign-in redirecting URL download/all must not be used");
   assert.equal(raw.includes("swift.org/documentation"), false, "Meta-refresh URL swift.org/documentation must not be used");
+  assert.equal(raw.includes("developer.apple.com/swiftui/"), false, "Redirecting URL developer.apple.com/swiftui/ must not be used (use /documentation/swiftui)");
+  assert.equal(raw.includes("developer.apple.com/swift-playground"), false, "Redirecting URL developer.apple.com/swift-playground must not be used (use the App Store page)");
 
   assert.equal(/@ml-mightylink\.com/i.test(raw), false, "Employee email domain must not appear");
   assert.equal(/\b0\d{1,3}-\d{2,4}-\d{4}\b/.test(raw), false, "Raw phone number must not appear");

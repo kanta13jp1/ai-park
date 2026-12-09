@@ -4,9 +4,9 @@
 // - iOS 開発の入口: 「iOS - Apple Developer」https://developer.apple.com/ios/
 // - Xcode: 「Xcode - Apple Developer」https://developer.apple.com/xcode/ ／
 //   「Xcode | Apple Developer Documentation」https://developer.apple.com/documentation/xcode
-// - Swift / SwiftUI: https://developer.apple.com/swift/ ／ https://developer.apple.com/swiftui/ ／
+// - Swift / SwiftUI: https://developer.apple.com/swift/ ／ https://developer.apple.com/documentation/swiftui
 //   ドキュメント https://developer.apple.com/documentation/swift ・ /documentation/swiftui
-// - Swift Playground: https://developer.apple.com/swift-playground/
+// - Swift Playground: https://apps.apple.com/us/app/swift-playground/id908519492
 // - メンバーシップと料金: 「Apple Developer Program」https://developer.apple.com/programs/
 //   （年額 $99、Enterprise Program $299/年を同ページで確認）
 // - Enterprise: https://developer.apple.com/programs/enterprise/
@@ -130,7 +130,7 @@ export const officialDocLinks = [
   { label: "iOS 開発者向け概要", href: "https://developer.apple.com/ios/" },
   { label: "Xcode", href: "https://developer.apple.com/xcode/" },
   { label: "Swift", href: "https://developer.apple.com/swift/" },
-  { label: "SwiftUI", href: "https://developer.apple.com/swiftui/" },
+  { label: "SwiftUI", href: "https://developer.apple.com/documentation/swiftui" },
   { label: "App Store Connect", href: "https://developer.apple.com/app-store-connect/" },
   { label: "TestFlight", href: "https://developer.apple.com/testflight/" },
   { label: "アプリの配布（Distribute）", href: "https://developer.apple.com/distribute/" },
@@ -176,7 +176,7 @@ export const iosEntryPoints: IosEntryPoint[] = [
       "作成したプレイグラウンドは Xcode で開いて継続開発できる",
     ],
     recommendedFor: "Swift 入門、プロトタイピング、学習用途",
-    docUrl: "https://developer.apple.com/swift-playground/",
+    docUrl: "https://apps.apple.com/us/app/swift-playground/id908519492",
   },
   {
     id: "connect",
