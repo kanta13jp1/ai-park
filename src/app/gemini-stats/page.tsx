@@ -1132,11 +1132,11 @@ function doGet() {
         </div>
 
         {/* ユーザー別利用量ランキング・詳細テーブル */}
-        <div className="bg-white rounded-2xl border border-slate-200/80 shadow-xs overflow-hidden space-y-4 p-6">
+        <div className="bg-white rounded-2xl border border-slate-200/80 shadow-xs overflow-hidden space-y-4 p-5 sm:p-6">
           <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-            <div>
+            <div className="min-w-0">
               <div className="flex items-center gap-2">
-                <Users className="w-5 h-5 text-indigo-600" aria-hidden="true" />
+                <Users className="w-5 h-5 text-indigo-600 shrink-0" aria-hidden="true" />
                 <h2 className="font-bold text-slate-900 text-base">
                   社内アカウント別利用状況（誰がどれくらい使っているか）
                 </h2>
@@ -1161,7 +1161,7 @@ function doGet() {
             </div>
 
             {/* 検索フィルター */}
-            <div className="relative w-full lg:w-64">
+            <div className="relative w-full lg:w-60 shrink-0">
               <label htmlFor="gemini-stats-user-search" className="sr-only">
                 社員名・メールで検索
               </label>
@@ -1185,30 +1185,30 @@ function doGet() {
             <table className="w-full min-w-[640px] text-xs text-left border-collapse">
               <thead>
                 <tr className="border-b border-slate-200 bg-slate-50/80 text-slate-700 font-bold">
-                  <th className="py-3 px-4 whitespace-nowrap">社員名 / アカウント</th>
-                  <th className="py-3 px-4 whitespace-nowrap">所属部署</th>
-                  <th className="py-3 px-4 text-center whitespace-nowrap">稼働ステータス</th>
-                  <th className="py-3 px-4 text-right whitespace-nowrap">
-                    リクエスト回数
+                  <th className="py-2.5 px-2.5 whitespace-nowrap">社員名 / アカウント</th>
+                  <th className="py-2.5 px-2 whitespace-nowrap">所属</th>
+                  <th className="py-2.5 px-2 text-center whitespace-nowrap">状態</th>
+                  <th className="py-2.5 px-2.5 text-right whitespace-nowrap">
+                    リクエスト
                     <span className="ml-1 px-1 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[9px] font-bold">
                       実測
                     </span>
                   </th>
-                  <th className="py-3 px-4 text-right whitespace-nowrap">
-                    推定消費トークン
+                  <th className="py-2.5 px-2.5 text-right whitespace-nowrap">
+                    推定トークン
                     <span className="ml-1 px-1 py-0.5 rounded bg-amber-100 text-amber-800 text-[9px] font-bold">
                       概算
                     </span>
                   </th>
-                  <th className="py-3 px-4 text-right font-mono text-indigo-900 whitespace-nowrap">
-                    推定利用費用
+                  <th className="py-2.5 px-2.5 text-right font-mono text-indigo-900 whitespace-nowrap">
+                    推定費用
                     <span className="ml-1 px-1 py-0.5 rounded bg-amber-100 text-amber-800 text-[9px] font-bold font-sans">
                       概算
                     </span>
                   </th>
-                  <th className="py-3 px-4 whitespace-nowrap">主要モデル</th>
-                  <th className="py-3 px-4 text-right whitespace-nowrap">
-                    最終利用日時
+                  <th className="py-2.5 px-2.5 whitespace-nowrap">主要モデル</th>
+                  <th className="py-2.5 px-2.5 text-right whitespace-nowrap">
+                    最終利用
                     <span className="ml-1 px-1 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[9px] font-bold">
                       実測
                     </span>
@@ -1218,49 +1218,51 @@ function doGet() {
               <tbody className="divide-y divide-slate-100 text-slate-600">
                 {filteredUsers.map((user) => (
                   <tr key={user.id} className="hover:bg-slate-50/60 transition-colors">
-                    <td className="py-3.5 px-4 font-semibold text-slate-900">
+                    <td className="py-3 px-2.5 font-semibold text-slate-900">
                       <div>
                         <span className="block text-slate-900 font-bold">{user.name}</span>
-                        <span className="block text-[11px] text-slate-400 font-mono">
+                        <span className="block text-[11px] text-slate-400 font-mono break-all max-w-[165px] leading-tight mt-0.5">
                           {user.email}
                         </span>
                       </div>
                     </td>
-                    <td className="py-3.5 px-4">
+                    <td className="py-3 px-2">
                       <span className="text-slate-700">{user.department}</span>
-                      <span className="block text-[10px] text-slate-400">{user.role}</span>
+                      <span className="block text-[10px] text-slate-400 max-w-[92px] leading-tight">
+                        {user.role}
+                      </span>
                     </td>
-                    <td className="py-3.5 px-4 text-center">
+                    <td className="py-3 px-2 text-center whitespace-nowrap">
                       {user.status === "active" ? (
-                        <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">
+                        <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800 whitespace-nowrap">
                           ● 稼働中
                         </span>
                       ) : (
-                        <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-600">
+                        <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-slate-100 text-slate-600 whitespace-nowrap">
                           ○ 待機中
                         </span>
                       )}
                     </td>
-                    <td className="py-3.5 px-4 text-right font-mono font-bold text-slate-800">
+                    <td className="py-3 px-2.5 text-right font-mono font-bold text-slate-800 whitespace-nowrap">
                       {user.requestCount.toLocaleString()} 回
                     </td>
-                    <td className="py-3.5 px-4 text-right font-mono text-slate-700">
+                    <td className="py-3 px-2.5 text-right font-mono text-slate-700 whitespace-nowrap">
                       {user.totalTokens > 0
                         ? `約 ${(user.totalTokens / 1000).toLocaleString()} k`
                         : "0"}
                     </td>
-                    <td className="py-3.5 px-4 text-right font-mono font-bold text-indigo-700">
+                    <td className="py-3 px-2.5 text-right font-mono font-bold text-indigo-700 whitespace-nowrap">
                       {user.costUsd > 0 ? `約 $${user.costUsd.toFixed(2)}` : "$0.00"}
                       <span className="block text-[10px] font-normal text-slate-400">
                         約{Math.round(user.costUsd * USD_JPY).toLocaleString()}円
                       </span>
                     </td>
-                    <td className="py-3.5 px-4 text-slate-700">
-                      <span className="px-2 py-0.5 rounded bg-slate-100 text-slate-700 font-mono text-[11px]">
+                    <td className="py-3 px-2.5 text-slate-700">
+                      <span className="inline-block px-1.5 py-0.5 rounded bg-slate-100 text-slate-700 font-mono text-[11px] leading-snug max-w-[130px] break-words">
                         {user.primaryModel}
                       </span>
                     </td>
-                    <td className="py-3.5 px-4 text-right text-slate-500 font-mono text-[11px]">
+                    <td className="py-3 px-2.5 text-right text-slate-500 font-mono text-[11px] whitespace-nowrap">
                       {user.lastActive}
                     </td>
                   </tr>
