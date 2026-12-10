@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  applyBigQueryBillingDelta,
   applySyncFailure,
   maskEmail,
   mergeLoggingEntries,
@@ -119,4 +120,75 @@ test("resolveAuthSource ignores blank GCP_ACCESS_TOKEN and falls back cleanly", 
 
   assert.equal(auth?.mode, "credentials");
   assert.equal(auth?.identity, "user@example.com");
+});
+
+test("mergeLoggingEntries ignores serviceusage admin logs and preserves verified baseline metrics", () => {
+  const initialUsers = [
+    {
+      id: "U-01",
+      name: "利用者A",
+      email: "a-***@example.com",
+      department: "社内",
+      role: "Agent Platform ユーザー",
+      requestCount: 1620,
+      totalTokens: 35000000,
+      costUsd: 35.2,
+      costJpy: 5280,
+      lastActive: "2026/10/03 11:45",
+      status: "active",
+      primaryModel: "Vertex AI",
+    },
+  ];
+
+  const entries = [
+    {
+      timestamp: "2026-12-10T09:04:01Z",
+      protoPayload: {
+        serviceName: "serviceusage.googleapis.com",
+        authenticationInfo: { principalEmail: "a-user@example.com" },
+      },
+    },
+    {
+      timestamp: "2026-12-10T09:30:00Z",
+      protoPayload: {
+        serviceName: "aiplatform.googleapis.com",
+        authenticationInfo: { principalEmail: "a-user@example.com" },
+      },
+    },
+  ];
+
+  const merged = mergeLoggingEntries(initialUsers, entries);
+  assert.equal(merged.users[0].requestCount, 1620);
+  assert.equal(merged.users[0].totalTokens, 35000000);
+  assert.equal(merged.users[0].costUsd, 35.2);
+  assert.equal(merged.users[0].costJpy, 5280);
+  assert.equal(merged.users[0].lastActive, "2026/12/10 18:30");
+  assert.equal(merged.summary.totalTokens, 35000000);
+});
+
+test("applyBigQueryBillingDelta deducts incremental credits idempotently from baseline", () => {
+  const gcpInfo = {
+    totalCreditJpy: 47813,
+    remainingCreditJpy: 19745.72,
+    totalSpentJpy: 28067.28,
+    grossCostJpy: 56100,
+    baselineDate: "2026-12-10",
+    baselineRemainingCreditJpy: 19745.72,
+    baselineTotalSpentJpy: 28067.28,
+    baselineGrossCostJpy: 56100,
+  };
+
+  applyBigQueryBillingDelta(gcpInfo, 1500, 1200);
+  assert.equal(gcpInfo.remainingCreditJpy, 18545.72);
+  assert.equal(gcpInfo.totalSpentJpy, 29267.28);
+  assert.equal(gcpInfo.grossCostJpy, 57600);
+  assert.equal(gcpInfo.bigQueryIncrementalCostJpy, 1500);
+  assert.equal(gcpInfo.bigQueryIncrementalCreditsJpy, 1200);
+  assert.equal(gcpInfo.bigQueryConnected, true);
+
+  // Re-running with the same BigQuery cumulative delta must remain idempotent
+  applyBigQueryBillingDelta(gcpInfo, 1500, 1200);
+  assert.equal(gcpInfo.remainingCreditJpy, 18545.72);
+  assert.equal(gcpInfo.totalSpentJpy, 29267.28);
+  assert.equal(gcpInfo.grossCostJpy, 57600);
 });

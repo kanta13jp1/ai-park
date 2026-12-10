@@ -25,11 +25,15 @@
     "billingAccountStatus": "ACTIVE",
     "currencyCode": "JPY",
     "bigQueryExportDataset": "antigravity-pj-xxxxxx:gcp_billing_export",
-    "bigQueryConnected": false
+    "bigQueryConnected": false,
+    "baselineDate": "2026-12-10",
+    "baselineRemainingCreditJpy": 19745.72,
+    "baselineTotalSpentJpy": 28067.28,
+    "baselineGrossCostJpy": 56100
   },
   "summary": {
     "totalRequests": 1840,
-    "totalTokens": 10690000,
+    "totalTokens": 38400000,
     "activeUsers": 3,
     "totalUsers": 3
   },
@@ -115,10 +119,10 @@
       "requestCount": 1620,
       "inputTokens": 31200000,
       "outputTokens": 3800000,
-      "totalTokens": 7290000,
-      "costUsd": 38.88,
-      "costJpy": 5832,
-      "lastActive": "2026/12/10 18:04",
+      "totalTokens": 35000000,
+      "costUsd": 35.2,
+      "costJpy": 5280,
+      "lastActive": "2026/10/03 11:45",
       "status": "active",
       "primaryModel": "Vertex AI (10/05 時点参考値)"
     },

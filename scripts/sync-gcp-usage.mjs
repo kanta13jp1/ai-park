@@ -53,9 +53,48 @@ export function sanitizeForPublish(d) {
   return d;
 }
 
+export function applyBigQueryBillingDelta(gcpInfo, bqCost, bqCredits) {
+  if (!gcpInfo || typeof gcpInfo !== 'object') {
+    return gcpInfo;
+  }
+
+  const baseRemaining = typeof gcpInfo.baselineRemainingCreditJpy === 'number'
+    ? gcpInfo.baselineRemainingCreditJpy
+    : (typeof gcpInfo.remainingCreditJpy === 'number' ? gcpInfo.remainingCreditJpy : 19745.72);
+  const baseSpent = typeof gcpInfo.baselineTotalSpentJpy === 'number'
+    ? gcpInfo.baselineTotalSpentJpy
+    : (typeof gcpInfo.totalSpentJpy === 'number' ? gcpInfo.totalSpentJpy : 28067.28);
+  const baseGross = typeof gcpInfo.baselineGrossCostJpy === 'number'
+    ? gcpInfo.baselineGrossCostJpy
+    : (typeof gcpInfo.grossCostJpy === 'number' ? gcpInfo.grossCostJpy : 56100);
+
+  gcpInfo.baselineDate = gcpInfo.baselineDate || '2026-12-10';
+  gcpInfo.baselineRemainingCreditJpy = baseRemaining;
+  gcpInfo.baselineTotalSpentJpy = baseSpent;
+  gcpInfo.baselineGrossCostJpy = baseGross;
+
+  const safeCost = Math.max(0, Number.isFinite(bqCost) ? bqCost : 0);
+  const safeCredits = Math.max(0, Number.isFinite(bqCredits) ? bqCredits : 0);
+
+  gcpInfo.remainingCreditJpy = +Math.max(0, baseRemaining - safeCredits).toFixed(2);
+  gcpInfo.remainingCreditUsd = +(gcpInfo.remainingCreditJpy / 150).toFixed(2);
+  gcpInfo.totalSpentJpy = +(baseSpent + safeCredits).toFixed(2);
+  gcpInfo.totalSpentUsd = +(gcpInfo.totalSpentJpy / 150).toFixed(2);
+  gcpInfo.grossCostJpy = Math.round(baseGross + safeCost);
+  gcpInfo.grossCostUsd = +(gcpInfo.grossCostJpy / 150).toFixed(2);
+  gcpInfo.bigQueryIncrementalCostJpy = Math.round(safeCost);
+  gcpInfo.bigQueryIncrementalCreditsJpy = +safeCredits.toFixed(2);
+  gcpInfo.bigQueryConnected = true;
+
+  return gcpInfo;
+}
+
 export function mergeLoggingEntries(currentUsers, entries) {
   const userStats = {};
   (entries || []).forEach((entry) => {
+    if (entry?.protoPayload?.serviceName === 'serviceusage.googleapis.com') {
+      return;
+    }
     const email = entry?.protoPayload?.authenticationInfo?.principalEmail;
     if (!email) return;
 
@@ -81,11 +120,21 @@ export function mergeLoggingEntries(currentUsers, entries) {
   Object.entries(userStats).forEach(([maskedEmail, stat]) => {
     if (idxByEmail.has(maskedEmail)) {
       const target = merged[idxByEmail.get(maskedEmail)];
-      target.requestCount = Math.max(target.requestCount || 0, stat.count);
-      target.totalTokens = target.requestCount * 4500;
-      target.costUsd = +(target.requestCount * 0.024).toFixed(2);
-      target.costJpy = Math.round(target.costUsd * 150);
-      if (stat.lastActive) target.lastActive = stat.lastActive;
+      const prevCount = target.requestCount || 0;
+      const nextCount = Math.max(prevCount, stat.count);
+      target.requestCount = nextCount;
+      if (nextCount > prevCount || !target.totalTokens) {
+        target.totalTokens = Math.max(target.totalTokens || 0, nextCount * 4500);
+        const estUsd = +(nextCount * 0.024).toFixed(2);
+        target.costUsd = Math.max(target.costUsd || 0, estUsd);
+        target.costJpy = Math.max(target.costJpy || 0, Math.round(target.costUsd * 150));
+      }
+      if (
+        stat.lastActive &&
+        (!target.lastActive || !/^\d{4}\/\d{2}\/\d{2}/.test(target.lastActive) || stat.lastActive > target.lastActive)
+      ) {
+        target.lastActive = stat.lastActive;
+      }
       target.status = 'active';
     } else {
       const newIdx = merged.length;
@@ -331,7 +380,7 @@ export async function syncUsageData() {
 
       const thirtyDaysAgo = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000).toISOString();
       const filter = [
-        `(protoPayload.serviceName="cloudaicompanion.googleapis.com" OR protoPayload.serviceName="aiplatform.googleapis.com" OR protoPayload.serviceName="generativelanguage.googleapis.com" OR protoPayload.serviceName="serviceusage.googleapis.com")`,
+        `(protoPayload.serviceName="cloudaicompanion.googleapis.com" OR protoPayload.serviceName="aiplatform.googleapis.com" OR protoPayload.serviceName="generativelanguage.googleapis.com")`,
         `timestamp >= "${thirtyDaysAgo}"`
       ].join(' AND ');
 
@@ -353,13 +402,15 @@ export async function syncUsageData() {
       // BigQuery 課金エクスポート自動クエリ
       try {
         const bqProjectId = BQ_PROJECT_ID;
+        const rawBaselineDate = currentData.gcpInfo?.baselineDate || '';
+        const baselineDate = /^\d{4}-\d{2}-\d{2}$/.test(rawBaselineDate) ? rawBaselineDate : '2026-12-10';
         const bqQuery = `
           SELECT
             SUM(cost) as total_cost,
             SUM((SELECT COALESCE(SUM(amount), 0) FROM UNNEST(credits))) as total_credits,
             currency
           FROM \`${BQ_PROJECT_ID}.gcp_billing_export.gcp_billing_export_v1_*\`
-          WHERE _PARTITIONDATE >= DATE_SUB(CURRENT_DATE(), INTERVAL 30 DAY)
+          WHERE _PARTITIONDATE >= DATE('${baselineDate}')
           GROUP BY currency
         `;
         const bqRes = await fetch(`https://bigquery.googleapis.com/bigquery/v2/projects/${bqProjectId}/queries`, {
@@ -381,11 +432,7 @@ export async function syncUsageData() {
             const bqCost = parseFloat(row[0].v || 0);
             const bqCredits = Math.abs(parseFloat(row[1].v || 0));
             console.log(`[INFO] BigQuery Billing Export Query Success: Cost=${bqCost}, Credits=${bqCredits}`);
-            currentData.gcpInfo.remainingCreditJpy = Math.max(0, currentData.gcpInfo.totalCreditJpy - bqCredits);
-            currentData.gcpInfo.remainingCreditUsd = +(currentData.gcpInfo.remainingCreditJpy / 150).toFixed(2);
-            currentData.gcpInfo.grossCostJpy = Math.round(bqCost);
-            currentData.gcpInfo.grossCostUsd = +(bqCost / 150).toFixed(2);
-            currentData.gcpInfo.bigQueryConnected = true;
+            applyBigQueryBillingDelta(currentData.gcpInfo, bqCost, bqCredits);
             hasLiveSuccess = true;
           } else {
             console.log('[INFO] BigQuery dataset ready. Awaiting initial export table population from Cloud Billing.');
