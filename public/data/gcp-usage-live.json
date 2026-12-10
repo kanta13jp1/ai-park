@@ -159,13 +159,14 @@
       "primaryModel": "Antigravity（Workspace枠）"
     }
   ],
-  "syncMode": "api_live",
-  "syncModeLabel": "完全API自動同期中",
+  "syncMode": "snapshot_verified",
+  "syncModeLabel": "実機コンソール確定検証同期（保護中）",
   "syncDetails": {
     "authVerified": true,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-10 18:09",
-    "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)"
+    "lastAuditCheck": "2026-12-10 18:56",
+    "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)",
+    "lastSyncError": "no_live_entries"
   }
 }
