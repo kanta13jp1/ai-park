@@ -127,10 +127,77 @@ export function applyBigQueryBillingDelta(gcpInfo, bqCost, bqCredits) {
   return gcpInfo;
 }
 
+export function extractModelName(resourceName) {
+  if (typeof resourceName !== 'string' || !resourceName) {
+    return null;
+  }
+  const match = resourceName.match(/\/models\/([^/@]+)/);
+  return match ? match[1] : null;
+}
+
+export function buildDailyHistoryFromMonitoring(timeSeries, nowMs = Date.now(), days = 14) {
+  const JST_OFFSET_MS = 9 * 60 * 60 * 1000;
+  const jstNow = new Date(nowMs + JST_OFFSET_MS);
+  const todayJstMidUtc = Date.UTC(jstNow.getUTCFullYear(), jstNow.getUTCMonth(), jstNow.getUTCDate());
+
+  const buckets = new Map();
+  for (let i = days - 1; i >= 0; i -= 1) {
+    const d = new Date(todayJstMidUtc - i * 86400000);
+    const key = `${String(d.getUTCMonth() + 1).padStart(2, '0')}/${String(d.getUTCDate()).padStart(2, '0')}`;
+    buckets.set(key, 0);
+  }
+
+  let totalRequests = 0;
+  for (const ts of timeSeries || []) {
+    for (const point of ts?.points || []) {
+      const startMs = Date.parse(point?.interval?.startTime || '');
+      const endMs = Date.parse(point?.interval?.endTime || '');
+      let anchorMs = Number.NaN;
+      if (!Number.isNaN(startMs) && !Number.isNaN(endMs)) {
+        anchorMs = (startMs + endMs) / 2;
+      } else if (!Number.isNaN(endMs)) {
+        anchorMs = endMs - 12 * 60 * 60 * 1000;
+      } else if (!Number.isNaN(startMs)) {
+        anchorMs = startMs;
+      }
+      if (Number.isNaN(anchorMs)) continue;
+
+      const jstPoint = new Date(anchorMs + JST_OFFSET_MS);
+      const key = `${String(jstPoint.getUTCMonth() + 1).padStart(2, '0')}/${String(jstPoint.getUTCDate()).padStart(2, '0')}`;
+      if (!buckets.has(key)) continue;
+
+      const rawVal = point?.value?.int64Value ?? point?.value?.doubleValue ?? 0;
+      const count = Number(rawVal) || 0;
+      buckets.set(key, buckets.get(key) + count);
+      totalRequests += count;
+    }
+  }
+
+  if (totalRequests <= 0) {
+    return null;
+  }
+
+  return Array.from(buckets.entries()).map(([date, requests]) => {
+    const costUsd = +(requests * 0.024).toFixed(2);
+    return {
+      date,
+      requests,
+      tokens: requests * 4500,
+      costUsd,
+      costJpy: Math.round(costUsd * 150),
+    };
+  });
+}
+
 export function mergeLoggingEntries(currentUsers, entries) {
   const userStats = {};
+  const seenOperationIds = new Set();
   (entries || []).forEach((entry) => {
     if (entry?.protoPayload?.serviceName === 'serviceusage.googleapis.com') {
+      return;
+    }
+    const statusCode = entry?.protoPayload?.status?.code;
+    if (typeof statusCode === 'number' && statusCode !== 0) {
       return;
     }
     const email = entry?.protoPayload?.authenticationInfo?.principalEmail;
@@ -139,11 +206,24 @@ export function mergeLoggingEntries(currentUsers, entries) {
     const key = maskEmail(email);
     const tsJst = formatJstTimestamp(entry.timestamp);
     if (!userStats[key]) {
-      userStats[key] = { count: 0, lastActive: tsJst };
+      userStats[key] = { count: 0, lastActive: tsJst, models: {} };
     }
-    userStats[key].count += 1;
     if (tsJst && (!userStats[key].lastActive || tsJst > userStats[key].lastActive)) {
       userStats[key].lastActive = tsJst;
+    }
+
+    const opId = entry?.operation?.id;
+    if (opId) {
+      if (seenOperationIds.has(opId)) {
+        return;
+      }
+      seenOperationIds.add(opId);
+    }
+
+    userStats[key].count += 1;
+    const model = extractModelName(entry?.protoPayload?.resourceName);
+    if (model) {
+      userStats[key].models[model] = (userStats[key].models[model] || 0) + 1;
     }
   });
 
@@ -156,6 +236,7 @@ export function mergeLoggingEntries(currentUsers, entries) {
   });
 
   Object.entries(userStats).forEach(([maskedEmail, stat]) => {
+    const topModel = Object.entries(stat.models || {}).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
     if (idxByEmail.has(maskedEmail)) {
       const target = merged[idxByEmail.get(maskedEmail)];
       const prevCount = target.requestCount || 0;
@@ -172,6 +253,9 @@ export function mergeLoggingEntries(currentUsers, entries) {
         (!target.lastActive || !/^\d{4}\/\d{2}\/\d{2}/.test(target.lastActive) || stat.lastActive > target.lastActive)
       ) {
         target.lastActive = stat.lastActive;
+      }
+      if (topModel && stat.count > 0) {
+        target.primaryModel = topModel;
       }
       target.status = 'active';
     } else {
@@ -191,7 +275,7 @@ export function mergeLoggingEntries(currentUsers, entries) {
         costJpy: Math.round(costUsd * 150),
         lastActive: stat.lastActive || '同期済み',
         status: 'active',
-        primaryModel: 'Vertex AI / Gemini',
+        primaryModel: topModel || 'Vertex AI / Gemini',
       });
       idxByEmail.set(maskedEmail, newIdx);
     }
@@ -483,28 +567,57 @@ export async function syncUsageData() {
         console.warn('[WARN] BigQuery check skipped:', bqErr.message);
       }
 
-      const loggingRes = await fetch('https://logging.googleapis.com/v2/entries:list', {
-        method: 'POST',
-        headers: {
-          Authorization: `Bearer ${accessToken}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
+      const entries = [];
+      let pageToken = undefined;
+      let pagesFetched = 0;
+      let loggingHttpError = null;
+      const MAX_LOG_PAGES = 10;
+
+      while (pagesFetched < MAX_LOG_PAGES) {
+        const loggingBody = {
           resourceNames: [`projects/${PROJECT_ID}`],
           filter,
           pageSize: 1000,
           orderBy: 'timestamp desc',
-        }),
-      });
+        };
+        if (pageToken) {
+          loggingBody.pageToken = pageToken;
+        }
+        const loggingRes = await fetch('https://logging.googleapis.com/v2/entries:list', {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${accessToken}`,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(loggingBody),
+        });
 
-      if (loggingRes.ok) {
+        if (!loggingRes.ok) {
+          const errText = await loggingRes.text();
+          console.warn(`[WARN] Cloud Logging API responded with ${loggingRes.status}: ${errText}`);
+          loggingHttpError = loggingRes.status;
+          break;
+        }
+
         const logData = await loggingRes.json();
-        const entries = logData.entries || [];
-        console.log(`[INFO] Cloud Logging returned ${entries.length} log entries.`);
+        pagesFetched += 1;
+        if (Array.isArray(logData.entries)) {
+          entries.push(...logData.entries);
+        }
+        pageToken = logData.nextPageToken;
+        if (!pageToken) {
+          break;
+        }
+      }
+
+      if (pagesFetched > 0) {
+        console.log(`[INFO] Cloud Logging returned ${entries.length} log entries across ${pagesFetched} page(s).`);
 
         if (entries.length > 0) {
           entries.forEach((entry) => {
             if (entry?.protoPayload?.serviceName === 'serviceusage.googleapis.com') return;
+            const statusCode = entry?.protoPayload?.status?.code;
+            if (typeof statusCode === 'number' && statusCode !== 0) return;
             const principal = entry?.protoPayload?.authenticationInfo?.principalEmail;
             if (principal && !principal.includes('***@')) {
               rawEmailsByMasked[maskEmail(principal)] = principal;
@@ -520,10 +633,43 @@ export async function syncUsageData() {
           failureReason = 'no_live_entries';
           console.log('[INFO] No data-access audit entries yet. Protecting verified console metrics.');
         }
-      } else {
-        const errText = await loggingRes.text();
-        console.warn(`[WARN] Cloud Logging API responded with ${loggingRes.status}: ${errText}`);
-        failureReason = `logging_http_${loggingRes.status}`;
+      } else if (loggingHttpError) {
+        failureReason = `logging_http_${loggingHttpError}`;
+      }
+
+      // Cloud Monitoring から過去14日の日別 API リクエスト数を実測取得
+      try {
+        const JST_OFFSET_MS = 9 * 60 * 60 * 1000;
+        const jstNowMid = new Date(now.getTime() + JST_OFFSET_MS);
+        const startJstUtc = new Date(
+          Date.UTC(jstNowMid.getUTCFullYear(), jstNowMid.getUTCMonth(), jstNowMid.getUTCDate() - 13) - JST_OFFSET_MS,
+        );
+        const monParams = new URLSearchParams({
+          filter: 'metric.type="serviceruntime.googleapis.com/api/request_count" AND resource.labels.service="aiplatform.googleapis.com"',
+          'interval.startTime': startJstUtc.toISOString(),
+          'interval.endTime': now.toISOString(),
+          'aggregation.alignmentPeriod': '86400s',
+          'aggregation.perSeriesAligner': 'ALIGN_SUM',
+          'aggregation.crossSeriesReducer': 'REDUCE_SUM',
+        });
+        const monRes = await fetch(
+          `https://monitoring.googleapis.com/v3/projects/${PROJECT_ID}/timeSeries?${monParams.toString()}`,
+          { headers: { Authorization: `Bearer ${accessToken}` } },
+        );
+        if (monRes.ok) {
+          const monData = await monRes.json();
+          const dailyHistory = buildDailyHistoryFromMonitoring(monData.timeSeries, now.getTime(), 14);
+          if (dailyHistory) {
+            currentData.dailyHistory = dailyHistory;
+            const monitoredTotal = dailyHistory.reduce((acc, d) => acc + d.requests, 0);
+            console.log(`[INFO] Cloud Monitoring daily metrics synced (${monitoredTotal} requests across 14 days).`);
+            hasLiveSuccess = true;
+          }
+        } else {
+          console.warn(`[WARN] Cloud Monitoring API responded with ${monRes.status}.`);
+        }
+      } catch (monErr) {
+        console.warn('[WARN] Cloud Monitoring check skipped:', monErr.message);
       }
     } catch (err) {
       console.error('[ERROR] Failed during GCP live sync:', err.message);

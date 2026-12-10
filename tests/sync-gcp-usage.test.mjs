@@ -3,7 +3,9 @@ import test from "node:test";
 import {
   applyBigQueryBillingDelta,
   applySyncFailure,
+  buildDailyHistoryFromMonitoring,
   buildInternalPayload,
+  extractModelName,
   maskEmail,
   mergeLoggingEntries,
   resolveAuthSource,
@@ -239,4 +241,85 @@ test("buildInternalPayload restores full names and real emails without mutating 
   assert.equal(internal.users[1].email, "bob.full@example.com");
   assert.equal(sanitized.privacyMode, undefined);
   assert.equal(sanitized.users[0].email, "al***@example.com");
+});
+
+test("mergeLoggingEntries deduplicates operation.id pairs, skips failed RPCs, and extracts model name", () => {
+  const initialUsers = [
+    {
+      id: "U-03",
+      name: "利用者C",
+      email: "c-***@example.com",
+      requestCount: 0,
+      totalTokens: 0,
+      costUsd: 0,
+      costJpy: 0,
+      lastActive: "2026/11/27（未連携）",
+      status: "active",
+      primaryModel: "Antigravity（Workspace枠）",
+    },
+  ];
+
+  const entries = [
+    {
+      timestamp: "2026-12-10T11:41:19Z",
+      protoPayload: {
+        serviceName: "aiplatform.googleapis.com",
+        status: { code: 8 },
+        resourceName: "projects/sample/locations/global/publishers/anthropic/models/claude-opus-5-5@default",
+        authenticationInfo: { principalEmail: "c-member@example.com" },
+      },
+    },
+    {
+      timestamp: "2026-12-10T11:39:17Z",
+      operation: { id: "op-123", last: true },
+      protoPayload: {
+        serviceName: "aiplatform.googleapis.com",
+        resourceName: "projects/sample/locations/global/publishers/google/models/gemini-3.8-flash",
+        authenticationInfo: { principalEmail: "c-member@example.com" },
+      },
+    },
+    {
+      timestamp: "2026-12-10T11:39:16Z",
+      operation: { id: "op-123", first: true },
+      protoPayload: {
+        serviceName: "aiplatform.googleapis.com",
+        resourceName: "projects/sample/locations/global/publishers/google/models/gemini-3.8-flash",
+        authenticationInfo: { principalEmail: "c-member@example.com" },
+      },
+    },
+  ];
+
+  const merged = mergeLoggingEntries(initialUsers, entries);
+  assert.equal(merged.users[0].requestCount, 1);
+  assert.equal(merged.users[0].primaryModel, "gemini-3.8-flash");
+  assert.equal(merged.users[0].lastActive, "2026/12/10 20:39");
+  assert.equal(extractModelName(entries[1].protoPayload.resourceName), "gemini-3.8-flash");
+});
+
+test("buildDailyHistoryFromMonitoring maps JST points accurately without off-by-one shift", () => {
+  const nowMs = Date.parse("2026-12-10T14:48:16Z"); // 2026-12-10 23:48 JST
+  const history = buildDailyHistoryFromMonitoring(
+    [
+      {
+        points: [
+          {
+            interval: { startTime: "2026-12-09T14:48:16Z", endTime: "2026-12-10T14:48:16Z" },
+            value: { int64Value: "403" },
+          },
+          {
+            interval: { startTime: "2026-12-08T14:48:16Z", endTime: "2026-12-09T14:48:16Z" },
+            value: { int64Value: "205" },
+          },
+        ],
+      },
+    ],
+    nowMs,
+    14,
+  );
+
+  assert.equal(history?.length, 14);
+  assert.equal(history?.at(-1)?.date, "12/10");
+  assert.equal(history?.at(-1)?.requests, 403);
+  assert.equal(history?.at(-2)?.date, "12/09");
+  assert.equal(history?.at(-2)?.requests, 205);
 });
