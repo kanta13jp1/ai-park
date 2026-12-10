@@ -973,15 +973,14 @@ function doGet() {
                 const narrowHideClass =
                   filteredDailyData.length > 7 &&
                   filteredDailyData.length <= 14 &&
-                  idx % 2 === 1 &&
-                  idx !== filteredDailyData.length - 1
-                    ? "hidden sm:inline"
+                  (filteredDailyData.length - 1 - idx) % 2 === 1
+                    ? "hidden lg:inline"
                     : "";
                 return (
                   <div
                     key={item.date}
                     title={`${item.date}: ${item.requests.toLocaleString()}回（推定約${Math.round(item.costUsd * USD_JPY).toLocaleString()}円）`}
-                    className="flex-1 min-w-0 flex flex-col items-center gap-1 group relative h-full justify-end"
+                    className="flex-1 min-w-0 flex flex-col items-center group relative h-full"
                   >
                     {/* ホバーツールチップ */}
                     <div className="absolute bottom-full mb-2 hidden group-hover:flex flex-col items-center z-20 pointer-events-none">
@@ -997,19 +996,19 @@ function doGet() {
                     </div>
 
                     {/* バー */}
-                    <div
-                      onMouseEnter={() => playCyberHover()}
-                      className={`w-full rounded-t-sm transition-all cursor-pointer ${
-                        item.requests === 0
-                          ? "bg-slate-200 hover:bg-slate-300"
-                          : "bg-gradient-to-t from-indigo-600 to-cyan-400 group-hover:brightness-110"
-                      }`}
-                      style={{ height: `${heightPercent}%` }}
-                    />
-                    <span
-                      className={`text-[10px] text-slate-400 font-mono whitespace-nowrap mt-1 h-4 ${narrowHideClass}`}
-                    >
-                      {showDateLabel ? item.date : ""}
+                    <div className="flex-1 w-full flex items-end min-h-0">
+                      <div
+                        onMouseEnter={() => playCyberHover()}
+                        className={`w-full rounded-t-sm transition-all cursor-pointer ${
+                          item.requests === 0
+                            ? "bg-slate-200 hover:bg-slate-300"
+                            : "bg-gradient-to-t from-indigo-600 to-cyan-400 group-hover:brightness-110"
+                        }`}
+                        style={{ height: `${heightPercent}%` }}
+                      />
+                    </div>
+                    <span className="text-[10px] text-slate-400 font-mono whitespace-nowrap mt-1.5 h-4 shrink-0 flex items-center justify-center">
+                      {showDateLabel ? <span className={narrowHideClass}>{item.date}</span> : null}
                     </span>
                   </div>
                 );
