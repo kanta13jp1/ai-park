@@ -56,6 +56,7 @@ export const navigationSections: NavSection[] = [
       { name: "社内AI活用状況", href: "/adoption", icon: "👀", badge: "🚧 工事中" },
       { name: "Antigravity利用監視", href: "/gemini-stats", icon: "📊", badge: "β版" },
       { name: "AI Tools Hub", href: "/tools-hub", icon: "📍", badge: "🚧 工事中" },
+      { name: "Nano Banana 3 パララックス", href: "/nano-banana-parallax", icon: "🍌", badge: "🧪 PoC中" },
     ]
   },
   {

@@ -63,6 +63,13 @@ const siteSearchIndex: SearchIndexItem[] = [
     keywords: ["mcp", "model context protocol", "mcp_config.json", "外部ツール", "設定テンプレート", "安全チェックリスト", "stdio", "streamable http", "セキュリティ", "google drive", "データベース", "連携", "サーバー"],
   },
   {
+    title: "Nano Banana 3 パララックスPoC",
+    category: "技術PoC",
+    href: "/nano-banana-parallax",
+    description: "gemini-nano-banana-3で生成した3シーン×3レイヤーのAI生成画像を使い、スクロール量とポインター移動で奥行きを出す技術PoC（実在施設の案内ではありません）",
+    keywords: ["nano banana", "nano banana 3", "gemini-nano-banana-3", "パララックス", "parallax", "ai生成画像", "画像生成", "レイヤー", "スクロール", "webp", "poc"],
+  },
+  {
     title: "Antigravity情報局",
     category: "サポート",
     href: "/antigravity-info",

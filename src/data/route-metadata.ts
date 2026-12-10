@@ -125,6 +125,11 @@ export const ROUTE_METADATA: Record<string, RouteMetaEntry> = {
     title: "MCP 外部ツール連携ガイド",
     description: "Model Context Protocol の仕組み解説、mcp_config.json 設定テンプレート、安全利用チェックリスト",
   },
+  "/nano-banana-parallax": {
+    title: "Nano Banana 3 パララックスPoC",
+    description:
+      "gemini-nano-banana-3で生成した3シーン×3レイヤーのAI生成画像を使い、スクロール量とポインター移動で奥行きを出す技術PoC",
+  },
   "/news": {
     title: "最新AIニュース & リリースレーダー",
     description: "公式 RSS / Atom フィード自動巡回による生成AI・Antigravity 最新リリース動向",

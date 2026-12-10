@@ -428,6 +428,18 @@ export const featureStatusMaster: FeatureStatusItem[] = [
     releaseCondition: "準備中・PoC中・工事中の各ページの内容確認と順次公開",
   },
   {
+    id: "nano-banana-parallax",
+    name: "Nano Banana 3 パララックスPoC",
+    href: "/nano-banana-parallax",
+    isVerified: false,
+    status: "poc_sample",
+    evidence: "",
+    currentBadge: "🧪 PoC中",
+    disclaimer: "【PoC検証中】AI生成画像のレイヤーとスクロール演出を確認する技術PoCです。描かれた工房は実在の施設ではなく、申込受付も行いません。",
+    releaseDate: "未定（本番実機確認後）",
+    releaseCondition: "本番URLで画像・スクロール・レスポンシブ表示を確認し、正式な掲載扱いを決めること",
+  },
+  {
     id: "study-archive",
     name: "AI勉強会アーカイブ",
     href: "/study-archive",

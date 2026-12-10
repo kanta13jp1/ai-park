@@ -124,6 +124,21 @@ export default function AgentToolsHubPage() {
       statusType: "construction",
       tags: ["#セキュリティ基準", "#注意事項5箇条", "#準備中"],
     },
+    {
+      id: "nano-banana-parallax",
+      title: "Nano Banana 3 パララックスPoC",
+      desc: "AI生成画像のレイヤーとスクロール演出を確認する技術PoCはこちら",
+      detail:
+        "gemini-nano-banana-3で生成した3シーン×3レイヤーのWebP画像を使い、スクロール量とポインター移動で奥行きを出します。描かれた工房は実在の施設ではなく、申込受付も行いません。",
+      icon: Layers,
+      iconColor: "text-amber-600",
+      iconBg: "bg-amber-50 border-amber-200",
+      href: "/nano-banana-parallax",
+      badge: "🧪 PoC中",
+      badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
+      statusType: "poc",
+      tags: ["#AI生成画像", "#パララックス", "#技術PoC"],
+    },
   ];
 
   const steps = [

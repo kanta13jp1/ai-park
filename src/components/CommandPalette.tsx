@@ -165,6 +165,14 @@ const paletteItems: PaletteItem[] = [
     icon: Terminal,
   },
   {
+    id: "nano-banana-parallax",
+    title: "Nano Banana 3 パララックスPoC",
+    category: "ツール & ガイド",
+    href: "/nano-banana-parallax",
+    description: "AI生成画像3シーン×3レイヤーのスクロール駆動パララックス技術PoC（実在施設の案内ではありません）",
+    icon: Layers,
+  },
+  {
     id: "agent-cases",
     title: "Subagents & Agent Swarms 活用ガイド",
     category: "ツール & ガイド",
