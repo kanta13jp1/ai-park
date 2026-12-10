@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T12:38:00.000Z",
-  "syncedAt": "2026-11-27 21:38",
+  "updatedAt": "2026-12-10T09:09:08.675Z",
+  "syncedAt": "2026-12-10 18:09",
   "dataSource": "Google Cloud Billing 実画面照合 (2026/11/27 確定) & IAM 実測",
   "isLive": true,
   "gcpInfo": {
@@ -24,12 +24,12 @@
     "monthlyBudgetUsd": 50,
     "billingAccountStatus": "ACTIVE",
     "currencyCode": "JPY",
-    "bigQueryExportDataset": "mighty-link-ai-connect-xxxxxx:gcp_billing_export",
+    "bigQueryExportDataset": "antigravity-pj-xxxxxx:gcp_billing_export",
     "bigQueryConnected": false
   },
   "summary": {
     "totalRequests": 1840,
-    "totalTokens": 38400000,
+    "totalTokens": 10690000,
     "activeUsers": 3,
     "totalUsers": 3
   },
@@ -115,10 +115,10 @@
       "requestCount": 1620,
       "inputTokens": 31200000,
       "outputTokens": 3800000,
-      "totalTokens": 35000000,
-      "costUsd": 35.2,
-      "costJpy": 5280,
-      "lastActive": "2026/10/03 11:45",
+      "totalTokens": 7290000,
+      "costUsd": 38.88,
+      "costJpy": 5832,
+      "lastActive": "2026/12/10 18:04",
       "status": "active",
       "primaryModel": "Vertex AI (10/05 時点参考値)"
     },
@@ -155,14 +155,13 @@
       "primaryModel": "Antigravity（Workspace枠）"
     }
   ],
-  "syncMode": "snapshot_verified",
-  "syncModeLabel": "実機コンソール確定検証同期（保護中・API再認証待ち）",
+  "syncMode": "api_live",
+  "syncModeLabel": "完全API自動同期中",
   "syncDetails": {
-    "authVerified": false,
+    "authVerified": true,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-10 08:46",
-    "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)",
-    "lastSyncError": "invalid_rapt"
+    "lastAuditCheck": "2026-12-10 18:09",
+    "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)"
   }
 }
