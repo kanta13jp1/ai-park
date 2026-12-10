@@ -16,6 +16,22 @@ const PROJECT_ID = process.env.GCP_PROJECT_ID || 'antigravity-pj-xxxxxx';
 const BILLING_ACCOUNT_ID = process.env.GCP_BILLING_ACCOUNT_ID || '012EB1-xxxxxx-xxxxxx';
 const BQ_PROJECT_ID = process.env.GCP_BQ_PROJECT_ID || 'antigravity-pj-xxxxxx';
 
+const SURNAME_BY_MASKED_PREFIX = {
+  'k-***': '梅澤',
+  'ko***': '小林',
+  'h-***': '但木',
+};
+
+export function resolveDisplayName(maskedEmail, index = 0) {
+  if (typeof maskedEmail === 'string' && maskedEmail.includes('@')) {
+    const [local, domain] = maskedEmail.split('@');
+    if (domain === 'ml-mightylink.com' && SURNAME_BY_MASKED_PREFIX[local]) {
+      return SURNAME_BY_MASKED_PREFIX[local];
+    }
+  }
+  return `利用者${String.fromCharCode(65 + index)}`;
+}
+
 // 公開ファイルに載せる値は伏せる（実際の ID は API 呼び出しにだけ使う）
 export function maskEmail(email) {
   if (!email || typeof email !== 'string' || !email.includes('@') || email.includes('***@')) {
@@ -46,11 +62,33 @@ export function sanitizeForPublish(d) {
   }
   (d.users || []).forEach((u, i) => {
     u.email = maskEmail(u.email);
-    u.name = `利用者${String.fromCharCode(65 + i)}`;
+    u.name = resolveDisplayName(u.email, i);
     u.department = '社内';
     u.role = 'Agent Platform ユーザー';
   });
   return d;
+}
+
+export function buildInternalPayload(data, memberDirectory = {}, rawEmailsByMasked = {}) {
+  const clone = JSON.parse(JSON.stringify(data || {}));
+  clone.privacyMode = 'internal_unmasked';
+  if (Array.isArray(clone.users)) {
+    clone.users = clone.users.map((u) => {
+      const next = { ...u };
+      const masked = maskEmail(next.email);
+      const localPrefix = typeof masked === 'string' && masked.includes('@') ? masked.split('@')[0] : '';
+      const dirEntry =
+        (memberDirectory && (memberDirectory[masked] || (localPrefix && memberDirectory[localPrefix]))) || null;
+      if (dirEntry) {
+        if (dirEntry.name) next.name = dirEntry.name;
+        if (dirEntry.email) next.email = dirEntry.email;
+      } else if (rawEmailsByMasked && rawEmailsByMasked[masked]) {
+        next.email = rawEmailsByMasked[masked];
+      }
+      return next;
+    });
+  }
+  return clone;
 }
 
 export function applyBigQueryBillingDelta(gcpInfo, bqCost, bqCredits) {
@@ -141,7 +179,7 @@ export function mergeLoggingEntries(currentUsers, entries) {
       const costUsd = +(stat.count * 0.024).toFixed(2);
       merged.push({
         id: `U-${String(newIdx + 1).padStart(2, '0')}`,
-        name: `利用者${String.fromCharCode(65 + newIdx)}`,
+        name: resolveDisplayName(maskedEmail, newIdx),
         email: maskedEmail,
         department: '社内',
         role: 'Agent Platform ユーザー',
@@ -363,6 +401,7 @@ export async function syncUsageData() {
   let hasLiveSuccess = false;
   let authOk = false;
   let failureReason = '';
+  const rawEmailsByMasked = {};
 
   if (authSource) {
     try {
@@ -464,6 +503,13 @@ export async function syncUsageData() {
         console.log(`[INFO] Cloud Logging returned ${entries.length} log entries.`);
 
         if (entries.length > 0) {
+          entries.forEach((entry) => {
+            if (entry?.protoPayload?.serviceName === 'serviceusage.googleapis.com') return;
+            const principal = entry?.protoPayload?.authenticationInfo?.principalEmail;
+            if (principal && !principal.includes('***@')) {
+              rawEmailsByMasked[maskEmail(principal)] = principal;
+            }
+          });
           const merged = mergeLoggingEntries(currentData.users, entries);
           currentData.users = merged.users;
           currentData.summary = merged.summary;
@@ -520,8 +566,44 @@ export async function syncUsageData() {
     fs.mkdirSync(outputDir, { recursive: true });
   }
 
-  fs.writeFileSync(TARGET_FILE, JSON.stringify(sanitizeForPublish(currentData), null, 2), 'utf-8');
-  console.log(`[SUCCESS] Live usage data synchronized to ${TARGET_FILE} (Mode: ${currentData.syncMode})`);
+  const sanitized = sanitizeForPublish(currentData);
+  fs.writeFileSync(TARGET_FILE, JSON.stringify(sanitized, null, 2), 'utf-8');
+  console.log(`[SUCCESS] Live usage data synchronized to ${TARGET_FILE} (Mode: ${sanitized.syncMode})`);
+
+  const cfToken = (process.env.CLOUDFLARE_API_TOKEN || '').trim();
+  const cfAccountId = (process.env.CLOUDFLARE_ACCOUNT_ID || '').trim();
+  const cfKvId = (process.env.CLOUDFLARE_KV_NAMESPACE_ID || '').trim();
+  if (cfToken && cfAccountId && cfKvId) {
+    let memberDirectory = {};
+    if (process.env.GCP_MEMBER_DIRECTORY_JSON) {
+      try {
+        memberDirectory = JSON.parse(process.env.GCP_MEMBER_DIRECTORY_JSON);
+      } catch {
+        console.warn('[WARN] Could not parse GCP_MEMBER_DIRECTORY_JSON.');
+      }
+    }
+    const internalPayload = buildInternalPayload(sanitized, memberDirectory, rawEmailsByMasked);
+    try {
+      const kvRes = await fetch(
+        `https://api.cloudflare.com/client/v4/accounts/${cfAccountId}/storage/kv/namespaces/${cfKvId}/values/gcp-usage-live`,
+        {
+          method: 'PUT',
+          headers: {
+            Authorization: `Bearer ${cfToken}`,
+            'Content-Type': 'application/json; charset=utf-8',
+          },
+          body: JSON.stringify(internalPayload),
+        },
+      );
+      if (kvRes.ok) {
+        console.log('[INFO] Synchronized internal usage payload to Cloudflare KV.');
+      } else {
+        console.warn(`[WARN] Cloudflare KV sync responded with HTTP ${kvRes.status}.`);
+      }
+    } catch (kvErr) {
+      console.warn('[WARN] Cloudflare KV sync failed:', kvErr.message);
+    }
+  }
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(__filename)) {

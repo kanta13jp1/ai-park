@@ -49,7 +49,7 @@ const DEFAULT_GCP_INFO = {
   trialDaysLeft: 33, // 初期スナップショット確定値（画面上は現在時刻から自動再計算）
   trialEndDate: "2026-12-31",
   monthlyBudgetUsd: 50,
-  bigQueryExportDataset: "mighty-link-ai-connect-xxxxxx:gcp_billing_export",
+  bigQueryExportDataset: "antigravity-pj-xxxxxx:gcp_billing_export",
   bigQueryConnected: false,
 };
 
@@ -66,7 +66,7 @@ function calcRemainingDaysJst(endDateStr: string, nowMs: number): number {
 const DEFAULT_USERS: UserUsage[] = [
   {
     id: "U-01",
-    name: "利用者A",
+    name: "梅澤",
     email: "k-***@ml-mightylink.com",
     department: "社内",
     role: "Agent Platform ユーザー",
@@ -81,7 +81,7 @@ const DEFAULT_USERS: UserUsage[] = [
   },
   {
     id: "U-02",
-    name: "利用者B",
+    name: "小林",
     email: "ko***@ml-mightylink.com",
     department: "社内",
     role: "Agent Platform ユーザー",
@@ -96,7 +96,7 @@ const DEFAULT_USERS: UserUsage[] = [
   },
   {
     id: "U-03",
-    name: "利用者C",
+    name: "但木",
     email: "h-***@ml-mightylink.com",
     department: "社内",
     role: "Agent Platform ユーザー",
@@ -174,14 +174,24 @@ export default function GeminiStatsPage() {
   // GitHub Actions（日次Cron）が main ブランチへ [skip ci] で自動コミットするため、
   // GitHub raw を優先参照し、到達不能時はビルド同梱の静的 JSON にフォールバックする
   const fetchLatestGcpUsagePayload = useCallback(async () => {
-    const urls = [
-      "https://raw.githubusercontent.com/kanta13jp1/ai-park/main/public/data/gcp-usage-live.json",
-      `${basePath}/data/gcp-usage-live.json`,
-    ];
+    const isWorkersHost =
+      typeof window !== "undefined" && window.location.hostname.endsWith(".workers.dev");
+    const urls = isWorkersHost
+      ? [
+          "/api/gcp-usage-live",
+          `${basePath}/data/gcp-usage-live.json`,
+        ]
+      : [
+          "https://raw.githubusercontent.com/kanta13jp1/ai-park/main/public/data/gcp-usage-live.json",
+          `${basePath}/data/gcp-usage-live.json`,
+        ];
     const cacheBuster = Date.now();
     for (const url of urls) {
       try {
-        const res = await fetch(`${url}?t=${cacheBuster}`, { cache: "no-store" });
+        const res = await fetch(`${url}?t=${cacheBuster}`, {
+          cache: "no-store",
+          credentials: "same-origin",
+        });
         if (res.ok) {
           const data = await res.json();
           if (data && (data.gcpInfo || Array.isArray(data.users))) {

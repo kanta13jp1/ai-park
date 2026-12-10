@@ -45,6 +45,10 @@ jobs:
           GCP_BQ_PROJECT_ID: ${{ vars.GCP_BQ_PROJECT_ID }}
           GCP_ACCESS_TOKEN: ${{ steps.gcp_auth.outputs.access_token }}
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_KV_NAMESPACE_ID: ${{ vars.CLOUDFLARE_KV_NAMESPACE_ID }}
+          GCP_MEMBER_DIRECTORY_JSON: ${{ secrets.GCP_MEMBER_DIRECTORY_JSON }}
         run: node scripts/sync-gcp-usage.mjs
 
       - name: Commit and push changes if updated

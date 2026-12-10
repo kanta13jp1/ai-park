@@ -112,7 +112,7 @@
   "users": [
     {
       "id": "U-01",
-      "name": "利用者A",
+      "name": "梅澤",
       "email": "k-***@ml-mightylink.com",
       "department": "社内",
       "role": "Agent Platform ユーザー",
@@ -128,7 +128,7 @@
     },
     {
       "id": "U-02",
-      "name": "利用者B",
+      "name": "小林",
       "email": "ko***@ml-mightylink.com",
       "department": "社内",
       "role": "Agent Platform ユーザー",
@@ -144,7 +144,7 @@
     },
     {
       "id": "U-03",
-      "name": "利用者C",
+      "name": "但木",
       "email": "h-***@ml-mightylink.com",
       "department": "社内",
       "role": "Agent Platform ユーザー",

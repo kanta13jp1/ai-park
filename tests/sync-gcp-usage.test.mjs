@@ -3,9 +3,11 @@ import test from "node:test";
 import {
   applyBigQueryBillingDelta,
   applySyncFailure,
+  buildInternalPayload,
   maskEmail,
   mergeLoggingEntries,
   resolveAuthSource,
+  resolveDisplayName,
   sanitizeForPublish,
 } from "../scripts/sync-gcp-usage.mjs";
 
@@ -191,4 +193,50 @@ test("applyBigQueryBillingDelta deducts incremental credits idempotently from ba
   assert.equal(gcpInfo.remainingCreditJpy, 18545.72);
   assert.equal(gcpInfo.totalSpentJpy, 29267.28);
   assert.equal(gcpInfo.grossCostJpy, 57600);
+});
+
+test("sanitizeForPublish resolves known internal surnames while keeping emails masked and unknown users anonymous", () => {
+  const payload = sanitizeForPublish({
+    gcpInfo: {},
+    users: [
+      { name: "old", email: "k-***@ml-mightylink.com" },
+      { name: "old", email: "ko***@ml-mightylink.com" },
+      { name: "old", email: "h-***@ml-mightylink.com" },
+      { name: "old", email: "other@example.com" },
+    ],
+  });
+
+  assert.equal(payload.users[0].name, "梅澤");
+  assert.equal(payload.users[0].email, "k-***@ml-mightylink.com");
+  assert.equal(payload.users[1].name, "小林");
+  assert.equal(payload.users[1].email, "ko***@ml-mightylink.com");
+  assert.equal(payload.users[2].name, "但木");
+  assert.equal(payload.users[2].email, "h-***@ml-mightylink.com");
+  assert.equal(payload.users[3].name, "利用者D");
+  assert.equal(payload.users[3].email, "ot***@example.com");
+  assert.equal(resolveDisplayName("k-***@ml-mightylink.com", 9), "梅澤");
+});
+
+test("buildInternalPayload restores full names and real emails without mutating sanitized publish payload", () => {
+  const sanitized = {
+    gcpInfo: { projectId: "antigravity-pj-xxxxxx" },
+    users: [
+      { id: "U-01", name: "利用者A", email: "al***@example.com" },
+      { id: "U-02", name: "利用者B", email: "bo***@example.com" },
+    ],
+  };
+
+  const internal = buildInternalPayload(
+    sanitized,
+    { "al***": { name: "Alice Example", email: "alice.full@example.com" } },
+    { "bo***@example.com": "bob.full@example.com" },
+  );
+
+  assert.equal(internal.privacyMode, "internal_unmasked");
+  assert.equal(internal.users[0].name, "Alice Example");
+  assert.equal(internal.users[0].email, "alice.full@example.com");
+  assert.equal(internal.users[1].name, "利用者B");
+  assert.equal(internal.users[1].email, "bob.full@example.com");
+  assert.equal(sanitized.privacyMode, undefined);
+  assert.equal(sanitized.users[0].email, "al***@example.com");
 });
