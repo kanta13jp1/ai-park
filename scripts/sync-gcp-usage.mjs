@@ -14,7 +14,7 @@ const __dirname = path.dirname(__filename);
 
 const PROJECT_ID = process.env.GCP_PROJECT_ID || 'antigravity-pj-xxxxxx';
 const BILLING_ACCOUNT_ID = process.env.GCP_BILLING_ACCOUNT_ID || '012EB1-xxxxxx-xxxxxx';
-const BQ_PROJECT_ID = process.env.GCP_BQ_PROJECT_ID || 'mighty-link-ai-connect-xxxxxx';
+const BQ_PROJECT_ID = process.env.GCP_BQ_PROJECT_ID || 'antigravity-pj-xxxxxx';
 
 // 公開ファイルに載せる値は伏せる（実際の ID は API 呼び出しにだけ使う）
 export function maskEmail(email) {
@@ -39,7 +39,7 @@ export function sanitizeForPublish(d) {
   g.projectId = 'antigravity-pj-xxxxxx';
   g.billingAccountId = '012EB1-xxxxxx-xxxxxx';
   if (g.orgId) g.orgId = 'xxxxxxxxxxxx';
-  if (g.bigQueryExportDataset) g.bigQueryExportDataset = 'mighty-link-ai-connect-xxxxxx:gcp_billing_export';
+  if (g.bigQueryExportDataset) g.bigQueryExportDataset = 'antigravity-pj-xxxxxx:gcp_billing_export';
   if (d.syncDetails) {
     d.syncDetails.projectId = g.projectId;
     d.syncDetails.billingAccountId = g.billingAccountId;
@@ -138,6 +138,62 @@ export function applySyncFailure(currentData, auditTimeStr, reasonCode, authOk =
 }
 
 const TARGET_FILE = path.join(__dirname, '..', 'public', 'data', 'gcp-usage-live.json');
+
+/**
+ * 環境変数・資格情報ファイルから GCP 認証手段を解決する
+ * 優先順: 1. WIF 等の短命アクセストークン (GCP_ACCESS_TOKEN)
+ *        2. サービスアカウント/ADC JSON (GCP_SA_KEY / GOOGLE_APPLICATION_CREDENTIALS / gcloud ADC)
+ */
+export function resolveAuthSource(env = process.env) {
+  if (typeof env.GCP_ACCESS_TOKEN === 'string' && env.GCP_ACCESS_TOKEN.trim()) {
+    return {
+      mode: 'access_token',
+      accessToken: env.GCP_ACCESS_TOKEN.trim(),
+      identity: 'wif_access_token',
+    };
+  }
+
+  let saKeyJson = null;
+  if (env.GCP_SA_KEY) {
+    try {
+      saKeyJson = JSON.parse(env.GCP_SA_KEY);
+    } catch {
+      if (fs.existsSync(env.GCP_SA_KEY)) {
+        saKeyJson = JSON.parse(fs.readFileSync(env.GCP_SA_KEY, 'utf-8'));
+      }
+    }
+  } else if (env.GOOGLE_APPLICATION_CREDENTIALS && fs.existsSync(env.GOOGLE_APPLICATION_CREDENTIALS)) {
+    saKeyJson = JSON.parse(fs.readFileSync(env.GOOGLE_APPLICATION_CREDENTIALS, 'utf-8'));
+  } else {
+    const userProfile = env.USERPROFILE || env.HOME || '';
+    const localAdcPath = path.join(
+      env.APPDATA || path.join(userProfile, '.config'),
+      'gcloud',
+      'application_default_credentials.json',
+    );
+    if (fs.existsSync(localAdcPath)) {
+      try {
+        saKeyJson = JSON.parse(fs.readFileSync(localAdcPath, 'utf-8'));
+      } catch {}
+    }
+  }
+
+  const isValidCredentials = saKeyJson && (
+    (saKeyJson.client_email && saKeyJson.private_key) ||
+    saKeyJson.type === 'authorized_user' ||
+    saKeyJson.refresh_token
+  );
+
+  if (!isValidCredentials) {
+    return null;
+  }
+
+  return {
+    mode: 'credentials',
+    saKeyJson,
+    identity: saKeyJson.client_email || saKeyJson.account || 'authorized_user',
+  };
+}
 
 // サービスアカウント (JWT) または ユーザー認証情報 (ADC / refresh_token) から Google OAuth2 アクセストークンを生成
 async function getGcpAccessToken(saKey) {
@@ -252,45 +308,26 @@ export async function syncUsageData() {
     }
   }
 
-  // Google Cloud 認証環境の確認 (GCP_SA_KEY または GOOGLE_APPLICATION_CREDENTIALS または ローカル ADC)
-  let saKeyJson = null;
-  if (process.env.GCP_SA_KEY) {
-    try {
-      saKeyJson = JSON.parse(process.env.GCP_SA_KEY);
-    } catch {
-      if (fs.existsSync(process.env.GCP_SA_KEY)) {
-        saKeyJson = JSON.parse(fs.readFileSync(process.env.GCP_SA_KEY, 'utf-8'));
-      }
-    }
-  } else if (process.env.GOOGLE_APPLICATION_CREDENTIALS && fs.existsSync(process.env.GOOGLE_APPLICATION_CREDENTIALS)) {
-    saKeyJson = JSON.parse(fs.readFileSync(process.env.GOOGLE_APPLICATION_CREDENTIALS, 'utf-8'));
-  } else {
-    const userProfile = process.env.USERPROFILE || process.env.HOME || '';
-    const localAdcPath = path.join(process.env.APPDATA || path.join(userProfile, '.config'), 'gcloud', 'application_default_credentials.json');
-    if (fs.existsSync(localAdcPath)) {
-      try {
-        saKeyJson = JSON.parse(fs.readFileSync(localAdcPath, 'utf-8'));
-      } catch {}
-    }
-  }
-
-  const isValidAuth = saKeyJson && (
-    (saKeyJson.client_email && saKeyJson.private_key) ||
-    saKeyJson.type === 'authorized_user' ||
-    saKeyJson.refresh_token
-  );
+  // Google Cloud 認証環境の確認 (WIF 短命アクセストークン または GCP_SA_KEY / ADC)
+  const authSource = resolveAuthSource(process.env);
 
   let hasLiveSuccess = false;
   let authOk = false;
   let failureReason = '';
 
-  if (isValidAuth) {
-    const authIdentity = saKeyJson.client_email || saKeyJson.account || 'authorized_user';
-    console.log(`[INFO] Google Cloud Credentials detected: ${authIdentity}`);
+  if (authSource) {
     try {
-      const accessToken = await getGcpAccessToken(saKeyJson);
-      authOk = true;
-      console.log('[INFO] Successfully obtained GCP OAuth2 access token.');
+      let accessToken = '';
+      if (authSource.mode === 'access_token') {
+        accessToken = authSource.accessToken;
+        authOk = true;
+        console.log('[INFO] Google Cloud OAuth2 access token detected (Workload Identity Federation).');
+      } else {
+        console.log(`[INFO] Google Cloud Credentials detected: ${authSource.identity}`);
+        accessToken = await getGcpAccessToken(authSource.saKeyJson);
+        authOk = true;
+        console.log('[INFO] Successfully obtained GCP OAuth2 access token.');
+      }
 
       const thirtyDaysAgo = new Date(now.getTime() - 30 * 24 * 60 * 60 * 1000).toISOString();
       const filter = [
@@ -354,7 +391,7 @@ export async function syncUsageData() {
             console.log('[INFO] BigQuery dataset ready. Awaiting initial export table population from Cloud Billing.');
           }
         } else {
-          console.log('[INFO] BigQuery billing export table pending. Using verified console metrics as fallback.');
+          console.log(`[INFO] BigQuery billing export table pending or inaccessible (HTTP ${bqRes.status}). Using verified console metrics as fallback.`);
         }
       } catch (bqErr) {
         console.warn('[WARN] BigQuery check skipped:', bqErr.message);

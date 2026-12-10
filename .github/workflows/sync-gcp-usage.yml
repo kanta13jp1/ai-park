@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 concurrency:
   group: sync-gcp-usage
@@ -26,12 +27,23 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Authenticate to Google Cloud (Workload Identity Federation)
+        id: gcp_auth
+        if: ${{ vars.GCP_WIF_PROVIDER != '' && vars.GCP_WIF_SA != '' }}
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ vars.GCP_WIF_PROVIDER }}
+          service_account: ${{ vars.GCP_WIF_SA }}
+          token_format: 'access_token'
+          access_token_scopes: 'https://www.googleapis.com/auth/cloud-platform'
+
       - name: Run GCP Usage Sync Script
         env:
           # 公開リポジトリのため ID は書かず、リポジトリの Variables（Settings → Secrets and variables → Actions）から読む
           GCP_PROJECT_ID: ${{ vars.GCP_PROJECT_ID }}
           GCP_BILLING_ACCOUNT_ID: ${{ vars.GCP_BILLING_ACCOUNT_ID }}
           GCP_BQ_PROJECT_ID: ${{ vars.GCP_BQ_PROJECT_ID }}
+          GCP_ACCESS_TOKEN: ${{ steps.gcp_auth.outputs.access_token }}
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
         run: node scripts/sync-gcp-usage.mjs
 

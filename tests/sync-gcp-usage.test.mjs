@@ -4,6 +4,7 @@ import {
   applySyncFailure,
   maskEmail,
   mergeLoggingEntries,
+  resolveAuthSource,
   sanitizeForPublish,
 } from "../scripts/sync-gcp-usage.mjs";
 
@@ -77,6 +78,7 @@ test("sanitizeForPublish masks project IDs, billing IDs, and emails", () => {
       projectId: "real-project-123",
       billingAccountId: "012EB1-REAL-ID",
       orgId: "999999999999",
+      bigQueryExportDataset: "real-project-123:gcp_billing_export",
     },
     users: [{ name: "Real Name", email: "b-member@example.com" }],
   });
@@ -84,6 +86,37 @@ test("sanitizeForPublish masks project IDs, billing IDs, and emails", () => {
   assert.equal(payload.gcpInfo.projectId, "antigravity-pj-xxxxxx");
   assert.equal(payload.gcpInfo.billingAccountId, "012EB1-xxxxxx-xxxxxx");
   assert.equal(payload.gcpInfo.orgId, "xxxxxxxxxxxx");
+  assert.equal(payload.gcpInfo.bigQueryExportDataset, "antigravity-pj-xxxxxx:gcp_billing_export");
   assert.equal(payload.users[0].name, "利用者A");
   assert.equal(payload.users[0].email, "b-***@example.com");
+});
+
+test("resolveAuthSource prefers trimmed GCP_ACCESS_TOKEN over GCP_SA_KEY", () => {
+  const auth = resolveAuthSource({
+    GCP_ACCESS_TOKEN: "  ya29.wif-short-lived-token  ",
+    GCP_SA_KEY: JSON.stringify({
+      type: "authorized_user",
+      refresh_token: "1//legacy-token",
+    }),
+  });
+
+  assert.deepEqual(auth, {
+    mode: "access_token",
+    accessToken: "ya29.wif-short-lived-token",
+    identity: "wif_access_token",
+  });
+});
+
+test("resolveAuthSource ignores blank GCP_ACCESS_TOKEN and falls back cleanly", () => {
+  const auth = resolveAuthSource({
+    GCP_ACCESS_TOKEN: "   ",
+    GCP_SA_KEY: JSON.stringify({
+      type: "authorized_user",
+      account: "user@example.com",
+      refresh_token: "1//fallback-token",
+    }),
+  });
+
+  assert.equal(auth?.mode, "credentials");
+  assert.equal(auth?.identity, "user@example.com");
 });

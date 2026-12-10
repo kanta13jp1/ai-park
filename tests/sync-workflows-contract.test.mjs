@@ -29,11 +29,13 @@ const SYNC_TARGETS = [
     workflow: ".github/workflows/sync-ai-news.yml",
     script: "scripts/sync-ai-news.mjs",
     group: "sync-ai-news",
+    usesWifOidc: false,
   },
   {
     workflow: ".github/workflows/sync-gcp-usage.yml",
     script: "scripts/sync-gcp-usage.mjs",
     group: "sync-gcp-usage",
+    usesWifOidc: true,
   },
 ];
 
@@ -52,7 +54,7 @@ test("Scheduled sync scripts depend only on Node.js built-in modules", () => {
 });
 
 test("Scheduled sync workflows skip redundant npm ci/install and keep concurrency, timeout, and minimal permissions", () => {
-  for (const { workflow, script, group } of SYNC_TARGETS) {
+  for (const { workflow, script, group, usesWifOidc } of SYNC_TARGETS) {
     const content = fs.readFileSync(path.join(rootDir, workflow), "utf8");
 
     assert.doesNotMatch(content, /\bnpm\s+(?:ci|install)\b/, `${workflow} should not run redundant npm ci/install`);
@@ -66,6 +68,11 @@ test("Scheduled sync workflows skip redundant npm ci/install and keep concurrenc
     assert.match(content, /\[skip ci\]/, `${workflow} must keep [skip ci] in automated commit message`);
     assert.match(content, /^\s*contents:\s*write\s*$/m, `${workflow} must keep contents: write permission`);
     assert.doesNotMatch(content, /^\s*pages:\s*write\s*$/m, `${workflow} must not request unused pages: write`);
-    assert.doesNotMatch(content, /^\s*id-token:\s*write\s*$/m, `${workflow} must not request unused id-token: write`);
+    if (usesWifOidc) {
+      assert.match(content, /^\s*id-token:\s*write\s*$/m, `${workflow} must request id-token: write for WIF OIDC`);
+      assert.match(content, /google-github-actions\/auth@/, `${workflow} must authenticate via google-github-actions/auth`);
+    } else {
+      assert.doesNotMatch(content, /^\s*id-token:\s*write\s*$/m, `${workflow} must not request unused id-token: write`);
+    }
   }
 });
