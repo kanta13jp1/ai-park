@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T15:00:32.295Z",
-  "syncedAt": "2026-12-11 00:00",
+  "updatedAt": "2026-12-10T15:01:51.844Z",
+  "syncedAt": "2026-12-11 00:01",
   "dataSource": "Google Cloud Billing 実画面照合 (2026/11/27 確定) & IAM 実測",
   "isLive": true,
   "gcpInfo": {
@@ -32,8 +32,8 @@
     "baselineGrossCostJpy": 56100
   },
   "summary": {
-    "totalRequests": 1840,
-    "totalTokens": 38400000,
+    "totalRequests": 2001,
+    "totalTokens": 39124500,
     "activeUsers": 3,
     "totalUsers": 3
   },
@@ -176,24 +176,24 @@
       "email": "h-***@ml-mightylink.com",
       "department": "社内",
       "role": "Agent Platform ユーザー",
-      "requestCount": 0,
+      "requestCount": 161,
       "inputTokens": 0,
       "outputTokens": 0,
-      "totalTokens": 0,
-      "costUsd": 0,
-      "costJpy": 0,
-      "lastActive": "2026/11/27（Workspace枠利用・監査ログ未連携）",
+      "totalTokens": 724500,
+      "costUsd": 3.86,
+      "costJpy": 579,
+      "lastActive": "2026/12/10 20:39",
       "status": "active",
-      "primaryModel": "Antigravity（Workspace枠）"
+      "primaryModel": "gemini-3.8-flash"
     }
   ],
-  "syncMode": "snapshot_verified",
-  "syncModeLabel": "実機コンソール確定検証同期（保護中）",
+  "syncMode": "api_live",
+  "syncModeLabel": "完全API自動同期中",
   "syncDetails": {
     "authVerified": true,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-11 00:00",
+    "lastAuditCheck": "2026-12-11 00:01",
     "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)"
   }
 }
