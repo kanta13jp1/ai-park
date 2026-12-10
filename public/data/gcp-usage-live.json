@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T09:09:08.675Z",
-  "syncedAt": "2026-12-10 18:09",
+  "updatedAt": "2026-12-10T14:58:02.804Z",
+  "syncedAt": "2026-12-10 23:58",
   "dataSource": "Google Cloud Billing 実画面照合 (2026/11/27 確定) & IAM 実測",
   "isLive": true,
   "gcpInfo": {
@@ -39,74 +39,102 @@
   },
   "dailyHistory": [
     {
-      "date": "09/25",
+      "date": "11/27",
       "requests": 0,
       "tokens": 0,
       "costUsd": 0,
       "costJpy": 0
     },
     {
-      "date": "09/26",
+      "date": "11/28",
       "requests": 0,
       "tokens": 0,
       "costUsd": 0,
       "costJpy": 0
     },
     {
-      "date": "09/27",
+      "date": "11/29",
       "requests": 0,
       "tokens": 0,
       "costUsd": 0,
       "costJpy": 0
     },
     {
-      "date": "09/28",
+      "date": "11/30",
       "requests": 0,
       "tokens": 0,
       "costUsd": 0,
       "costJpy": 0
     },
     {
-      "date": "09/29",
+      "date": "12/01",
       "requests": 0,
       "tokens": 0,
       "costUsd": 0,
       "costJpy": 0
     },
     {
-      "date": "09/30",
-      "requests": 120,
-      "tokens": 2500000,
-      "costUsd": 4.74,
-      "costJpy": 711
+      "date": "12/02",
+      "requests": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "costJpy": 0
     },
     {
-      "date": "10/01",
-      "requests": 1560,
-      "tokens": 32500000,
-      "costUsd": 38.79,
-      "costJpy": 5818
+      "date": "12/03",
+      "requests": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "costJpy": 0
     },
     {
-      "date": "10/02",
-      "requests": 640,
-      "tokens": 12800000,
-      "costUsd": 16.33,
-      "costJpy": 2450
+      "date": "12/04",
+      "requests": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "costJpy": 0
     },
     {
-      "date": "10/03",
-      "requests": 1420,
-      "tokens": 28400000,
-      "costUsd": 45.47,
-      "costJpy": 6820
+      "date": "12/05",
+      "requests": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "costJpy": 0
     },
     {
-      "date": "10/04",
-      "requests": 1680,
-      "tokens": 33600000,
-      "costUsd": 52.08,
-      "costJpy": 7812
+      "date": "12/06",
+      "requests": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "costJpy": 0
+    },
+    {
+      "date": "12/07",
+      "requests": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "costJpy": 0
+    },
+    {
+      "date": "12/08",
+      "requests": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "costJpy": 0
+    },
+    {
+      "date": "12/09",
+      "requests": 205,
+      "tokens": 922500,
+      "costUsd": 4.92,
+      "costJpy": 738
+    },
+    {
+      "date": "12/10",
+      "requests": 403,
+      "tokens": 1813500,
+      "costUsd": 9.67,
+      "costJpy": 1451
     }
   ],
   "users": [
@@ -165,8 +193,7 @@
     "authVerified": true,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-10 20:57",
-    "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)",
-    "lastSyncError": "no_live_entries"
+    "lastAuditCheck": "2026-12-10 23:58",
+    "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)"
   }
 }
