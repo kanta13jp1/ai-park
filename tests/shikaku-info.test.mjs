@@ -123,9 +123,10 @@ test(
     const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
     for (const url of urls) {
       // Transient 429/5xx (rate limit / overloaded host) are retried up to 3
-      // attempts with backoff (5s, 10s), then tolerated as a warning:
-      // the host answered, so this is not link rot. 404/other statuses,
-      // redirects, empty <title> and network errors still fail.
+      // attempts with backoff (5s, 10s), then tolerated as a warning; HTTP 403
+      // under CI === "true" (datacenter IP WAF blocks such as www.nta.go.jp) is
+      // also logged as a warning. 404/410, redirects, empty <title>, network
+      // errors, and local non-CI 403 still fail.
       let res = null;
       for (let attempt = 1; attempt <= 3; attempt++) {
         try {
@@ -150,6 +151,10 @@ test(
         warnings.push(`${url}: HTTP ${res.status} (tolerated after 3 attempts)`);
         continue;
       }
+      if (res.status === 403 && process.env.CI === "true") {
+        warnings.push(`${url}: HTTP 403 (CI datacenter WAF block tolerated as warning)`);
+        continue;
+      }
       try {
         const html = await res.text();
         const title = (html.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1] ?? "").trim();
@@ -161,7 +166,7 @@ test(
       }
     }
     if (warnings.length > 0) {
-      console.warn(`Live URL warnings (tolerated transient 429/5xx):\n${warnings.join("\n")}`);
+      console.warn(`Live URL warnings (tolerated transient 429/5xx or CI WAF 403):\n${warnings.join("\n")}`);
     }
     assert.deepEqual(failures, [], `Live URL verification failures:\n${failures.join("\n")}`);
   }
