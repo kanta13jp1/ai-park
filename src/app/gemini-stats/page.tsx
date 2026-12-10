@@ -138,14 +138,20 @@ export interface UserUsage {
   lastActive: string;
   status: "active" | "invited" | "dormant";
   primaryModel: string;
+  metricsSource?: string;
+  isEstimatedCost?: boolean;
+  auditLogRequestCount?: number;
 }
 
 // 日別推移データ
 interface DailyUsage {
   date: string;
+  isoDate?: string;
   requests: number;
   tokens: number;
   costUsd: number;
+  source?: string;
+  isEstimatedCost?: boolean;
 }
 
 export default function GeminiStatsPage() {
@@ -211,7 +217,8 @@ export default function GeminiStatsPage() {
       setIsLoading(true);
     }
 
-    // 1. まず Cloud Billing 実画面確定の検証済みJSON（GitHub raw 優先）をロード
+    // 1. まず Cloud Billing 実画面確定の検証済みJSON（GitHub raw / 社内KV API）をロード
+    let loadedLiveOrInternal = false;
     try {
       const data = await fetchLatestGcpUsagePayload();
       if (data) {
@@ -223,56 +230,19 @@ export default function GeminiStatsPage() {
         setSyncedAt(data.syncedAt || "Cloud Billing 実画面同期");
         setDataSource(data.dataSource || "Google Cloud Billing Live Verified");
         setIsLive(true);
+        loadedLiveOrInternal = data.privacyMode === "internal_unmasked" || data.syncMode === "api_live";
       }
     } catch (err) {
       console.warn("Failed to load verified sync data", err);
     }
 
-    // 2. 次に GAS Live Web API からのリアルタイム取得を試行（有効な実データが取得できた場合のみ更新）
-    try {
-      const gasRes = await fetch(GAS_ENDPOINT_URL, { redirect: "follow" });
-      if (gasRes.ok) {
-        const data = await gasRes.json();
-        // 403スコープ不足や固定値フォールバックでない実稼働データの場合のみマージ
-        const isGasValid = data.users && Array.isArray(data.users) && (!data.debug || data.debug.apiSuccess === true || (data.summary && data.summary.totalRequests > 100));
-        if (isGasValid) {
-          setUsers(data.users);
-          if (data.dailyHistory) setDailyData(data.dailyHistory);
-          if (data.gcpInfo) setGcpInfo((prev) => ({ ...prev, ...data.gcpInfo }));
-          setSyncedAt(data.syncedAt || "リアルタイム同期");
-          setDataSource(data.dataSource || "GAS Live API");
-          setIsLive(true);
-        }
-      }
-    } catch {
-      // GASフェッチ失敗時は検証済みデータを維持
-    }
-    setIsLoading(false);
-  }, [fetchLatestGcpUsagePayload]);
-
-  useEffect(() => {
-    let ignore = false;
-    const initFetch = async () => {
-      try {
-        const data = await fetchLatestGcpUsagePayload();
-        if (data && !ignore) {
-          if (data.users && Array.isArray(data.users)) setUsers(data.users);
-          if (data.dailyHistory && Array.isArray(data.dailyHistory)) setDailyData(data.dailyHistory);
-          if (data.gcpInfo) setGcpInfo((prev) => ({ ...prev, ...data.gcpInfo }));
-          if (data.syncMode) setSyncMode(data.syncMode);
-          if (data.syncModeLabel) setSyncModeLabel(data.syncModeLabel);
-          setSyncedAt(data.syncedAt || "Cloud Billing 実画面同期");
-          setDataSource(data.dataSource || "Google Cloud Billing Live Verified");
-          setIsLive(true);
-        }
-      } catch (err) {
-        console.warn("Failed to load verified sync data", err);
-      }
-
+    // 2. 最新の API 同期や社内 KV が未取得のときのみ GAS Live Web API をフォールバック試行
+    if (!loadedLiveOrInternal) {
       try {
         const gasRes = await fetch(GAS_ENDPOINT_URL, { redirect: "follow" });
-        if (gasRes.ok && !ignore) {
+        if (gasRes.ok) {
           const data = await gasRes.json();
+          // 403スコープ不足や固定値フォールバックでない実稼働データの場合のみマージ
           const isGasValid = data.users && Array.isArray(data.users) && (!data.debug || data.debug.apiSuccess === true || (data.summary && data.summary.totalRequests > 100));
           if (isGasValid) {
             setUsers(data.users);
@@ -284,10 +254,53 @@ export default function GeminiStatsPage() {
           }
         }
       } catch {
-        // ignore
-      } finally {
-        if (!ignore) setIsLoading(false);
+        // GASフェッチ失敗時は検証済みデータを維持
       }
+    }
+    setIsLoading(false);
+  }, [fetchLatestGcpUsagePayload]);
+
+  useEffect(() => {
+    let ignore = false;
+    const initFetch = async () => {
+      let loadedLiveOrInternal = false;
+      try {
+        const data = await fetchLatestGcpUsagePayload();
+        if (data && !ignore) {
+          if (data.users && Array.isArray(data.users)) setUsers(data.users);
+          if (data.dailyHistory && Array.isArray(data.dailyHistory)) setDailyData(data.dailyHistory);
+          if (data.gcpInfo) setGcpInfo((prev) => ({ ...prev, ...data.gcpInfo }));
+          if (data.syncMode) setSyncMode(data.syncMode);
+          if (data.syncModeLabel) setSyncModeLabel(data.syncModeLabel);
+          setSyncedAt(data.syncedAt || "Cloud Billing 実画面同期");
+          setDataSource(data.dataSource || "Google Cloud Billing Live Verified");
+          setIsLive(true);
+          loadedLiveOrInternal = data.privacyMode === "internal_unmasked" || data.syncMode === "api_live";
+        }
+      } catch (err) {
+        console.warn("Failed to load verified sync data", err);
+      }
+
+      if (!loadedLiveOrInternal) {
+        try {
+          const gasRes = await fetch(GAS_ENDPOINT_URL, { redirect: "follow" });
+          if (gasRes.ok && !ignore) {
+            const data = await gasRes.json();
+            const isGasValid = data.users && Array.isArray(data.users) && (!data.debug || data.debug.apiSuccess === true || (data.summary && data.summary.totalRequests > 100));
+            if (isGasValid) {
+              setUsers(data.users);
+              if (data.dailyHistory) setDailyData(data.dailyHistory);
+              if (data.gcpInfo) setGcpInfo((prev) => ({ ...prev, ...data.gcpInfo }));
+              setSyncedAt(data.syncedAt || "リアルタイム同期");
+              setDataSource(data.dataSource || "GAS Live API");
+              setIsLive(true);
+            }
+          }
+        } catch {
+          // ignore
+        }
+      }
+      if (!ignore) setIsLoading(false);
     };
 
     initFetch();
@@ -388,10 +401,10 @@ export default function GeminiStatsPage() {
       "所属部署",
       "ロール",
       "稼働状態",
-      "リクエスト数",
-      "消費トークン",
-      "利用金額(USD)",
-      "利用金額(JPY)",
+      "リクエスト回数(実測/参考)",
+      "推定消費トークン(概算)",
+      "推定利用費用(USD・概算)",
+      "推定利用費用(JPY・概算)",
       "主要モデル",
       "最終利用日時",
     ];
@@ -416,7 +429,7 @@ export default function GeminiStatsPage() {
 
     // 4. 日次利用推移データ
     lines.push("--- 直近の日次利用推移 ---");
-    lines.push("日付,リクエスト数,消費トークン,費用(USD),費用(JPY)");
+    lines.push("日付,リクエスト数(実測),推定消費トークン(概算),推定費用(USD・概算),推定費用(JPY・概算)");
     dailyData.forEach((d) => {
       lines.push([
         d.date,
@@ -766,10 +779,10 @@ function doGet() {
                 <div className="flex items-center justify-between text-xs text-slate-500 font-semibold">
                   <span className="flex items-center gap-1.5">
                     <TrendingUp size={15} className="text-indigo-600" />
-                    今月の累計利用金額
+                    ユーザー別推定利用費用
                   </span>
-                  <span className="text-[11px] bg-indigo-50 text-indigo-700 px-2.5 py-0.5 rounded-full font-bold border border-indigo-200/60">
-                    実質0円(枠内)
+                  <span className="text-[11px] bg-amber-50 text-amber-800 px-2.5 py-0.5 rounded-full font-bold border border-amber-200/70">
+                    概算合計
                   </span>
                 </div>
                 <div>
@@ -782,7 +795,7 @@ function doGet() {
                     </span>
                   </div>
                   <span className="text-xs text-slate-500 block mt-0.5">
-                    全額 $300 クレジットから相殺中
+                    実課金は上部の Cloud Billing 実績を参照
                   </span>
                 </div>
                 <div className="space-y-1">
@@ -870,11 +883,11 @@ function doGet() {
                     </span>
                   </div>
                   <span className="text-xs text-slate-500 block mt-0.5">
-                    総消費トークン: <AnimatedCounter value={totalTokens / 1000000} decimals={2} suffix="M トークン" />
+                    総消費トークン（概算）: <AnimatedCounter value={totalTokens / 1000000} decimals={2} suffix="M トークン" />
                   </span>
                 </div>
                 <div className="pt-2 text-xs text-slate-600 flex items-center justify-between">
-                  <span>平均単価</span>
+                  <span>平均単価（概算）</span>
                   <span className="font-mono font-bold text-slate-800">
                     約 {avgCostPerRequestUsd.toFixed(3)} ドル / 回 (約{Math.round(avgCostPerRequestUsd * USD_JPY)}円)
                   </span>
@@ -891,11 +904,11 @@ function doGet() {
               <div className="flex items-center gap-2">
                 <BarChart3 className="w-5 h-5 text-indigo-600" aria-hidden="true" />
                 <h2 className="font-bold text-slate-900 text-base">
-                  日次利用推移（リクエスト回数 & 推定費用）
+                  日次利用推移（API リクエスト実測 & 推定費用）
                 </h2>
               </div>
               <p className="text-xs text-slate-500 mt-0.5">
-                直近のAntigravity / Gemini API呼び出し頻度と日別のトークン消費推移
+                Cloud Monitoring 実測の日次 API リクエスト回数（JST 集計）と、回数ベースの概算トークン・費用推移
               </p>
             </div>
 
@@ -947,26 +960,38 @@ function doGet() {
 
           {/* バーチャート可視化 */}
           <div className="space-y-2">
-            <div className="h-48 w-full flex items-end gap-2 sm:gap-3 pt-6 pb-2 px-2 border-b border-slate-200">
-              {filteredDailyData.map((item) => {
+            <div className="h-48 w-full flex items-end gap-1 sm:gap-2 pt-6 pb-2 px-2 border-b border-slate-200">
+              {filteredDailyData.map((item, idx) => {
                 const heightPercent =
                   item.requests === 0
                     ? 4
                     : Math.max(8, Math.round((item.requests / maxDailyRequests) * 100));
+                const showDateLabel =
+                  filteredDailyData.length <= 14
+                    ? true
+                    : idx % 5 === 0 || idx === filteredDailyData.length - 1;
+                const narrowHideClass =
+                  filteredDailyData.length > 7 &&
+                  filteredDailyData.length <= 14 &&
+                  idx % 2 === 1 &&
+                  idx !== filteredDailyData.length - 1
+                    ? "hidden sm:inline"
+                    : "";
                 return (
                   <div
                     key={item.date}
-                    className="flex-1 flex flex-col items-center gap-1 group relative h-full justify-end"
+                    title={`${item.date}: ${item.requests.toLocaleString()}回（推定約${Math.round(item.costUsd * USD_JPY).toLocaleString()}円）`}
+                    className="flex-1 min-w-0 flex flex-col items-center gap-1 group relative h-full justify-end"
                   >
                     {/* ホバーツールチップ */}
                     <div className="absolute bottom-full mb-2 hidden group-hover:flex flex-col items-center z-20 pointer-events-none">
                       <div className="bg-slate-900 text-white text-[11px] rounded-lg py-1.5 px-2.5 shadow-xl whitespace-nowrap">
                         <span className="font-bold block text-cyan-300">{item.date}</span>
-                        <span>リクエスト: {item.requests}回</span>
+                        <span>リクエスト（実測）: {item.requests.toLocaleString()}回</span>
                         <br />
-                        <span>トークン: {(item.tokens / 1000).toFixed(0)}k</span>
+                        <span>推定トークン（概算）: {(item.tokens / 1000).toLocaleString()}k</span>
                         <br />
-                        <span>費用: ${item.costUsd.toFixed(2)} (約{Math.round(item.costUsd * USD_JPY)}円)</span>
+                        <span>推定費用（概算）: ${item.costUsd.toFixed(2)} (約{Math.round(item.costUsd * USD_JPY).toLocaleString()}円)</span>
                       </div>
                       <div className="w-2 h-2 bg-slate-900 rotate-45 -mt-1" />
                     </div>
@@ -981,8 +1006,10 @@ function doGet() {
                       }`}
                       style={{ height: `${heightPercent}%` }}
                     />
-                    <span className="text-[10px] text-slate-400 font-mono transform -rotate-45 sm:rotate-0 mt-1">
-                      {item.date}
+                    <span
+                      className={`text-[10px] text-slate-400 font-mono whitespace-nowrap mt-1 h-4 ${narrowHideClass}`}
+                    >
+                      {showDateLabel ? item.date : ""}
                     </span>
                   </div>
                 );
@@ -1115,8 +1142,22 @@ function doGet() {
                 </h2>
               </div>
               <p className="text-xs text-slate-500 mt-0.5">
-                IAM登録済み3アカウントのステータス（Antigravity通常利用はWorkspace枠処理のため、ユーザー別回数は監査ログ・BigQuery連携前の10/05参考値を併記）
+                IAM登録済みアカウントの利用状況。リクエスト回数・主要モデル・最終利用日時は Cloud Logging 監査ログ実測（operation.id 重複排除済み）、トークン・費用は固定係数による概算です（10/05 以前分は導入時参考値を保持）。
               </p>
+              <div className="flex flex-wrap items-center gap-3 mt-2">
+                <span className="inline-flex items-center gap-1.5 text-[11px] text-slate-600">
+                  <span className="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 font-bold text-[10px]">
+                    実測
+                  </span>
+                  <span>リクエスト回数・主要モデル・最終利用日時（Cloud Logging）</span>
+                </span>
+                <span className="inline-flex items-center gap-1.5 text-[11px] text-slate-600">
+                  <span className="px-1.5 py-0.5 rounded bg-amber-50 text-amber-800 border border-amber-200 font-bold text-[10px]">
+                    概算
+                  </span>
+                  <span>推定消費トークン（4,500/回）・推定利用費用（$0.024/回）※実課金は上部の Cloud Billing 実績を参照</span>
+                </span>
+              </div>
             </div>
 
             {/* 検索フィルター */}
@@ -1147,11 +1188,31 @@ function doGet() {
                   <th className="py-3 px-4 whitespace-nowrap">社員名 / アカウント</th>
                   <th className="py-3 px-4 whitespace-nowrap">所属部署</th>
                   <th className="py-3 px-4 text-center whitespace-nowrap">稼働ステータス</th>
-                  <th className="py-3 px-4 text-right whitespace-nowrap">リクエスト回数</th>
-                  <th className="py-3 px-4 text-right whitespace-nowrap">推定消費トークン</th>
-                  <th className="py-3 px-4 text-right font-mono text-indigo-900 whitespace-nowrap">累計利用費用</th>
+                  <th className="py-3 px-4 text-right whitespace-nowrap">
+                    リクエスト回数
+                    <span className="ml-1 px-1 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[9px] font-bold">
+                      実測
+                    </span>
+                  </th>
+                  <th className="py-3 px-4 text-right whitespace-nowrap">
+                    推定消費トークン
+                    <span className="ml-1 px-1 py-0.5 rounded bg-amber-100 text-amber-800 text-[9px] font-bold">
+                      概算
+                    </span>
+                  </th>
+                  <th className="py-3 px-4 text-right font-mono text-indigo-900 whitespace-nowrap">
+                    推定利用費用
+                    <span className="ml-1 px-1 py-0.5 rounded bg-amber-100 text-amber-800 text-[9px] font-bold font-sans">
+                      概算
+                    </span>
+                  </th>
                   <th className="py-3 px-4 whitespace-nowrap">主要モデル</th>
-                  <th className="py-3 px-4 text-right whitespace-nowrap">最終利用日時</th>
+                  <th className="py-3 px-4 text-right whitespace-nowrap">
+                    最終利用日時
+                    <span className="ml-1 px-1 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[9px] font-bold">
+                      実測
+                    </span>
+                  </th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-slate-100 text-slate-600">
@@ -1185,11 +1246,11 @@ function doGet() {
                     </td>
                     <td className="py-3.5 px-4 text-right font-mono text-slate-700">
                       {user.totalTokens > 0
-                        ? `${(user.totalTokens / 1000).toLocaleString()} k`
+                        ? `約 ${(user.totalTokens / 1000).toLocaleString()} k`
                         : "0"}
                     </td>
                     <td className="py-3.5 px-4 text-right font-mono font-bold text-indigo-700">
-                      ${user.costUsd.toFixed(2)}
+                      {user.costUsd > 0 ? `約 $${user.costUsd.toFixed(2)}` : "$0.00"}
                       <span className="block text-[10px] font-normal text-slate-400">
                         約{Math.round(user.costUsd * USD_JPY).toLocaleString()}円
                       </span>

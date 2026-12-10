@@ -6,6 +6,8 @@ import {
   buildDailyHistoryFromMonitoring,
   buildInternalPayload,
   extractModelName,
+  fetchAllLoggingEntries,
+  fetchMonitoringTimeSeries,
   maskEmail,
   mergeLoggingEntries,
   resolveAuthSource,
@@ -322,4 +324,176 @@ test("buildDailyHistoryFromMonitoring maps JST points accurately without off-by-
   assert.equal(history?.at(-1)?.requests, 403);
   assert.equal(history?.at(-2)?.date, "12/09");
   assert.equal(history?.at(-2)?.requests, 205);
+  assert.equal(history?.at(-1)?.source, "cloud_monitoring");
+  assert.equal(history?.at(-1)?.isEstimatedCost, true);
+});
+
+test("mergeLoggingEntries deduplicates insertId, populates token estimates, and keeps latest completion timestamp", () => {
+  const initialUsers = [
+    {
+      id: "U-03",
+      name: "但木",
+      email: "h-***@ml-mightylink.com",
+      requestCount: 0,
+      inputTokens: 0,
+      outputTokens: 0,
+      totalTokens: 0,
+      costUsd: 0,
+      costJpy: 0,
+      lastActive: "2026/11/27（Workspace枠利用・監査ログ未連携）",
+      status: "active",
+      primaryModel: "Antigravity（Workspace枠）",
+    },
+  ];
+
+  const entries = [
+    {
+      timestamp: "2026-12-10T11:38:00Z",
+      operation: { id: "stream-1", first: true },
+      protoPayload: {
+        serviceName: "aiplatform.googleapis.com",
+        resourceName: "projects/p/locations/global/publishers/google/models/gemini-3.8-flash",
+        authenticationInfo: { principalEmail: "h-tadaki@ml-mightylink.com" },
+      },
+    },
+    {
+      timestamp: "2026-12-10T11:41:00Z",
+      operation: { id: "stream-1", last: true },
+      protoPayload: {
+        serviceName: "aiplatform.googleapis.com",
+        resourceName: "projects/p/locations/global/publishers/google/models/gemini-3.8-flash",
+        authenticationInfo: { principalEmail: "h-tadaki@ml-mightylink.com" },
+      },
+    },
+    {
+      timestamp: "2026-12-10T11:40:00Z",
+      insertId: "ins-raw-1",
+      protoPayload: {
+        serviceName: "aiplatform.googleapis.com",
+        resourceName: "projects/p/locations/global/publishers/anthropic/models/claude-opus-5-5@default",
+        authenticationInfo: { principalEmail: "h-tadaki@ml-mightylink.com" },
+      },
+    },
+    {
+      timestamp: "2026-12-10T11:40:00Z",
+      insertId: "ins-raw-1",
+      protoPayload: {
+        serviceName: "aiplatform.googleapis.com",
+        resourceName: "projects/p/locations/global/publishers/anthropic/models/claude-opus-5-5@default",
+        authenticationInfo: { principalEmail: "h-tadaki@ml-mightylink.com" },
+      },
+    },
+  ];
+
+  const merged = mergeLoggingEntries(initialUsers, entries);
+  const u3 = merged.users[0];
+  assert.equal(u3.requestCount, 2);
+  assert.equal(u3.auditLogRequestCount, 2);
+  assert.equal(u3.inputTokens, 7600);
+  assert.equal(u3.outputTokens, 1400);
+  assert.equal(u3.totalTokens, 9000);
+  assert.equal(u3.metricsSource, "audit_log");
+  assert.equal(u3.isEstimatedCost, true);
+  assert.equal(u3.lastActive, "2026/12/10 20:41");
+  assert.equal(extractModelName(entries[2].protoPayload.resourceName), "claude-opus-5-5");
+});
+
+test("fetchAllLoggingEntries follows nextPageToken and respects maxPages", async () => {
+  const seenTokens = [];
+  const mockFetch = async (_url, init) => {
+    const body = JSON.parse(init.body);
+    seenTokens.push(body.pageToken || null);
+    if (!body.pageToken) {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({ entries: [{ id: 1 }], nextPageToken: "p2" }),
+      };
+    }
+    if (body.pageToken === "p2") {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({ entries: [{ id: 2 }], nextPageToken: "p3" }),
+      };
+    }
+    return {
+      ok: true,
+      status: 200,
+      json: async () => ({ entries: [{ id: 3 }] }),
+    };
+  };
+
+  const full = await fetchAllLoggingEntries("tok", "proj", "filter", { fetchImpl: mockFetch, maxPages: 5 });
+  assert.equal(full.ok, true);
+  assert.equal(full.pagesFetched, 3);
+  assert.equal(full.truncated, false);
+  assert.equal(full.entries.length, 3);
+  assert.deepEqual(seenTokens, [null, "p2", "p3"]);
+
+  const capped = await fetchAllLoggingEntries("tok", "proj", "filter", { fetchImpl: mockFetch, maxPages: 2 });
+  assert.equal(capped.ok, true);
+  assert.equal(capped.pagesFetched, 2);
+  assert.equal(capped.truncated, true);
+  assert.equal(capped.entries.length, 2);
+});
+
+test("buildDailyHistoryFromMonitoring buckets hourly points across JST midnight over 30 days", () => {
+  const nowMs = Date.parse("2026-12-10T14:55:00Z"); // 2026-12-10 23:55 JST
+  const history = buildDailyHistoryFromMonitoring(
+    [
+      {
+        points: [
+          {
+            interval: { startTime: "2026-12-09T14:00:00Z", endTime: "2026-12-09T15:00:00Z" }, // 23:00-00:00 JST Dec 09
+            value: { int64Value: "205" },
+          },
+          {
+            interval: { startTime: "2026-12-09T15:00:00Z", endTime: "2026-12-09T16:00:00Z" }, // 00:00-01:00 JST Dec 10
+            value: { int64Value: "400" },
+          },
+          {
+            interval: { startTime: "2026-12-10T11:00:00Z", endTime: "2026-12-10T12:00:00Z" }, // 20:00-21:00 JST Dec 10
+            value: { int64Value: "3" },
+          },
+        ],
+      },
+    ],
+    nowMs,
+    30,
+  );
+
+  assert.equal(history?.length, 30);
+  assert.equal(history?.at(-2)?.date, "12/09");
+  assert.equal(history?.at(-2)?.isoDate, "2026-12-09");
+  assert.equal(history?.at(-2)?.requests, 205);
+  assert.equal(history?.at(-1)?.date, "12/10");
+  assert.equal(history?.at(-1)?.isoDate, "2026-12-10");
+  assert.equal(history?.at(-1)?.requests, 403);
+});
+
+test("fetchMonitoringTimeSeries paginates and handles HTTP failures safely", async () => {
+  const okFetch = async (url) => {
+    const parsed = new URL(url);
+    const token = parsed.searchParams.get("pageToken");
+    if (!token) {
+      return { ok: true, status: 200, json: async () => ({ timeSeries: [{ id: "ts1" }], nextPageToken: "next" }) };
+    }
+    return { ok: true, status: 200, json: async () => ({ timeSeries: [{ id: "ts2" }] }) };
+  };
+
+  const okRes = await fetchMonitoringTimeSeries("tok", "proj", Date.parse("2026-12-10T14:55:00Z"), {
+    fetchImpl: okFetch,
+    days: 30,
+  });
+  assert.equal(okRes.ok, true);
+  assert.equal(okRes.pagesFetched, 2);
+  assert.equal(okRes.timeSeries.length, 2);
+
+  const errFetch = async () => ({ ok: false, status: 403, text: async () => "Permission denied" });
+  const errRes = await fetchMonitoringTimeSeries("tok", "proj", Date.parse("2026-12-10T14:55:00Z"), {
+    fetchImpl: errFetch,
+  });
+  assert.equal(errRes.ok, false);
+  assert.equal(errRes.status, 403);
 });
