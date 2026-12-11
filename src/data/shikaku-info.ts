@@ -112,7 +112,7 @@ export const shikakuCategories: ShikakuCategory[] = [
         studyLinks: [
           {
             label: "過去の試験問題及び正解番号表（公式）",
-            href: "https://www.retio.or.jp/exam/past_ques_ans/other/",
+            href: "https://www.retio.or.jp/exam/other/",
           },
         ],
       },

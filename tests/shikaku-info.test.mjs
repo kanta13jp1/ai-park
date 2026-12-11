@@ -106,6 +106,8 @@ test("shikaku-info external URLs are HTTPS, whitespace-free, unique, and avoid u
 
   // 確認環境から HTTP 403 で遮断され実測できなかった全経サイトはリンクに使わない（回帰防止）
   assert.equal(raw.includes("zenkei.or.jp/exam"), false, "Unverifiable zenkei.or.jp exam URLs must not be used as links");
+  // 2026-12-11 実測で 301 リダイレクトが確認された旧 URL は使用禁止（/exam/other/ が最終遷移先）
+  assert.equal(raw.includes("retio.or.jp/exam/past_ques_ans"), false, "Redirecting URL retio.or.jp/exam/past_ques_ans must not be used (use /exam/other/)");
   assert.equal(/@ml-mightylink\.com/i.test(raw), false, "Employee email domain must not appear");
   assert.equal(/\b0\d{1,3}-\d{2,4}-\d{4}\b/.test(raw), false, "Raw phone number must not appear");
 });
