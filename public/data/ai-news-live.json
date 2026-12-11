@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-10T13:31:54.438Z",
-  "lastSyncedAtFormatted": "2026/12/10 22:31:54",
+  "lastSyncedAt": "2026-12-11T08:58:18.040Z",
+  "lastSyncedAtFormatted": "2026/12/11 17:58:18",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 64,
+  "totalCount": 65,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -22,22 +22,195 @@
   ],
   "items": [
     {
-      "id": "live-huggingface-transcribepsy2",
-      "title": "Hugging Face: QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "id": "live-openai-codex-rust-v01780-alpha3",
+      "title": "OpenAI Codex: 0.178.0-alpha.3",
+      "date": "2026/12/11",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.178.0-alpha.3</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.178.0-alpha.3」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01771",
+      "title": "OpenAI Codex: 0.177.1",
+      "date": "2026/12/11",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>Changelog</h2> <p>Full Changelog: <a class=\"commit-link\" href=\"https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1\"><tt>rust-v0.177.0...rust-v0.177.1</tt></a></p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.1」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-deepmind-accurate-robust-transcription-for-real-world-aud",
+      "title": "Google DeepMind: Accurate, robust transcription for real-world audio",
+      "date": "2026/12/10",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Accurate, robust transcription for real-world audio」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "企画・データ推進"
+      ],
+      "sourceName": "Google DeepMind Official Feed",
+      "sourceUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "tags": [
+        "Google DeepMind",
+        "Frontier AI",
+        "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-deepmind-alphafold-kinome-mapping-the-internal-wiring-of-",
+      "title": "Google DeepMind: AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "date": "2026/12/10",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "impactForStaff": "Google DeepMindの最新知能・推論モデル「AlphaFold Kinome: Mapping the internal wiring of the cell」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "企画・データ推進"
+      ],
+      "sourceName": "Google DeepMind Official Feed",
+      "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "tags": [
+        "Google DeepMind",
+        "Frontier AI",
+        "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-investing-in-san-francisco-housing",
+      "title": "OpenAI: Investing in San Francisco",
+      "date": "2026/12/10",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Investing in San Francisco」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-honoring-human-rights-defenders",
+      "title": "OpenAI: Honoring human rights defenders",
+      "date": "2026/12/10",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Honoring human rights defenders」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-au-privacy-information",
+      "title": "OpenAI: Additional privacy information for Australian users",
+      "date": "2026/12/10",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Additional privacy information for Australian users」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/policies/au-privacy-information",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-open-data-behind-nemotron-models",
+      "title": "Hugging Face: The Open Data Behind Nemotron Models",
       "date": "2026/12/10",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "tech",
       "importanceLabel": "技術解説",
       "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "impactForStaff": "Hugging Face公式ブログ「The Open Data Behind Nemotron Models」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
       "recommendedFor": [
         "エンジニア",
         "データサイエンティスト",
         "アーキテクト"
       ],
       "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
       "tags": [
         "Hugging Face",
         "OSS AI",
@@ -47,26 +220,51 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-huggingface-evaleval-eu-ai-office",
-      "title": "Hugging Face: Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "id": "live-huggingface-google-cloud-neurips",
+      "title": "Hugging Face: Training the next Olmo with Google Cloud TPUs",
       "date": "2026/12/10",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "tech",
       "importanceLabel": "技術解説",
       "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "impactForStaff": "Hugging Face公式ブログ「Training the next Olmo with Google Cloud TPUs」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
       "recommendedFor": [
         "エンジニア",
         "データサイエンティスト",
         "アーキテクト"
       ],
       "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "tags": [
         "Hugging Face",
         "OSS AI",
         "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-ai-update-on-the-may-2026-github-security-incident",
+      "title": "GitHub Blog (AI & ML): Update on the May 2026 GitHub security incident",
+      "date": "2026/12/10",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub公式AIブログ「Update on the May 2026 GitHub security incident」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
         "技術解説"
       ],
       "isLiveSynced": true
@@ -97,22 +295,22 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-ainews-the-race-for-the-personal-superintelligen",
-      "title": "Latent Space: [AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+      "id": "live-latentspace-lovable",
+      "title": "Latent Space: Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
       "date": "2026/12/10",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space ×...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+      "sourceUrl": "https://latent.space/p/lovable/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -122,69 +320,94 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01770-alpha7",
-      "title": "OpenAI Codex: 0.177.0-alpha.7",
+      "id": "live-latentspace-decision-models-security",
+      "title": "Latent Space: Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+      "date": "2026/12/10",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/decision-models-security/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-meta-muse-muse-for-small-business-launches-in-australia",
+      "title": "Meta Newsroom (Muse): Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "date": "2026/12/10",
+      "category": "muse",
+      "categoryLabel": "Meta / Muse",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The post Less busywork, more room to grow: Muse for Small Business launches in Australia appeared first on Meta...",
+      "impactForStaff": "Meta公式発表「Less busywork, more room to grow: Muse for Small Business launches in Australia」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Meta Newsroom (Muse) Official Feed",
+      "sourceUrl": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+      "tags": [
+        "Meta",
+        "Muse",
+        "パーソナルAIエージェント",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-claude-code-v21345",
+      "title": "Claude Code: v2.1.345",
       "date": "2026/12/10",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.177.0-alpha.7</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.0-alpha.7」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<h2>What's changed</h2> <ul> <li>Added a way to resume workflows that failed or that you stopped: press <code>p</code> in <code>/workflows</code>. Agents that had finished don't run again</li> <li>Added Shift-click to select text in fullscreen mode without...",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.345」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
       "tags": [
-        "OpenAI Codex",
-        "OpenAI",
+        "Claude Code",
+        "Anthropic",
         "AI Coding",
         "公式発表"
       ],
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01770-alpha6",
-      "title": "OpenAI Codex: 0.177.0-alpha.6",
+      "id": "live-github-copilot-2026-12-10-programmatic-tool-calling-in-github-c",
+      "title": "GitHub Copilot: Programmatic tool calling in GitHub Copilot",
       "date": "2026/12/10",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.177.0-alpha.6</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.0-alpha.6」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-09-create-and-edit-word-excel-and-powerp",
-      "title": "GitHub Copilot: Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-      "date": "2026/12/10",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in...",
-      "impactForStaff": "GitHub Copilotの公式アップデート「Work with Word, Excel and PowerPoint files in the GitHub Copilot app」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub Copilotの公式アップデート「Programmatic tool calling in GitHub Copilot」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
       "tags": [
         "GitHub Copilot",
         "GitHub",
@@ -194,102 +417,26 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-violence-interventions-in-chatgpt",
-      "title": "OpenAI: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "date": "2026/12/09",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「OpenAI and Moonshot partner to introduce earlier interventions to help prevent...」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-mazda-openai-automotive-design-astra",
-      "title": "OpenAI: How Mazda and OpenAI are rethinking automotive design with Astra",
-      "date": "2026/12/09",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Mazda and OpenAI are rethinking automotive design with Astra」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-how-much-water-and-electricity-does-ai-use",
-      "title": "OpenAI: How much water and electricity does AI use?",
-      "date": "2026/12/09",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How much water and electricity does AI use?」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-podcast-from-algoraves-to-quantum-computing",
-      "title": "GitHub Blog (AI & ML): Creative coding from algoraves to quantum computing",
-      "date": "2026/12/09",
+      "id": "live-github-copilot-2026-12-10-github-desktop-4-0-account-aware-auth",
+      "title": "GitHub Copilot: GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "date": "2026/12/10",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub公式AIブログ「Creative coding from algoraves to quantum computing」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits...",
+      "impactForStaff": "GitHub Copilotの公式アップデート「GitHub Desktop 4.0: Copilot-assisted and per-account commits」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
       "recommendedFor": [
         "全社員",
-        "エンジニア",
-        "テックリード"
+        "エンジニア"
       ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
       "tags": [
+        "GitHub Copilot",
         "GitHub",
         "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
+        "公式発表"
       ],
       "isLiveSynced": true
     },
@@ -344,31 +491,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-ainews-nano-banana-3-editability-is-all-you-need",
-      "title": "Latent Space: [AINews] Nano Banana 3: Editability is All You Need",
-      "date": "2026/12/09",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Nano Banana 3: Editability is All You Need」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-claude-code-v21341",
       "title": "Claude Code: v2.1.341",
       "date": "2026/12/09",
@@ -387,30 +509,6 @@
       "tags": [
         "Claude Code",
         "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-09-filter-comments-by-severity-in-copilo",
-      "title": "GitHub Copilot: Severity filters for GitHub Copilot code review",
-      "date": "2026/12/09",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub Copilotの公式アップデート「Severity filters for GitHub Copilot code review」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
         "AI Coding",
         "公式発表"
       ],
@@ -511,30 +609,6 @@
         "Meta",
         "Muse",
         "パーソナルAIエージェント",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-claude-code-v21339",
-      "title": "Claude Code: v2.1.339",
-      "date": "2026/12/07",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Added Haiku 5.5 to <code>/model</code> on Bedrock, Vertex and Foundry</li> <li>Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit,...",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.339」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
         "公式発表"
       ],
       "isLiveSynced": true
@@ -656,56 +730,6 @@
       ],
       "sourceName": "Google DeepMind Official Feed",
       "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "tags": [
-        "Google DeepMind",
-        "Frontier AI",
-        "Gemini",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-deepmind-scientific-data-curation-citation-verification-w",
-      "title": "Google DeepMind: Accurate scientific data curation and citation verification with Google Antigravity",
-      "date": "2026/12/01",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Accurate scientific data curation and citation verification with Google Antigravity」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "企画・データ推進"
-      ],
-      "sourceName": "Google DeepMind Official Feed",
-      "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-      "tags": [
-        "Google DeepMind",
-        "Frontier AI",
-        "Gemini",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-deepmind-interpreting-mass-spectra-with-google-antigravit",
-      "title": "Google DeepMind: From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "date": "2026/11/24",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "impactForStaff": "Google DeepMindの最新知能・推論モデル「From spectrum to structure: Identifying molecules with Mass Spec Skills for Google...」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "企画・データ推進"
-      ],
-      "sourceName": "Google DeepMind Official Feed",
-      "sourceUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "tags": [
         "Google DeepMind",
         "Frontier AI",
