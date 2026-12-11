@@ -133,6 +133,7 @@ test("ios-info external URLs use official Apple / Swift hosts, are unique, and a
 
   // リダイレクトが実測された旧 URL パターンは使用禁止
   assert.equal(raw.includes("developer.apple.com/swift-playgrounds"), false, "Redirecting URL swift-playgrounds (plural) must not be used");
+  assert.equal(raw.includes("developer.apple.com/app-store/user-privacy-and-data-use"), false, "Redirecting URL app-store/user-privacy-and-data-use must not be used (use /support/user-privacy-and-data-use)");
   assert.equal(raw.includes("developer.apple.com/wwdc/"), false, "Redirecting URL /wwdc/ must not be used (use the year-specific page)");
   assert.equal(raw.includes("compare-memberships"), false, "Redirecting URL compare-memberships must not be used");
   assert.equal(raw.includes("developer.apple.com/download/all"), false, "Sign-in redirecting URL download/all must not be used");
