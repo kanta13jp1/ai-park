@@ -364,7 +364,7 @@ export const courses: Course[] = [
           },
           {
             "type": "link",
-            "href": "https://kanta13jp1.github.io/ai-park/guide",
+            "href": "https://portal.ai-park.workers.dev/guide",
             "text": "会社の Google Cloud で使うための手順（導入ガイド）"
           },
           {
@@ -971,7 +971,7 @@ export const courses: Course[] = [
           },
           {
             "type": "link",
-            "href": "https://kanta13jp1.github.io/ai-park/tools-hub",
+            "href": "https://portal.ai-park.workers.dev/tools-hub",
             "text": "AI Tools Hub のセキュリティ基準早見表"
           },
           {
@@ -1102,7 +1102,7 @@ export const courses: Course[] = [
           },
           {
             "type": "link",
-            "href": "https://kanta13jp1.github.io/ai-park/contact",
+            "href": "https://portal.ai-park.workers.dev/contact",
             "text": "お問い合わせ・よくある質問"
           },
           {

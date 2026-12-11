@@ -127,13 +127,18 @@ test('All <a target="_blank"> tags specify rel="noopener noreferrer"', () => {
   );
 });
 
-test("GitHub Actions deploy workflow does not override next.config.ts via configure-pages", () => {
+test("GitHub Actions deploy workflow deploys to Cloudflare Workers without GitHub Pages actions", () => {
   const workflowPath = path.join(rootDir, ".github", "workflows", "deploy.yml");
   const workflowContent = fs.readFileSync(workflowPath, "utf8");
+  assert.match(
+    workflowContent,
+    /wrangler\.portal\.jsonc/,
+    "deploy.yml must deploy the portal via wrangler.portal.jsonc"
+  );
   assert.doesNotMatch(
     workflowContent,
-    /static_site_generator:\s*next/,
-    "actions/configure-pages@v5 with static_site_generator: next overwrites next.config.ts"
+    /actions\/(configure-pages|upload-pages-artifact|deploy-pages)/,
+    "GitHub Pages actions must not remain in deploy.yml"
   );
 });
 

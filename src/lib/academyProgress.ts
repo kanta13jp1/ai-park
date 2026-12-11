@@ -142,7 +142,7 @@ export function generateChatReportText(progress: ProgressMap, totalLessons: numb
     text += inProgressCourses.join("\n") + "\n\n";
   }
 
-  text += `■ 受講ポータル: https://kanta13jp1.github.io/ai-park/academy/\n`;
+  text += `■ 受講ポータル: https://portal.ai-park.workers.dev/academy/\n`;
   text += `━━━━━━━━━━━━━━━━━━━━━\n`;
   text += `※ AI推進担当への修了報告・受講相談用`;
 

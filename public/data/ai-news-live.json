@@ -1128,7 +1128,7 @@
         "管理者"
       ],
       "sourceName": "MightyLINK AI推進窓口",
-      "sourceUrl": "https://kanta13jp1.github.io/ai-park/preflight",
+      "sourceUrl": "https://portal.ai-park.workers.dev/preflight",
       "tags": [
         "品質ゲート",
         "手動UAT",
@@ -1151,7 +1151,7 @@
         "フィードバック投稿者"
       ],
       "sourceName": "MightyLINK AI推進窓口",
-      "sourceUrl": "https://kanta13jp1.github.io/ai-park/feedback-todo",
+      "sourceUrl": "https://portal.ai-park.workers.dev/feedback-todo",
       "tags": [
         "ToDoボード",
         "フィルター",
@@ -1228,7 +1228,7 @@
         "エンジニア"
       ],
       "sourceName": "MightyLINK AI推進窓口",
-      "sourceUrl": "https://kanta13jp1.github.io/ai-park/guide",
+      "sourceUrl": "https://portal.ai-park.workers.dev/guide",
       "tags": [
         "Antigravity",
         "導入ガイド",
@@ -1606,7 +1606,7 @@
         "バックオフィス"
       ],
       "sourceName": "MightyLINK AI推進窓口",
-      "sourceUrl": "https://kanta13jp1.github.io/ai-park/learning",
+      "sourceUrl": "https://portal.ai-park.workers.dev/learning",
       "tags": [
         "学習コンテンツ",
         "初級編チートシート",

@@ -181,7 +181,7 @@ export default function SafePromptingRules() {
         <div className="flex items-center justify-between text-[11px] text-slate-600">
           <div>
             <p><strong>問合せ先:</strong> AI推進担当（Google Chat「AI勉強会」スペース / お問い合わせページ）</p>
-            <p><strong>社内ポータル:</strong> MightyLINK AI Park（https://kanta13jp1.github.io/ai-park/）</p>
+            <p><strong>社内ポータル:</strong> MightyLINK AI Park（https://portal.ai-park.workers.dev/）</p>
           </div>
           <div className="text-right">
             <p>配付・受講確認印 / サイン欄: ____________________</p>

@@ -308,7 +308,7 @@ export const aiNewsMaster: AINewsItem[] = [
     impactForStaff: "ポータル全体の信頼性と安全性が飛躍的に向上。推測や未検証機能の混入をブロックし、全社員が安心して利用できるポータルを維持します。",
     recommendedFor: ["全社員", "開発者・推進担当", "管理者"],
     sourceName: "MightyLINK AI推進窓口",
-    sourceUrl: "https://kanta13jp1.github.io/ai-park/preflight",
+    sourceUrl: "https://portal.ai-park.workers.dev/preflight",
     tags: ["品質ゲート", "手動UAT", "プリフライト", "ガバナンス"],
   },
   {
@@ -323,7 +323,7 @@ export const aiNewsMaster: AINewsItem[] = [
     impactForStaff: "社員が要望を出した後の進捗状況や、現在AI推進チームが取り組んでいる課題が一目で把握できるようになり、手戻りのない共創を実現します。",
     recommendedFor: ["全社員", "フィードバック投稿者"],
     sourceName: "MightyLINK AI推進窓口",
-    sourceUrl: "https://kanta13jp1.github.io/ai-park/feedback-todo",
+    sourceUrl: "https://portal.ai-park.workers.dev/feedback-todo",
     tags: ["ToDoボード", "フィルター", "ユーザー改善", "共創"],
   },
   {
@@ -428,7 +428,7 @@ export const aiNewsMaster: AINewsItem[] = [
     impactForStaff: "個人向けの有料プラン（Pro）に加入しなくても、会社の Google Cloud プロジェクトの従量課金（無料トライアルクレジット適用中）で Antigravity を利用するための設定手順を確認できます。",
     recommendedFor: ["全社員", "エンジニア"],
     sourceName: "MightyLINK AI推進窓口",
-    sourceUrl: "https://kanta13jp1.github.io/ai-park/guide",
+    sourceUrl: "https://portal.ai-park.workers.dev/guide",
     tags: ["Antigravity", "導入ガイド", "GCP", "設定手順"],
   },
   {
@@ -518,7 +518,7 @@ export const aiNewsMaster: AINewsItem[] = [
     impactForStaff: "これから Antigravity を使い始める社員が、基本の頼み方や安全な操作手順を画面キャプチャと動画で順番に学べます。",
     recommendedFor: ["全社員", "新入社員", "バックオフィス"],
     sourceName: "MightyLINK AI推進窓口",
-    sourceUrl: "https://kanta13jp1.github.io/ai-park/learning",
+    sourceUrl: "https://portal.ai-park.workers.dev/learning",
     tags: ["学習コンテンツ", "初級編チートシート", "Academy", "実務直結"],
   },
 ];

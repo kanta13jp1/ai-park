@@ -213,7 +213,7 @@ test("antigravityVideoProgress manages statuses, quizzes, notes, stats, backup J
   // Chat report & duration formatting
   const report = generateVideoChatReport(allCatalogVideos, reloaded);
   assert.ok(report.includes("1 / 91 本"));
-  assert.ok(report.includes("https://kanta13jp1.github.io/ai-park/antigravity-info/?tab=videos"));
+  assert.ok(report.includes("https://portal.ai-park.workers.dev/antigravity-info/?tab=videos"));
   assert.equal(formatDurationClock(183), "3:03");
   assert.equal(formatDurationClock(3661), "1:01:01");
   assert.equal(formatDurationJapanese(183), "3分3秒");

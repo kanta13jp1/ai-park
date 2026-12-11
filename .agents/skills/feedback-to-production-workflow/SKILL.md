@@ -147,7 +147,7 @@ git push origin main
 ---
 
 ### Phase 9: GitHub Actions デプロイ監視 (`gh run watch`)
-プッシュによってトリガーされた GitHub Actions（GitHub Pages デプロイ）を監視し、成功を確認する。
+プッシュによってトリガーされた GitHub Actions（Cloudflare Workers デプロイ）を監視し、成功を確認する。
 
 ```powershell
 # 最新の実行IDを確認
@@ -156,14 +156,13 @@ gh run list --limit 1
 # 実行完了までリアルタイム監視
 gh run watch <run_id> --interval 5
 ```
-- `✓ build in XXs`
-- `✓ deploy in XXs`
-両ジョブが `✓` で完了することを確認する。
+- `✓ deploy-cloudflare-portal in XXs`
+ジョブが `✓` で完了することを確認する。
 
 ---
 
 ### Phase 10: ユーザー報告 & 本番動作確認
-1. 本番 URL（`https://kanta13jp1.github.io/ai-park/<page>`）をブラウザで開き、新機能が正しく動作することを確認する。
+1. 本番 URL（`https://portal.ai-park.workers.dev/<page>/`）をブラウザで開き、新機能が正しく動作することを確認する。
 2. ユーザーへ完了報告を作成する（実装サマリー表、検証結果、Issue リンクを明記）。
 
 ---
@@ -193,4 +192,4 @@ gh run watch (gh run list -L 1 --json databaseId -q ".[0].databaseId")
 | `TypeError: Cannot read properties of undefined` in SSG build | 静的ビルド時に `localStorage` や未取得状態のデータに直接プロパティアクセスしている | 対象箇所に `?.`（オプショナルチェイニング）と `??`（デフォルト値）を追加する。 |
 | `npm run check:gate` が失敗する | 未検証画面から工事中バッジが外れている、または手動UATエビデンスのフォーマット不一致 | `src/data/feature-status.ts` および `src/data/preflight-checklist.ts` の定義を確認・修正する。 |
 | GitHub Actions が `cancelled` または再実行される | 短時間に複数の push や issue イベントが発生し前ジョブがキャンセルされた | 最新の push に紐づく Run ID を `gh run list` で特定し、そちらを監視する。 |
-| 本番環境で画面が即時更新されない | GitHub Pages またはブラウザの静的アセットキャッシュ | ブラウザで `Ctrl + F5`（スーパーリロード）を実行する。 |
+| 本番環境で画面が即時更新されない | Cloudflare Workers / CDN またはブラウザの静的アセットキャッシュ | ブラウザで `Ctrl + F5`（スーパーリロード）を実行する。 |

@@ -1,6 +1,6 @@
 {
   "generatedFrom": "kanta13jp1/ai-park SSOT",
-  "siteBaseUrl": "https://kanta13jp1.github.io/ai-park",
+  "siteBaseUrl": "https://portal.ai-park.workers.dev",
   "githubRepo": "kanta13jp1/ai-park",
   "routeMetadata": {
     "/academy": {
@@ -27,6 +27,10 @@
       "title": "社内AIアンバサダー（準備中）",
       "description": "第1期アンバサダーの公募・選定および相談窓口の案内ページ（準備中）"
     },
+    "/android-info": {
+      "title": "Android 情報局",
+      "description": "Google の Android アプリ開発（Android Studio・Kotlin / Jetpack Compose・Google Play Console・Play App Signing・ターゲット API 要件・データ セーフティ申告・開発者登録と手数料）の公式仕様に基づく技術解説・実務の流れ・FAQ（社内お知らせ等は工事中）"
+    },
     "/antigravity-info": {
       "title": "Antigravity 情報局",
       "description": "Google Antigravity の機能解説・Agent Swarms・実行環境比較・実務実行例・公式YouTube全91本動画学習（進捗管理付き）・リファレンスFAQ"
@@ -43,6 +47,18 @@
       "title": "AI Park カレンダー",
       "description": "社内AI勉強会やイベント予定の共有カレンダー（社内Googleアカウントで表示）"
     },
+    "/claude-code-info": {
+      "title": "Claude Code 情報局",
+      "description": "Anthropic のコーディングエージェント Claude Code の導入・サーフェス（CLI / IDE / デスクトップ / Web）・CLAUDE.md と設定・サブエージェント / Skills / Hooks / MCP・権限モード・料金プラン・FAQ（社内お知らせ等は工事中）"
+    },
+    "/muse-info": {
+      "title": "Muse 情報局",
+      "description": "Meta のパーソナルAIエージェント Muse の概要・できること・安全とプライバシ・料金プラン・公式リンクFAQ（社内お知らせ等は工事中）"
+    },
+    "/codex-info": {
+      "title": "Codex 情報局",
+      "description": "OpenAI Codex のサーフェス（CLI / IDE / Cloud / アプリ）・最新モデル・AGENTS.md と設定・Skills / MCP・サンドボックスと承認・料金プラン・FAQ（社内お知らせ等は工事中）"
+    },
     "/contact": {
       "title": "お問い合わせ・ライセンスFAQ",
       "description": "AI推進担当への相談窓口、AI Office Hour 予約メモ作成、アカウント・ライセンスFAQ"
@@ -54,6 +70,10 @@
     "/gcp-info": {
       "title": "GCP・Google Cloud情報局",
       "description": "Google Cloud 認定全 11 資格（CDL / GAIL / ACE / ADP / PCA / PDE / PMLE / PCSE / PCDE / PCD / PCNE）統合学習ハブ"
+    },
+    "/github-info": {
+      "title": "GitHub 情報局",
+      "description": "GitHub（GitHub Docs・Copilot・Actions・Codespaces・GitHub CLI・プランと料金・Dependabot / コード スキャン / シークレット スキャン等のセキュリティ機能）の公式仕様に基づく技術解説・実務の流れ・FAQ（社内お知らせ等は工事中）"
     },
     "/gemini-stats": {
       "title": "Antigravity / Gemini 利用監視",
@@ -75,6 +95,10 @@
       "title": "現場のAI活用インタビュー（準備中）",
       "description": "社内の実践者インタビュー記事の取材・公開に向けた準備および立候補受付ページ"
     },
+    "/ios-info": {
+      "title": "iOS 情報局",
+      "description": "Apple の iOS アプリ開発（Xcode・Swift / SwiftUI・App Store Connect・TestFlight・審査ガイドライン・プライバシー申告・メンバーシップ）の公式仕様に基づく技術解説・実務の流れ・FAQ（社内お知らせ等は工事中）"
+    },
     "/ipa-info": {
       "title": "情報処理技術者試験情報局",
       "description": "IPA 情報処理技術者試験・安全確保支援士 全 13 区分（IP / SG / FE / AP / 高度9区分）統合学習ハブ"
@@ -91,6 +115,10 @@
       "title": "MCP 外部ツール連携ガイド",
       "description": "Model Context Protocol の仕組み解説、mcp_config.json 設定テンプレート、安全利用チェックリスト"
     },
+    "/nano-banana-parallax": {
+      "title": "Nano Banana 3 パララックスPoC",
+      "description": "gemini-nano-banana-3で生成した3シーン×3レイヤーのAI生成画像を使い、スクロール量とポインター移動で奥行きを出す技術PoC"
+    },
     "/news": {
       "title": "最新AIニュース & リリースレーダー",
       "description": "公式 RSS / Atom フィード自動巡回による生成AI・Antigravity 最新リリース動向"
@@ -103,13 +131,17 @@
       "title": "開発ロードマップ & 実装スケジュール",
       "description": "AI Park の準備中・PoC中・工事中機能の解除条件と開発マイルストーン一覧"
     },
+    "/shikaku-info": {
+      "title": "資格情報局",
+      "description": "法務・税務・財務・経理などの資格取得に向けた学習コンテンツの置き場。各資格の実施団体による公式の試験情報・過去問題・サンプル問題・出題範囲へのリンク集（学習コンテンツは工事中）"
+    },
     "/skills-hub": {
       "title": "社内Skillsカタログ",
       "description": "AI Park 実運用 Skills（4件）、カスタマイズ機能比較、SKILL.md スターターテンプレート"
     },
     "/study-archive": {
       "title": "AI勉強会アーカイブ",
-      "description": "AI勉強会の録画動画・議事メモ・次回課題の社内限定アーカイブ（β版）"
+      "description": "AI勉強会の録画動画・議事メモ・次回課題・週次進捗の社内限定アーカイブ（β版）"
     },
     "/tools": {
       "title": "AIツール検証マトリックス（PoC中）",
@@ -186,6 +218,48 @@
           "name": "Antigravity情報局",
           "href": "/antigravity-info",
           "icon": "💡",
+          "badge": "🚧 工事中"
+        },
+        {
+          "name": "Claude Code情報局",
+          "href": "/claude-code-info",
+          "icon": "🧡",
+          "badge": "🚧 工事中"
+        },
+        {
+          "name": "Muse情報局",
+          "href": "/muse-info",
+          "icon": "✨",
+          "badge": "🚧 工事中"
+        },
+        {
+          "name": "Codex情報局",
+          "href": "/codex-info",
+          "icon": "🤖",
+          "badge": "🚧 工事中"
+        },
+        {
+          "name": "Android情報局",
+          "href": "/android-info",
+          "icon": "🟢",
+          "badge": "🚧 工事中"
+        },
+        {
+          "name": "iOS情報局",
+          "href": "/ios-info",
+          "icon": "📱",
+          "badge": "🚧 工事中"
+        },
+        {
+          "name": "GitHub情報局",
+          "href": "/github-info",
+          "icon": "🐙",
+          "badge": "🚧 工事中"
+        },
+        {
+          "name": "資格情報局",
+          "href": "/shikaku-info",
+          "icon": "📚",
           "badge": "🚧 工事中"
         },
         {
@@ -271,6 +345,12 @@
           "href": "/tools-hub",
           "icon": "📍",
           "badge": "🚧 工事中"
+        },
+        {
+          "name": "Nano Banana 3 パララックス",
+          "href": "/nano-banana-parallax",
+          "icon": "🍌",
+          "badge": "🧪 PoC中"
         }
       ]
     },
@@ -625,6 +705,90 @@
       "releaseCondition": "社内向けのお知らせ・よくある質問の作成"
     },
     {
+      "id": "claude-code-info",
+      "name": "Claude Code情報局",
+      "href": "/claude-code-info",
+      "isVerified": false,
+      "status": "in_development",
+      "evidence": "",
+      "currentBadge": "🚧 工事中",
+      "disclaimer": "【一部工事中】Anthropic Claude Code の公式機能解説・導入手順・モデルとプラン・実務実行例・リファレンス/FAQ を掲載中。社内向けのお知らせ・社内固有のFAQは準備中です。",
+      "releaseDate": "未定",
+      "releaseCondition": "社内向けのお知らせ・よくある質問の作成"
+    },
+    {
+      "id": "muse-info",
+      "name": "Muse情報局",
+      "href": "/muse-info",
+      "isVerified": false,
+      "status": "in_development",
+      "evidence": "",
+      "currentBadge": "🚧 工事中",
+      "disclaimer": "【一部工事中】Meta Muse の公式発表に基づく概要・できること・安全とプライバシ・FAQ を掲載中。社内向けのお知らせ・社内固有のFAQは準備中です。",
+      "releaseDate": "未定",
+      "releaseCondition": "社内向けのお知らせ・よくある質問の作成"
+    },
+    {
+      "id": "codex-info",
+      "name": "Codex情報局",
+      "href": "/codex-info",
+      "isVerified": false,
+      "status": "in_development",
+      "evidence": "",
+      "currentBadge": "🚧 工事中",
+      "disclaimer": "【一部工事中】OpenAI Codex の公式機能解説・最新モデル・AGENTS.md と設定・実務実行例・リファレンス/FAQ を掲載中。社内向けのお知らせ・社内固有のFAQは準備中です。",
+      "releaseDate": "未定",
+      "releaseCondition": "社内向けのお知らせ・よくある質問の作成"
+    },
+    {
+      "id": "android-info",
+      "name": "Android情報局",
+      "href": "/android-info",
+      "isVerified": false,
+      "status": "in_development",
+      "evidence": "",
+      "currentBadge": "🚧 工事中",
+      "disclaimer": "【一部工事中】Google 公式ドキュメントに基づく Android 開発の技術解説・バージョンと API レベル・開発者登録と手数料・実務の流れ・リファレンス/FAQ を掲載中。社内向けのお知らせ・社内固有のFAQは準備中です。",
+      "releaseDate": "未定",
+      "releaseCondition": "社内向けのお知らせ・よくある質問の作成"
+    },
+    {
+      "id": "ios-info",
+      "name": "iOS情報局",
+      "href": "/ios-info",
+      "isVerified": false,
+      "status": "in_development",
+      "evidence": "",
+      "currentBadge": "🚧 工事中",
+      "disclaimer": "【一部工事中】Apple 公式ドキュメントに基づく iOS 開発の技術解説・バージョンとメンバーシップ・実務の流れ・リファレンス/FAQ を掲載中。社内向けのお知らせ・社内固有のFAQは準備中です。",
+      "releaseDate": "未定",
+      "releaseCondition": "社内向けのお知らせ・よくある質問の作成"
+    },
+    {
+      "id": "github-info",
+      "name": "GitHub情報局",
+      "href": "/github-info",
+      "isVerified": false,
+      "status": "in_development",
+      "evidence": "",
+      "currentBadge": "🚧 工事中",
+      "disclaimer": "【一部工事中】GitHub 公式ドキュメントに基づく GitHub の技術解説・プランと料金・支援と課金の仕組み・実務の流れ・リファレンス/FAQ を掲載中。社内向けのお知らせ・社内固有のFAQは準備中です。",
+      "releaseDate": "未定",
+      "releaseCondition": "社内向けのお知らせ・よくある質問の作成"
+    },
+    {
+      "id": "shikaku-info",
+      "name": "資格情報局",
+      "href": "/shikaku-info",
+      "isVerified": false,
+      "status": "in_development",
+      "evidence": "",
+      "currentBadge": "🚧 工事中",
+      "disclaimer": "【一部工事中】法務・税務・財務・経理などの資格について、実施団体の公式試験情報と公式の過去問題・サンプル問題・出題範囲へのリンク集を掲載中。学習コンテンツ（解説・演習など）は準備中です。",
+      "releaseDate": "未定",
+      "releaseCondition": "学習コンテンツ（解説・演習など）の作成"
+    },
+    {
       "id": "mcp-hub",
       "name": "MCP 外部ツール連携",
       "href": "/mcp-hub",
@@ -647,6 +811,18 @@
       "disclaimer": "【進行中】準備中・PoC中・工事中となっている機能は、内容の確認が済んだものから順次公開しています。",
       "releaseDate": "随時更新",
       "releaseCondition": "準備中・PoC中・工事中の各ページの内容確認と順次公開"
+    },
+    {
+      "id": "nano-banana-parallax",
+      "name": "Nano Banana 3 パララックスPoC",
+      "href": "/nano-banana-parallax",
+      "isVerified": false,
+      "status": "poc_sample",
+      "evidence": "",
+      "currentBadge": "🧪 PoC中",
+      "disclaimer": "【PoC検証中】AI生成画像のレイヤーとスクロール演出を確認する技術PoCです。描かれた工房は実在の施設ではなく、申込受付も行いません。",
+      "releaseDate": "未定（本番実機確認後）",
+      "releaseCondition": "本番URLで画像・スクロール・レスポンシブ表示を確認し、正式な掲載扱いを決めること"
     },
     {
       "id": "study-archive",
@@ -783,27 +959,27 @@
       "name": "Gemini利用統計ダッシュボード",
       "path": "/gemini-stats",
       "targetAudience": "推進担当・管理者",
-      "lastVerifiedAt": "2026/10/05",
+      "lastVerifiedAt": "2026/11/28",
       "verifiedBy": "梅澤（AI推進担当）",
       "overallStatus": "passed",
-      "environment": "Windows 11 / Chrome / Excel (CSV出力確認)",
-      "memo": "TODO-16（データ同期ステータス＆FAQ表示）の実機UAT確認完了",
+      "environment": "Windows 11 / Chromium / 1280x800・768x1024 + GitHub Pages 本番実測",
+      "memo": "2026/11/27 Cloud Billing/IAM 実数値同期＆2026/11/28 本番実機ビジュアルUAT完了",
       "checks": {
         "factAndSpec": {
           "passed": true,
-          "evidence": "Google Cloud Billing 実機コンソール画面（2026/10/05 00:40 照合）と完全一致確認。無料トライアルクレジット残高 ¥32,352.49（残り87日 / 2026年12月31日終了）、合計費用 ¥2.29万 - コスト削減 ¥2.29万 = 総費用 ¥0 を完全検証済み。"
+          "evidence": "2026/11/27 Google Cloud Billing 実機コンソールおよび IAM/Logging 実測と照合済み（残りクレジット ¥19,745.72 / 元の資金 ¥47,813 / 残り 33 日・2026-12-31 終了 / 過去90日 SKU 小計 約¥56,100 を無料トライアル枠で全額相殺・実質 ¥0 / 登録 3 名匿名化表示）。sync-gcp-usage.mjs の課金データ反映修正および単体テスト追加、公開画面で生の社員個人情報・GCP識別子が非露出であることを本番確認済み。"
         },
         "designAndLayout": {
           "passed": true,
-          "evidence": "KPIカード4枚、グラフ、同期ステータスバー、FAQアコーディオンの配置確認"
+          "evidence": "本番 GitHub Pages 実機ブラウザ（2026/11/28）にて 1280x800（html/body 幅 1274 <= 1280、main 幅 986、HeroBanner h1 と Search ボタン垂直間隔 27.5px で非重複）および 768x1024（html/body 幅 762 <= 768、main 幅 474、KPI カード 2x2 折り返し x=313..737・期間フィルタボタン折り返し・横溢れゼロ）を実測しスクリーンショット目視確認済み。"
         },
         "usability": {
           "passed": true,
-          "evidence": "「最新データを再同期」ボタンのローディング動作、CSV出力、FAQ展開を確認"
+          "evidence": "本番実機ブラウザにて FAQ 確認チェックリストのアコーディオン開閉（aria-expanded false→true→false）および日次推移期間フィルタ（過去7日・過去14日・過去30日の aria-pressed 切替とサマリー更新）がコンソールエラー 0 件で動作することを確認。"
         },
         "readability": {
           "passed": true,
-          "evidence": "「反映されないときの4大チェックリスト」の文字サイズとアイコン配置の視認性を確認"
+          "evidence": "2026/11/27 確定スナップショット（¥19,745.72・残り33日・登録3名）と実機スクショ目視での文字切れゼロ・コンソールエラー 0 件を確認。"
         }
       }
     },
@@ -1102,27 +1278,27 @@
       "name": "AI勉強会アーカイブ",
       "path": "/study-archive",
       "targetAudience": "全社員",
-      "lastVerifiedAt": "2026/11/23",
+      "lastVerifiedAt": "2026/11/28",
       "verifiedBy": "梅澤（AI推進担当）",
       "overallStatus": "passed",
-      "environment": "Windows 11 / Chromium / 1280x800・768x1024・375x812 + GitHub Pages 本番実測",
-      "memo": "β版（Google Drive 録画・Google Docs 議事メモ社内限定共有・WAI-ARIA APG 対応）の本番実機 UAT 完了",
+      "environment": "Windows 11 / Chromium / 1280x800・768x1024 + GitHub Pages 本番実測",
+      "memo": "β版（録画・議事メモ＋社内限定「週次進捗」シート埋め込み・WAI-ARIA APG 4タブ対応）の本番実機 UAT 完了",
       "checks": {
         "factAndSpec": {
           "passed": true,
-          "evidence": "公開リポジトリのため議事メモ本文・社員メールアドレス・生電話番号を非掲載とし、src/data/study-archive.ts に出どころコメント明記の 2026-11-18 Google Drive 録画 URL（未ログイン時 iframe HTTP 401 保護確認）および Google Docs 議事メモ URL・次回開催予定（2026-12-16 15:00〜16:00）のみ掲載していることを確認。"
+          "evidence": "公開リポジトリのため議事メモ・週次進捗本文・社員メールアドレス・生電話番号を非掲載とし、src/data/study-archive.ts に出どころコメント明記の 2026-11-18 Google Drive 録画 URL、Google Docs 議事メモ URL、および新規「週次進捗」タブ用の社内限定共有 Google スプレッドシート URL（未ログイン時 /preview HTTP 401 保護をライブ疎通＋分離ブラウザで実測確認済み。ログイン済みの社内 Workspace Chrome でのシート実表示は別途確認）のみ掲載していることを確認。"
         },
         "designAndLayout": {
           "passed": true,
-          "evidence": "本番 GitHub Pages 実機ブラウザにて 1280x800（body 幅 1274 <= 1280）・768x1024（固定 288px サイドバー下で html/body 幅 762 <= 768・main 474px・tablist 幅 392px で重なり/クリップゼロ）・375x812（html/body/main 幅 369 <= 375、横溢れゼロ）および見出し階層（h1→h2→h3→h4 スキップ 0 件）を確認。"
+          "evidence": "本番 GitHub Pages 実機ブラウザ（?tab=progress, 2026/11/28）にて 1280x800（html/body 幅 1274 <= 1280、main 幅 986、HeroBanner h1 と Search ボタン非重複、iframe 920x680）および 768x1024（html/body 幅 762 <= 768、main 幅 474、tablist 幅 392 で 4 タブ右端クリップなし、iframe 幅 424 <= 474 で重なり・横溢れゼロ）を実測＋スクリーンショット目視確認。見出し階層（h1→h2→h3 スキップ 0 件）も確認。"
         },
         "usability": {
           "passed": true,
-          "evidence": "WAI-ARIA タブのキーボード操作（ArrowRight→End→Home でのフォーカス＆選択・パネル連動）、および「この回のリンクをコピー」（URLをコピーしました表示）・「Google Chat 用に課題をコピー」（コピーしました表示＋role=\"status\" テキスト「課題一覧をクリップボードにコピーしました。」更新、JS エラー 0 件）を本番実機で確認。"
+          "evidence": "本番実機ブラウザにて ?tab=progress 直遷移時の初期選択（study-archive-tab-progress aria-selected=true / study-archive-panel-progress 表示）、WAI-ARIA タブのキーボード操作（ArrowLeft→Home→End でのフォーカス＆選択連動）、および別タブリンク（target=_blank, rel=noopener noreferrer）の正常動作（JS エラー 0 件）を確認。"
         },
         "readability": {
           "passed": true,
-          "evidence": "role=\"tablist\"・role=\"tab\"・aria-selected・aria-controls・role=\"tabpanel\"・aria-pressed・aria-live=\"polite\" の実装、末尾 / なし（/study-archive）の HTTP 200 解決、存在しない URL での 404 Hydration エラー 0 件、およびコンソールエラー 0 件を確認。"
+          "evidence": "role=tablist・role=tab・aria-selected・aria-controls・role=tabpanel・aria-live=polite の実装、末尾 / なし（/study-archive）の HTTP 301→200 解決、存在しない URL での 404 Hydration エラー 0 件、およびコンソールエラー 0 件を確認。"
         }
       }
     },
@@ -1268,6 +1444,93 @@
         "readability": {
           "passed": true,
           "evidence": "role=status（aria-live=polite）による同期状態通知、アイデア宣言3大ルールの構造化、全工程コンソールエラー0件、および存在しないURLでの404 Hydrationエラー0件を確認。"
+        }
+      }
+    },
+    {
+      "id": "azure-info",
+      "name": "Azure・Microsoft Azure情報局",
+      "path": "/azure-info",
+      "targetAudience": "全社員",
+      "lastVerifiedAt": "2026/11/27",
+      "verifiedBy": "梅澤（AI推進担当）",
+      "overallStatus": "passed",
+      "environment": "Windows 11 / Chromium (Built-in Browser Subagent) / 1280x800・768x1024 + GitHub Pages 本番実測",
+      "memo": "工事中状態（Azure 全8資格統合学習ハブ先行公開・動的チャンク分割対応）の本番実機・CI回帰テスト UAT 完了",
+      "checks": {
+        "factAndSpec": {
+          "passed": true,
+          "evidence": "社内 Azure 利用ルール・資格取得支援制度が未確定のため UnderConstructionAlert（🚧 一部工事中・学習ハブ先行公開）および feature-status.ts（isVerified: false）で誠実に保護されていることを確認。全8資格（AZ-900 / AI-900 / DP-900 / SC-900 / AZ-104 / AI-103 / AI-200 / AZ-305、うち AI-103 / AI-200 は旧 AI-102 / AZ-204 後継）・バッジ/検索チップ100%ヒット・learn.microsoft.com 資格別4ユニークURL（計32件）の妥当性を tests/azure-cert.test.mjs で検証済み。"
+        },
+        "designAndLayout": {
+          "passed": true,
+          "evidence": "本番 GitHub Pages 実機ブラウザ（Chromium）にて 1280x800（html/body 幅 1274px・main 幅 986px）・768x1024（固定 288px サイドバー下で html/body 幅 762px・main 幅 474px、比較 table 実測幅 640px を親ラッパー幅 376px 内に横スクロール収容）の横溢れ 0 件を確認（viewportSize / boundingBox 実測および本番 404 実画面スクリーンショット確認による検証）。"
+        },
+        "usability": {
+          "passed": true,
+          "evidence": "azureCertRegistry.ts による初期 az900 のみ静的 import＋残り 7 資格（各 36〜48KB）の動的 import() チャンク分割とレースガード（loadRequestGenRef）・再読込UIを実装。本番画面で「AI Apps & Agents (AI-103)」クリック時にチャンク 2402.68c05dd17dae7e42.js が HTTP 200 で読み込まれ 0/13 トピック・0/24 カード・0/20 演習が描画されること、検索チップ「Microsoft Foundry」で比較表 6 件→2 件絞込、末尾 / なし（/azure-info）の HTTP 200 リダイレクト解決を確認。"
+        },
+        "readability": {
+          "passed": true,
+          "evidence": "WAI-ARIA APG タブ（tablist/tab/aria-selected/aria-controls/tabpanel）・aria-pressed・aria-expanded・role=\"status\"（aria-live=\"polite\"）・Markdown メモ出力（handleExportNotesMarkdown）を備え、本番操作を通じて ConsoleErrors 0 件を確認。"
+        }
+      }
+    },
+    {
+      "id": "lpic-info",
+      "name": "LPIC・Linux情報局",
+      "path": "/lpic-info",
+      "targetAudience": "全社員",
+      "lastVerifiedAt": "2026/11/27",
+      "verifiedBy": "梅澤（AI推進担当）",
+      "overallStatus": "passed",
+      "environment": "Windows 11 / Chromium (Built-in Browser Subagent) / 1280x800（実画面スクリーンショット目視確認済）・768x1024 + GitHub Pages 本番実測",
+      "memo": "工事中状態（LPIC 全6トラック学習ハブ先行公開・動的チャンク分割＋1280pxラベル重なり修正済）の本番実機・目視 UAT 完了",
+      "checks": {
+        "factAndSpec": {
+          "passed": true,
+          "evidence": "社内の資格取得支援・受験補助ルール等が未確定のため UnderConstructionAlert（🚧 一部工事中・学習ハブ先行公開）および feature-status.ts（isVerified: false）で誠実に保護されていることを確認。全6トラック（LPIC-1 / LPIC-2 / LPIC-3 300/303/305/306）の各20問・24カード・コマンドバッジ＆検索チップ100%ヒット・LPI公式URL（旧404 URL除外）の整合を tests/lpic-cert.test.mjs で検証済み。"
+        },
+        "designAndLayout": {
+          "passed": true,
+          "evidence": "本番 GitHub Pages 実機ブラウザ（Chromium）にて 1280x800（html/body 幅 1274px・main 幅 986px）・768x1024（html/body 幅 762px・main 幅 474px）の横溢れ 0 件を確認。初回 QA 時に 1280x800 で検出した「学習レベル・専門トラック選択」見出し右端と「基盤」グループの重なりを上下2段配置へ修正（59d701e）し、再デプロイ後の本番 1280x800 スクリーンショット（read_file 直接目視）および boundingBox 実測（ラベル y=464..484、基盤 x=335..651、LPIC-3 専門 x=659..1192）で重なり・見切れの完全解消を確認済み。"
+        },
+        "usability": {
+          "passed": true,
+          "evidence": "lpicCertRegistry.ts による初期 lpic-1 のみ静的 import＋残り 5 トラックの動的 import() 分割とレースガード（loadRequestGenRef）・再読込UIを実装。本番画面で「LPIC-2 (201 / 202)」クリック時に見出し「LPIC-2（201-450 / 202-450）合格対策学習ハブ」へ切り替わり 0/13 トピック（Topic 200〜212）・0/24 カード・0/20 演習がエラー 0 件で正常表示されることを確認。"
+        },
+        "readability": {
+          "passed": true,
+          "evidence": "WAI-ARIA APG タブ・aria-pressed・aria-expanded・aria-controls・role=\"status\"（aria-live=\"polite\"）・比較表 min-w-[640px]・lg:min-w-[360px] を備え、本番操作および再検証で ConsoleErrors 0 件を確認。"
+        }
+      }
+    },
+    {
+      "id": "ipa-info",
+      "name": "情報処理技術者試験情報局",
+      "path": "/ipa-info",
+      "targetAudience": "全社員",
+      "lastVerifiedAt": "2026/11/27",
+      "verifiedBy": "梅澤（AI推進担当）",
+      "overallStatus": "passed",
+      "environment": "Windows 11 / Chromium (Built-in Browser Subagent) / 1280x800・768x1024 + GitHub Pages 本番実測",
+      "memo": "工事中状態（IPA 全13区分統合学習ハブ先行公開・階層別動的チャンク分割対応）の本番実機・CI回帰テスト UAT 完了",
+      "checks": {
+        "factAndSpec": {
+          "passed": true,
+          "evidence": "社内の資格取得支援・受験補助ルール等が未確定のため UnderConstructionAlert（🚧 一部工事中・学習ハブ先行公開）および feature-status.ts（isVerified: false）で誠実に保護されていることを確認。全13区分（IP/SG/FE/AP/SC/DB/NW/ES/ST/SA/PM/SM/AU）の試験要綱・キーワードバッジ100%ヒット・IPA公式シラバスURL（https://www.ipa.go.jp/shiken/syllabus/gaiyou.html、旧404 /shiken/syllabus.html 非混入）を tests/cert-data.test.mjs および tests/ipa-cert.test.mjs で検証済み。"
+        },
+        "designAndLayout": {
+          "passed": true,
+          "evidence": "本番 GitHub Pages 実機ブラウザ（Chromium）にて 1280x800（html/body 幅 1274px・main 幅 986px）・768x1024（初期および PM 表示時とも html/body 幅 762px・main 幅 474px）で横溢れ 0 件を確認（viewportSize / boundingBox 実測、および min-w-0・lg:min-w-[360px]・比較表 min-w-[640px] を実装・確認）。"
+        },
+        "usability": {
+          "passed": true,
+          "evidence": "ipaCertRegistry.ts による初期 foundation 階層のみ静的 import＋specialist（89KB）・management（88KB）階層の動的 import() 分割とレースガード（loadRequestGenRef）・再読込UIを実装。本番画面で「安全確保支援士 (SC)」（0/7 トピック・0/10 カード・0/12 演習）および「プロジェクトマネージャ (PM)」（0/5 トピック・0/10 カード・0/12 演習）の階層切替がエラー 0 件で完了することを確認。"
+        },
+        "readability": {
+          "passed": true,
+          "evidence": "WAI-ARIA APG タブ・role=\"group\"＋aria-pressed・aria-expanded・role=\"status\"（aria-live=\"polite\"）を備え、本番操作での ConsoleErrors 0 件および存在しない URL での 404 画面描画（React Hydration / JS エラー 0 件・スクリーンショット目視確認済み）を確認。"
         }
       }
     }
@@ -1542,10 +1805,10 @@
     ]
   },
   "aiNewsFallback": {
-    "lastSyncedAt": "2026-11-23T06:21:39.146Z",
-    "lastSyncedAtFormatted": "2026/11/23 15:21:39",
+    "lastSyncedAt": "2026-12-10T13:31:54.438Z",
+    "lastSyncedAtFormatted": "2026/12/10 22:31:54",
     "syncStatus": "live",
-    "totalCount": 52,
+    "totalCount": 64,
     "activeSources": [
       "Google DeepMind Official Feed",
       "Google Antigravity Official Feed",
@@ -1555,126 +1818,31 @@
       "GitHub Blog (AI & ML) Official Feed",
       "Figma Blog Official Feed",
       "Latent Space Official Feed",
-      "Import AI Official Feed"
+      "Import AI Official Feed",
+      "Meta Newsroom (Muse) Official Feed",
+      "Claude Code Official Feed",
+      "OpenAI Codex Official Feed",
+      "Cursor Official Feed",
+      "GitHub Copilot Official Feed"
     ],
     "items": [
       {
-        "id": "live-openai-perplexity-and-intelligence",
-        "title": "OpenAI: Perplexity and Intelligence",
-        "date": "2026/11/22",
-        "category": "model",
-        "categoryLabel": "基盤モデル・LLM",
-        "importance": "official",
-        "importanceLabel": "公式発表",
-        "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-        "impactForStaff": "OpenAIの最新機能・モデルアップデート「Perplexity and Intelligence」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-        "recommendedFor": [
-          "全社員",
-          "エンジニア",
-          "ライター"
-        ],
-        "sourceName": "OpenAI Official Feed",
-        "sourceUrl": "https://openai.com/index/perplexity-and-intelligence",
-        "tags": [
-          "OpenAI",
-          "ChatGPT",
-          "Codex",
-          "公式発表"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-latentspace-ainews-riemann-hypothesis-proved-twice-independe",
-        "title": "Latent Space: [AINews] Riemann Hypothesis proved...twice independently",
-        "date": "2026/11/21",
-        "category": "industry",
-        "categoryLabel": "業界・最新技術",
-        "importance": "tech",
-        "importanceLabel": "技術解説",
-        "summary": "November 20 2026 —",
-        "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Riemann Hypothesis proved...twice independently」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-        "recommendedFor": [
-          "エンジニア",
-          "アーキテクト",
-          "AI推進担当"
-        ],
-        "sourceName": "Latent Space Official Feed",
-        "sourceUrl": "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/",
-        "tags": [
-          "Latent Space",
-          "AI Engineering",
-          "Agentic AI",
-          "技術動向"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-openai-combatting-adversarial-distillation",
-        "title": "OpenAI: Combatting adversarial distillation",
-        "date": "2026/11/20",
-        "category": "model",
-        "categoryLabel": "基盤モデル・LLM",
-        "importance": "official",
-        "importanceLabel": "公式発表",
-        "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-        "impactForStaff": "OpenAIの最新機能・モデルアップデート「Combatting adversarial distillation」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-        "recommendedFor": [
-          "全社員",
-          "エンジニア",
-          "ライター"
-        ],
-        "sourceName": "OpenAI Official Feed",
-        "sourceUrl": "https://openai.com/index/combatting-adversarial-distillation",
-        "tags": [
-          "OpenAI",
-          "ChatGPT",
-          "Codex",
-          "公式発表"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-openai-hebbia",
-        "title": "OpenAI: Hebbia sees improvements in financial research with GPT-6 Astra",
-        "date": "2026/11/20",
-        "category": "model",
-        "categoryLabel": "基盤モデル・LLM",
-        "importance": "official",
-        "importanceLabel": "公式発表",
-        "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-        "impactForStaff": "OpenAIの最新機能・モデルアップデート「Hebbia sees improvements in financial research with GPT-6 Astra」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-        "recommendedFor": [
-          "全社員",
-          "エンジニア",
-          "ライター"
-        ],
-        "sourceName": "OpenAI Official Feed",
-        "sourceUrl": "https://openai.com/business/customer-stories/hebbia",
-        "tags": [
-          "OpenAI",
-          "ChatGPT",
-          "Codex",
-          "公式発表"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-huggingface-inkling2mini",
-        "title": "Hugging Face: Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-        "date": "2026/11/20",
+        "id": "live-huggingface-transcribepsy2",
+        "title": "Hugging Face: QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+        "date": "2026/12/10",
         "category": "agent_mcp",
         "categoryLabel": "開発エージェント・MCP",
         "importance": "tech",
         "importanceLabel": "技術解説",
         "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-        "impactForStaff": "Hugging Face公式ブログ「Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+        "impactForStaff": "Hugging Face公式ブログ「QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
         "recommendedFor": [
           "エンジニア",
           "データサイエンティスト",
           "アーキテクト"
         ],
         "sourceName": "Hugging Face Official Feed",
-        "sourceUrl": "https://huggingface.co/blog/inkling2mini",
+        "sourceUrl": "https://huggingface.co/blog/qvac/transcribepsy2",
         "tags": [
           "Hugging Face",
           "OSS AI",
@@ -1684,22 +1852,22 @@
         "isLiveSynced": true
       },
       {
-        "id": "live-huggingface-harness-adapters-at-scale",
-        "title": "Hugging Face: Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-        "date": "2026/11/20",
+        "id": "live-huggingface-evaleval-eu-ai-office",
+        "title": "Hugging Face: Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "date": "2026/12/10",
         "category": "agent_mcp",
         "categoryLabel": "開発エージェント・MCP",
         "importance": "tech",
         "importanceLabel": "技術解説",
         "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-        "impactForStaff": "Hugging Face公式ブログ「Introducing harness adapters: adapt your favorite model to your harness to improve...」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+        "impactForStaff": "Hugging Face公式ブログ「Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
         "recommendedFor": [
           "エンジニア",
           "データサイエンティスト",
           "アーキテクト"
         ],
         "sourceName": "Hugging Face Official Feed",
-        "sourceUrl": "https://huggingface.co/blog/harness-adapters-at-scale",
+        "sourceUrl": "https://huggingface.co/blog/evaleval-eu-ai-office",
         "tags": [
           "Hugging Face",
           "OSS AI",
@@ -1709,224 +1877,22 @@
         "isLiveSynced": true
       },
       {
-        "id": "live-figma-workflow-lab-specs-and-the-figma-agent",
-        "title": "Figma Blog: Workflow lab: Turning context into a plan with Specs and the Figma agent",
-        "date": "2026/11/20",
-        "category": "industry",
-        "categoryLabel": "業界・最新技術",
-        "importance": "tech",
-        "importanceLabel": "技術解説",
-        "summary": "Bringing scattered context onto the canvas helps teams connect the diagrams, designs, and technical decisions they need to build, all in one place. This workflow shows how Specs and the Figma agent provide a container for that context so implementation is...",
-        "impactForStaff": "Figma公式ブログ「Workflow lab: Turning context into a plan with Specs and the Figma agent」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
-        "recommendedFor": [
-          "デザイナー",
-          "フロントエンド開発者",
-          "プロダクトマネージャー"
-        ],
-        "sourceName": "Figma Blog Official Feed",
-        "sourceUrl": "https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/",
-        "tags": [
-          "Figma",
-          "UI/UX",
-          "Design System",
-          "デザイン連携"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-latentspace-formal-verification",
-        "title": "Latent Space: The War Against Slop and an Emerging Weapon to Fight it: Formal Verification",
-        "date": "2026/11/20",
-        "category": "industry",
-        "categoryLabel": "業界・最新技術",
-        "importance": "tech",
-        "importanceLabel": "技術解説",
-        "summary": "Proving software correct with math has traditionally required specialist work. Now AI and Lean are helping automate the process.",
-        "impactForStaff": "AIエンジニアリング専門メディア Latent Space「The War Against Slop and an Emerging Weapon to Fight it: Formal Verification」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-        "recommendedFor": [
-          "エンジニア",
-          "アーキテクト",
-          "AI推進担当"
-        ],
-        "sourceName": "Latent Space Official Feed",
-        "sourceUrl": "https://latent.space/p/formal-verification/",
-        "tags": [
-          "Latent Space",
-          "AI Engineering",
-          "Agentic AI",
-          "技術動向"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-deepmind-introducing-gemini-4-neon",
-        "title": "Google DeepMind: Introducing Gemini 4 Neon",
-        "date": "2026/11/18",
-        "category": "google",
-        "categoryLabel": "Google / Antigravity",
-        "importance": "hot",
-        "importanceLabel": "HOT 🔥",
-        "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-        "impactForStaff": "Google DeepMindの最新知能・推論モデル「Introducing Gemini 4 Neon」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-        "recommendedFor": [
-          "全社員",
-          "エンジニア",
-          "企画・データ推進"
-        ],
-        "sourceName": "Google DeepMind Official Feed",
-        "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-        "tags": [
-          "Google DeepMind",
-          "Frontier AI",
-          "Gemini",
-          "公式発表"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-deepmind-genie-4-is-now-available",
-        "title": "Google DeepMind: Genie 4 is now available",
-        "date": "2026/11/18",
-        "category": "google",
-        "categoryLabel": "Google / Antigravity",
-        "importance": "hot",
-        "importanceLabel": "HOT 🔥",
-        "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-        "impactForStaff": "Google DeepMindの最新知能・推論モデル「Genie 4 is now available」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-        "recommendedFor": [
-          "全社員",
-          "エンジニア",
-          "企画・データ推進"
-        ],
-        "sourceName": "Google DeepMind Official Feed",
-        "sourceUrl": "https://deepmind.google/blog/genie-4-is-now-available/",
-        "tags": [
-          "Google DeepMind",
-          "Frontier AI",
-          "Gemini",
-          "公式発表"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-antigravity-gemini-4-neon-in-google-antigravity",
-        "title": "Google Antigravity: Gemini 4 Neon in Google Antigravity",
-        "date": "2026/11/18",
-        "category": "google",
-        "categoryLabel": "Google / Antigravity",
-        "importance": "hot",
-        "importanceLabel": "HOT 🔥",
-        "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-        "impactForStaff": "Google Antigravityの最新アップデート「Gemini 4 Neon in Google Antigravity」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
-        "recommendedFor": [
-          "全社員",
-          "エンジニア",
-          "モバイル開発者",
-          "セキュリティ担当"
-        ],
-        "sourceName": "Google Antigravity Official Feed",
-        "sourceUrl": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity",
-        "tags": [
-          "Google Antigravity",
-          "Custom Agents",
-          "Plugins",
-          "公式ブログ"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-figma-source-material-chase-rutherford",
-        "title": "Figma Blog: Source material: Creative Director Chase Rutherford on what makes something iconic",
-        "date": "2026/11/18",
-        "category": "industry",
-        "categoryLabel": "業界・最新技術",
-        "importance": "tech",
-        "importanceLabel": "技術解説",
-        "summary": "From internet ephemera and fashion to found images, objects, and cultural oddities, Chase explores how the things around us can be pulled apart, recontextualized, and turned into something new.",
-        "impactForStaff": "Figma公式ブログ「Source material: Creative Director Chase Rutherford on what makes something iconic」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
-        "recommendedFor": [
-          "デザイナー",
-          "フロントエンド開発者",
-          "プロダクトマネージャー"
-        ],
-        "sourceName": "Figma Blog Official Feed",
-        "sourceUrl": "https://www.figma.com/blog/source-material-chase-rutherford/",
-        "tags": [
-          "Figma",
-          "UI/UX",
-          "Design System",
-          "デザイン連携"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-deepmind-introducing-gemini-4-hydrogen",
-        "title": "Google DeepMind: Introducing Gemini 4 Hydrogen",
-        "date": "2026/11/12",
-        "category": "google",
-        "categoryLabel": "Google / Antigravity",
-        "importance": "hot",
-        "importanceLabel": "HOT 🔥",
-        "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-        "impactForStaff": "Google DeepMindの最新知能・推論モデル「Introducing Gemini 4 Hydrogen」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-        "recommendedFor": [
-          "全社員",
-          "エンジニア",
-          "企画・データ推進"
-        ],
-        "sourceName": "Google DeepMind Official Feed",
-        "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-        "tags": [
-          "Google DeepMind",
-          "Frontier AI",
-          "Gemini",
-          "公式発表"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-antigravity-gemini-4-hydrogen-in-google-antigravity",
-        "title": "Google Antigravity: Gemini 4 Hydrogen and Orchestrator",
-        "date": "2026/11/12",
-        "category": "google",
-        "categoryLabel": "Google / Antigravity",
-        "importance": "hot",
-        "importanceLabel": "HOT 🔥",
-        "summary": "Google Antigravity 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-        "impactForStaff": "Google Antigravityの最新アップデート「Gemini 4 Hydrogen and Orchestrator」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
-        "recommendedFor": [
-          "全社員",
-          "エンジニア",
-          "モバイル開発者",
-          "セキュリティ担当"
-        ],
-        "sourceName": "Google Antigravity Official Feed",
-        "sourceUrl": "https://antigravity.google/blog/gemini-4-hydrogen-in-google-antigravity",
-        "tags": [
-          "Google Antigravity",
-          "Custom Agents",
-          "Plugins",
-          "公式ブログ"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-github-ai-build-once-run-on-any-agent-a-practical-guide-to",
-        "title": "GitHub Blog (AI & ML): Build once, run on any agent: A practical guide to agent skills",
-        "date": "2026/11/12",
+        "id": "live-github-ai-github-availability-report-november-2026",
+        "title": "GitHub Blog (AI & ML): GitHub availability report: November 2026",
+        "date": "2026/12/10",
         "category": "agent_mcp",
         "categoryLabel": "開発エージェント・MCP",
         "importance": "tech",
         "importanceLabel": "技術解説",
-        "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. The post Build once, run on any agent: A practical guide to agent skills...",
-        "impactForStaff": "GitHub公式AIブログ「Build once, run on any agent: A practical guide to agent skills」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+        "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+        "impactForStaff": "GitHub公式AIブログ「GitHub availability report: November 2026」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
         "recommendedFor": [
           "全社員",
           "エンジニア",
           "テックリード"
         ],
         "sourceName": "GitHub Blog (AI & ML) Official Feed",
-        "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+        "sourceUrl": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
         "tags": [
           "GitHub",
           "AI Coding",
@@ -1936,27 +1902,672 @@
         "isLiveSynced": true
       },
       {
-        "id": "live-deepmind-alphagenome-2-deciphering-how-cells-read-dna-to-",
-        "title": "Google DeepMind: AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-        "date": "2026/11/11",
+        "id": "live-latentspace-ainews-the-race-for-the-personal-superintelligen",
+        "title": "Latent Space: [AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+        "date": "2026/12/10",
+        "category": "industry",
+        "categoryLabel": "業界・最新技術",
+        "importance": "tech",
+        "importanceLabel": "技術解説",
+        "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
+        "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+        "recommendedFor": [
+          "エンジニア",
+          "アーキテクト",
+          "AI推進担当"
+        ],
+        "sourceName": "Latent Space Official Feed",
+        "sourceUrl": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "tags": [
+          "Latent Space",
+          "AI Engineering",
+          "Agentic AI",
+          "技術動向"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-openai-codex-rust-v01770-alpha7",
+        "title": "OpenAI Codex: 0.177.0-alpha.7",
+        "date": "2026/12/10",
+        "category": "agent_mcp",
+        "categoryLabel": "開発エージェント・MCP",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "<p>Release 0.177.0-alpha.7</p>",
+        "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.0-alpha.7」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア"
+        ],
+        "sourceName": "OpenAI Codex Official Feed",
+        "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
+        "tags": [
+          "OpenAI Codex",
+          "OpenAI",
+          "AI Coding",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-openai-codex-rust-v01770-alpha6",
+        "title": "OpenAI Codex: 0.177.0-alpha.6",
+        "date": "2026/12/10",
+        "category": "agent_mcp",
+        "categoryLabel": "開発エージェント・MCP",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "<p>Release 0.177.0-alpha.6</p>",
+        "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.0-alpha.6」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア"
+        ],
+        "sourceName": "OpenAI Codex Official Feed",
+        "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
+        "tags": [
+          "OpenAI Codex",
+          "OpenAI",
+          "AI Coding",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-github-copilot-2026-12-09-create-and-edit-word-excel-and-powerp",
+        "title": "GitHub Copilot: Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+        "date": "2026/12/10",
+        "category": "agent_mcp",
+        "categoryLabel": "開発エージェント・MCP",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in...",
+        "impactForStaff": "GitHub Copilotの公式アップデート「Work with Word, Excel and PowerPoint files in the GitHub Copilot app」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア"
+        ],
+        "sourceName": "GitHub Copilot Official Feed",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+        "tags": [
+          "GitHub Copilot",
+          "GitHub",
+          "AI Coding",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-openai-violence-interventions-in-chatgpt",
+        "title": "OpenAI: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "date": "2026/12/09",
+        "category": "model",
+        "categoryLabel": "基盤モデル・LLM",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+        "impactForStaff": "OpenAIの最新機能・モデルアップデート「OpenAI and Moonshot partner to introduce earlier interventions to help prevent...」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "ライター"
+        ],
+        "sourceName": "OpenAI Official Feed",
+        "sourceUrl": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "tags": [
+          "OpenAI",
+          "ChatGPT",
+          "Codex",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-openai-mazda-openai-automotive-design-astra",
+        "title": "OpenAI: How Mazda and OpenAI are rethinking automotive design with Astra",
+        "date": "2026/12/09",
+        "category": "model",
+        "categoryLabel": "基盤モデル・LLM",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+        "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Mazda and OpenAI are rethinking automotive design with Astra」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "ライター"
+        ],
+        "sourceName": "OpenAI Official Feed",
+        "sourceUrl": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "tags": [
+          "OpenAI",
+          "ChatGPT",
+          "Codex",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-openai-how-much-water-and-electricity-does-ai-use",
+        "title": "OpenAI: How much water and electricity does AI use?",
+        "date": "2026/12/09",
+        "category": "model",
+        "categoryLabel": "基盤モデル・LLM",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+        "impactForStaff": "OpenAIの最新機能・モデルアップデート「How much water and electricity does AI use?」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "ライター"
+        ],
+        "sourceName": "OpenAI Official Feed",
+        "sourceUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+        "tags": [
+          "OpenAI",
+          "ChatGPT",
+          "Codex",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-github-ai-podcast-from-algoraves-to-quantum-computing",
+        "title": "GitHub Blog (AI & ML): Creative coding from algoraves to quantum computing",
+        "date": "2026/12/09",
+        "category": "agent_mcp",
+        "categoryLabel": "開発エージェント・MCP",
+        "importance": "tech",
+        "importanceLabel": "技術解説",
+        "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+        "impactForStaff": "GitHub公式AIブログ「Creative coding from algoraves to quantum computing」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "テックリード"
+        ],
+        "sourceName": "GitHub Blog (AI & ML) Official Feed",
+        "sourceUrl": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+        "tags": [
+          "GitHub",
+          "AI Coding",
+          "開発ワークフロー",
+          "技術解説"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-figma-how-leaders-are-approaching-ai-adoption-that-end",
+        "title": "Figma Blog: How leaders are approaching AI adoption that endures",
+        "date": "2026/12/09",
+        "category": "industry",
+        "categoryLabel": "業界・最新技術",
+        "importance": "tech",
+        "importanceLabel": "技術解説",
+        "summary": "Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.",
+        "impactForStaff": "Figma公式ブログ「How leaders are approaching AI adoption that endures」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
+        "recommendedFor": [
+          "デザイナー",
+          "フロントエンド開発者",
+          "プロダクトマネージャー"
+        ],
+        "sourceName": "Figma Blog Official Feed",
+        "sourceUrl": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+        "tags": [
+          "Figma",
+          "UI/UX",
+          "Design System",
+          "デザイン連携"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-figma-inside-a-figma-pms-ai-toolkit",
+        "title": "Figma Blog: Inside a Figma PM’s AI toolkit",
+        "date": "2026/12/09",
+        "category": "industry",
+        "categoryLabel": "業界・最新技術",
+        "importance": "tech",
+        "importanceLabel": "技術解説",
+        "summary": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his team’s experiments became a shared toolkit for other PMs.",
+        "impactForStaff": "Figma公式ブログ「Inside a Figma PM’s AI toolkit」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
+        "recommendedFor": [
+          "デザイナー",
+          "フロントエンド開発者",
+          "プロダクトマネージャー"
+        ],
+        "sourceName": "Figma Blog Official Feed",
+        "sourceUrl": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
+        "tags": [
+          "Figma",
+          "UI/UX",
+          "Design System",
+          "デザイン連携"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-latentspace-ainews-nano-banana-3-editability-is-all-you-need",
+        "title": "Latent Space: [AINews] Nano Banana 3: Editability is All You Need",
+        "date": "2026/12/09",
+        "category": "industry",
+        "categoryLabel": "業界・最新技術",
+        "importance": "tech",
+        "importanceLabel": "技術解説",
+        "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+        "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Nano Banana 3: Editability is All You Need」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+        "recommendedFor": [
+          "エンジニア",
+          "アーキテクト",
+          "AI推進担当"
+        ],
+        "sourceName": "Latent Space Official Feed",
+        "sourceUrl": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+        "tags": [
+          "Latent Space",
+          "AI Engineering",
+          "Agentic AI",
+          "技術動向"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-claude-code-v21341",
+        "title": "Claude Code: v2.1.341",
+        "date": "2026/12/09",
+        "category": "agent_mcp",
+        "categoryLabel": "開発エージェント・MCP",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "<h2>What's changed</h2> <ul> <li>Added <code>customHeadersHelper</code>, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token</li> <li>Fixed sessions starting in auto mode when <code>\"defaultMode\":...",
+        "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.341」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア"
+        ],
+        "sourceName": "Claude Code Official Feed",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
+        "tags": [
+          "Claude Code",
+          "Anthropic",
+          "AI Coding",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-github-copilot-2026-12-09-filter-comments-by-severity-in-copilo",
+        "title": "GitHub Copilot: Severity filters for GitHub Copilot code review",
+        "date": "2026/12/09",
+        "category": "agent_mcp",
+        "categoryLabel": "開発エージェント・MCP",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
+        "impactForStaff": "GitHub Copilotの公式アップデート「Severity filters for GitHub Copilot code review」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア"
+        ],
+        "sourceName": "GitHub Copilot Official Feed",
+        "sourceUrl": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+        "tags": [
+          "GitHub Copilot",
+          "GitHub",
+          "AI Coding",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-deepmind-nano-banana-3-brings-precise-creative-control-to",
+        "title": "Google DeepMind: Nano Banana 3 brings precise creative control to your images",
+        "date": "2026/12/08",
         "category": "google",
         "categoryLabel": "Google / Antigravity",
         "importance": "hot",
         "importanceLabel": "HOT 🔥",
-        "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
-        "impactForStaff": "Google DeepMindの最新知能・推論モデル「AlphaGenome 2: Deciphering how cells read DNA to better understand disease」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+        "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+        "impactForStaff": "Google DeepMindの最新知能・推論モデル「Nano Banana 3 brings precise creative control to your images」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
         "recommendedFor": [
           "全社員",
           "エンジニア",
           "企画・データ推進"
         ],
         "sourceName": "Google DeepMind Official Feed",
-        "sourceUrl": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+        "sourceUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
         "tags": [
           "Google DeepMind",
           "Frontier AI",
           "Gemini",
           "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-antigravity-nano-banana-3",
+        "title": "Google Antigravity: Nano Banana 3 in Google Antigravity",
+        "date": "2026/12/08",
+        "category": "google",
+        "categoryLabel": "Google / Antigravity",
+        "importance": "hot",
+        "importanceLabel": "HOT 🔥",
+        "summary": "Starting today, Nano Banana 3 is rolling out in Google Antigravity.",
+        "impactForStaff": "Google Antigravityの最新アップデート「Nano Banana 3 in Google Antigravity」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "モバイル開発者",
+          "セキュリティ担当"
+        ],
+        "sourceName": "Google Antigravity Official Feed",
+        "sourceUrl": "https://antigravity.google/blog/nano-banana-3",
+        "tags": [
+          "Google Antigravity",
+          "Custom Agents",
+          "Plugins",
+          "公式ブログ"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-claude-code-v21340",
+        "title": "Claude Code: v2.1.340",
+        "date": "2026/12/08",
+        "category": "agent_mcp",
+        "categoryLabel": "開発エージェント・MCP",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "<h2>What's changed</h2> <ul> <li>Added <code>lockedEffortLevel</code> to managed settings, so admins can lock the effort level for their organization</li> <li>Added Google sign-in in <code>/login</code> for organizations that use Vertex AI and are managed...",
+        "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.340」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア"
+        ],
+        "sourceName": "Claude Code Official Feed",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+        "tags": [
+          "Claude Code",
+          "Anthropic",
+          "AI Coding",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-meta-muse-meet-muse-your-personal-ai-agent-now-in-the-eu",
+        "title": "Meta Newsroom (Muse): Meet Muse: Your Personal AI Agent, Now in the EU",
+        "date": "2026/12/07",
+        "category": "muse",
+        "categoryLabel": "Meta / Muse",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin’s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta’s...",
+        "impactForStaff": "Meta公式発表「Meet Muse: Your Personal AI Agent, Now in the EU」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア"
+        ],
+        "sourceName": "Meta Newsroom (Muse) Official Feed",
+        "sourceUrl": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+        "tags": [
+          "Meta",
+          "Muse",
+          "パーソナルAIエージェント",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-claude-code-v21339",
+        "title": "Claude Code: v2.1.339",
+        "date": "2026/12/07",
+        "category": "agent_mcp",
+        "categoryLabel": "開発エージェント・MCP",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "<h2>What's changed</h2> <ul> <li>Added Haiku 5.5 to <code>/model</code> on Bedrock, Vertex and Foundry</li> <li>Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit,...",
+        "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.339」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア"
+        ],
+        "sourceName": "Claude Code Official Feed",
+        "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+        "tags": [
+          "Claude Code",
+          "Anthropic",
+          "AI Coding",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-cursor-multiplayer-slack",
+        "title": "Cursor: Multiplayer Agents Everywhere you Work",
+        "date": "2026/12/07",
+        "category": "agent_mcp",
+        "categoryLabel": "開発エージェント・MCP",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
+        "impactForStaff": "Cursorの公式アップデート「Multiplayer Agents Everywhere you Work」。AIエディタの新機能と開発ワークフロー改善の観点で確認します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア"
+        ],
+        "sourceName": "Cursor Official Feed",
+        "sourceUrl": "https://cursor.com/changelog/multiplayer-slack",
+        "tags": [
+          "Cursor",
+          "AI Coding",
+          "開発エージェント",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-antigravity-autonomous-codebase-optimization-with-teamwork",
+        "title": "Google Antigravity: Autonomous codebase optimization with Antigravity and Gemini",
+        "date": "2026/12/03",
+        "category": "google",
+        "categoryLabel": "Google / Antigravity",
+        "importance": "hot",
+        "importanceLabel": "HOT 🔥",
+        "summary": "Agents in Google Antigravity, powered by Gemini, deliver up to 2.69× speedups on DeepSeek-V4 TPU kernels, find candidate scheduling changes that cut TPU…",
+        "impactForStaff": "Google Antigravityの最新アップデート「Autonomous codebase optimization with Antigravity and Gemini」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "モバイル開発者",
+          "セキュリティ担当"
+        ],
+        "sourceName": "Google Antigravity Official Feed",
+        "sourceUrl": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork",
+        "tags": [
+          "Google Antigravity",
+          "Custom Agents",
+          "Plugins",
+          "公式ブログ"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-mistral-mistral-crash-dynamics",
+        "title": "Mistral AI: Introducing Mistral Crash Dynamics.",
+        "date": "2026/12/03",
+        "category": "model",
+        "categoryLabel": "基盤モデル・LLM",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+        "impactForStaff": "Mistral AIの公式発表「Introducing Mistral Crash Dynamics.」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
+        "recommendedFor": [
+          "エンジニア",
+          "アーキテクト",
+          "セキュリティ担当"
+        ],
+        "sourceName": "Mistral AI Official Feed",
+        "sourceUrl": "https://mistral.ai/news/mistral-crash-dynamics/",
+        "tags": [
+          "Mistral AI",
+          "Open Weights",
+          "基盤モデル",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-mistral-keyrings-textorca-watermark",
+        "title": "Mistral AI: Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+        "date": "2026/12/02",
+        "category": "model",
+        "categoryLabel": "基盤モデル・LLM",
+        "importance": "official",
+        "importanceLabel": "公式発表",
+        "summary": "Mistral AI 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+        "impactForStaff": "Mistral AIの公式発表「Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a...」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
+        "recommendedFor": [
+          "エンジニア",
+          "アーキテクト",
+          "セキュリティ担当"
+        ],
+        "sourceName": "Mistral AI Official Feed",
+        "sourceUrl": "https://mistral.ai/news/keyrings-textorca-watermark/",
+        "tags": [
+          "Mistral AI",
+          "Open Weights",
+          "基盤モデル",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-deepmind-cellgemma-predicting-cell-responses-to-help-acce",
+        "title": "Google DeepMind: CellGemma: Predicting cell responses to help accelerate cancer research",
+        "date": "2026/12/01",
+        "category": "google",
+        "categoryLabel": "Google / Antigravity",
+        "importance": "hot",
+        "importanceLabel": "HOT 🔥",
+        "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+        "impactForStaff": "Google DeepMindの最新知能・推論モデル「CellGemma: Predicting cell responses to help accelerate cancer research」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "企画・データ推進"
+        ],
+        "sourceName": "Google DeepMind Official Feed",
+        "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "tags": [
+          "Google DeepMind",
+          "Frontier AI",
+          "Gemini",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-deepmind-scientific-data-curation-citation-verification-w",
+        "title": "Google DeepMind: Accurate scientific data curation and citation verification with Google Antigravity",
+        "date": "2026/12/01",
+        "category": "google",
+        "categoryLabel": "Google / Antigravity",
+        "importance": "hot",
+        "importanceLabel": "HOT 🔥",
+        "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+        "impactForStaff": "Google DeepMindの最新知能・推論モデル「Accurate scientific data curation and citation verification with Google Antigravity」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "企画・データ推進"
+        ],
+        "sourceName": "Google DeepMind Official Feed",
+        "sourceUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "tags": [
+          "Google DeepMind",
+          "Frontier AI",
+          "Gemini",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-deepmind-interpreting-mass-spectra-with-google-antigravit",
+        "title": "Google DeepMind: From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+        "date": "2026/11/24",
+        "category": "google",
+        "categoryLabel": "Google / Antigravity",
+        "importance": "hot",
+        "importanceLabel": "HOT 🔥",
+        "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+        "impactForStaff": "Google DeepMindの最新知能・推論モデル「From spectrum to structure: Identifying molecules with Mass Spec Skills for Google...」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "企画・データ推進"
+        ],
+        "sourceName": "Google DeepMind Official Feed",
+        "sourceUrl": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+        "tags": [
+          "Google DeepMind",
+          "Frontier AI",
+          "Gemini",
+          "公式発表"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-antigravity-leveling-up-game-development-for-a-good-cause",
+        "title": "Google Antigravity: Leveling up game development for a good cause",
+        "date": "2026/11/24",
+        "category": "google",
+        "categoryLabel": "Google / Antigravity",
+        "importance": "hot",
+        "importanceLabel": "HOT 🔥",
+        "summary": "In 2017, Hollywood special effects made pop-culture history by digitally erasing Henry Cavill's mustache.",
+        "impactForStaff": "Google Antigravityの最新アップデート「Leveling up game development for a good cause」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "モバイル開発者",
+          "セキュリティ担当"
+        ],
+        "sourceName": "Google Antigravity Official Feed",
+        "sourceUrl": "https://antigravity.google/blog/leveling-up-game-development-for-a-good-cause",
+        "tags": [
+          "Google Antigravity",
+          "Custom Agents",
+          "Plugins",
+          "公式ブログ"
+        ],
+        "isLiveSynced": true
+      },
+      {
+        "id": "live-antigravity-mcp-apps-in-antigravity",
+        "title": "Google Antigravity: Bringing MCP Apps to Antigravity",
+        "date": "2026/11/24",
+        "category": "google",
+        "categoryLabel": "Google / Antigravity",
+        "importance": "hot",
+        "importanceLabel": "HOT 🔥",
+        "summary": "Today, we are adding MCP Apps support to Google Antigravity.",
+        "impactForStaff": "Google Antigravityの最新アップデート「Bringing MCP Apps to Antigravity」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
+        "recommendedFor": [
+          "全社員",
+          "エンジニア",
+          "モバイル開発者",
+          "セキュリティ担当"
+        ],
+        "sourceName": "Google Antigravity Official Feed",
+        "sourceUrl": "https://antigravity.google/blog/mcp-apps-in-antigravity",
+        "tags": [
+          "Google Antigravity",
+          "Custom Agents",
+          "Plugins",
+          "公式ブログ"
         ],
         "isLiveSynced": true
       },
@@ -2086,51 +2697,25 @@
         ]
       },
       {
-        "id": "live-github-ai-beyond-code-generation-a-developers-guide-to-age",
-        "title": "GitHub Blog (AI & ML): Beyond code generation: A developer&#8217;s guide to agentic engineering",
+        "id": "live-cursor-voice-chat",
+        "title": "Cursor: Voice Chat with Agents",
         "date": "2026/11/06",
         "category": "agent_mcp",
         "categoryLabel": "開発エージェント・MCP",
-        "importance": "tech",
-        "importanceLabel": "技術解説",
-        "summary": "Writing code got faster. The work around it didn't. See how you can plan, write code, review changes, and investigate production issues with GitHub Copilot, and what work still needs your judgment. The post Beyond code generation: A developer&#8217;s guide...",
-        "impactForStaff": "GitHub公式AIブログ「Beyond code generation: A developer&#8217;s guide to agentic engineering」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-        "recommendedFor": [
-          "全社員",
-          "エンジニア",
-          "テックリード"
-        ],
-        "sourceName": "GitHub Blog (AI & ML) Official Feed",
-        "sourceUrl": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
-        "tags": [
-          "GitHub",
-          "AI Coding",
-          "開発ワークフロー",
-          "技術解説"
-        ],
-        "isLiveSynced": true
-      },
-      {
-        "id": "live-mistral-build-with-studio",
-        "title": "Mistral AI: Le Chonk brings the brains. Studio puts it to work.",
-        "date": "2026/11/05",
-        "category": "model",
-        "categoryLabel": "基盤モデル・LLM",
         "importance": "official",
         "importanceLabel": "公式発表",
-        "summary": "Build and deploy enterprise agents, workflows and apps faster with Mistral Studio and Le Chonk full control over your models, data and infrastructure.",
-        "impactForStaff": "Mistral AIの公式発表「Le Chonk brings the brains. Studio puts it to work.」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
+        "summary": "Talk with your agents in a realtime voice call on desktop, web, and iOS.",
+        "impactForStaff": "Cursorの公式アップデート「Voice Chat with Agents」。AIエディタの新機能と開発ワークフロー改善の観点で確認します。",
         "recommendedFor": [
-          "エンジニア",
-          "アーキテクト",
-          "セキュリティ担当"
+          "全社員",
+          "エンジニア"
         ],
-        "sourceName": "Mistral AI Official Feed",
-        "sourceUrl": "https://mistral.ai/news/build-with-studio/",
+        "sourceName": "Cursor Official Feed",
+        "sourceUrl": "https://cursor.com/changelog/voice-chat",
         "tags": [
-          "Mistral AI",
-          "Open Weights",
-          "基盤モデル",
+          "Cursor",
+          "AI Coding",
+          "開発エージェント",
           "公式発表"
         ],
         "isLiveSynced": true
@@ -2158,31 +2743,6 @@
           "Plugins",
           "公式ブログ"
         ]
-      },
-      {
-        "id": "live-mistral-mistral-large-4-oss",
-        "title": "Mistral AI: Le Chonk: Built for Coders, Trusted by Defenders.",
-        "date": "2026/10/29",
-        "category": "model",
-        "categoryLabel": "基盤モデル・LLM",
-        "importance": "official",
-        "importanceLabel": "公式発表",
-        "summary": "The weights of Mistral Large 4 (Le Chonk) are now open. A 1T parameter multimodal model, and best open-weight model for coding, trained in Europe.",
-        "impactForStaff": "Mistral AIの公式発表「Le Chonk: Built for Coders, Trusted by Defenders.」。オープンウェイトモデルや高効率推論基盤の技術動向として確認します。",
-        "recommendedFor": [
-          "エンジニア",
-          "アーキテクト",
-          "セキュリティ担当"
-        ],
-        "sourceName": "Mistral AI Official Feed",
-        "sourceUrl": "https://mistral.ai/news/mistral-large-4-oss/",
-        "tags": [
-          "Mistral AI",
-          "Open Weights",
-          "基盤モデル",
-          "公式発表"
-        ],
-        "isLiveSynced": true
       },
       {
         "id": "news-20261005-langchain-own-your-intelligence",
@@ -2373,7 +2933,7 @@
           "管理者"
         ],
         "sourceName": "MightyLINK AI推進窓口",
-        "sourceUrl": "https://kanta13jp1.github.io/ai-park/preflight",
+        "sourceUrl": "https://portal.ai-park.workers.dev/preflight",
         "tags": [
           "品質ゲート",
           "手動UAT",
@@ -2396,7 +2956,7 @@
           "フィードバック投稿者"
         ],
         "sourceName": "MightyLINK AI推進窓口",
-        "sourceUrl": "https://kanta13jp1.github.io/ai-park/feedback-todo",
+        "sourceUrl": "https://portal.ai-park.workers.dev/feedback-todo",
         "tags": [
           "ToDoボード",
           "フィルター",
@@ -2473,7 +3033,7 @@
           "エンジニア"
         ],
         "sourceName": "MightyLINK AI推進窓口",
-        "sourceUrl": "https://kanta13jp1.github.io/ai-park/guide",
+        "sourceUrl": "https://portal.ai-park.workers.dev/guide",
         "tags": [
           "Antigravity",
           "導入ガイド",
@@ -2851,7 +3411,7 @@
           "バックオフィス"
         ],
         "sourceName": "MightyLINK AI推進窓口",
-        "sourceUrl": "https://kanta13jp1.github.io/ai-park/learning",
+        "sourceUrl": "https://portal.ai-park.workers.dev/learning",
         "tags": [
           "学習コンテンツ",
           "初級編チートシート",
@@ -2894,9 +3454,9 @@
     ]
   },
   "gcpUsageFallback": {
-    "updatedAt": "2026-11-23T04:39:12.993Z",
-    "syncedAt": "2026-11-23 13:39",
-    "dataSource": "Google Cloud Billing & Cloud Logging Live Verified (2026/10/05 確定)",
+    "updatedAt": "2026-12-10T18:11:58.015Z",
+    "syncedAt": "2026-12-11 03:11",
+    "dataSource": "Google Cloud Logging & Monitoring 実測同期（Billing は 11/27 確定保護）",
     "isLive": true,
     "gcpInfo": {
       "org": "ml-mightylink.com",
@@ -2904,107 +3464,341 @@
       "projectId": "antigravity-pj-xxxxxx",
       "billingAccountId": "012EB1-xxxxxx-xxxxxx",
       "totalCreditJpy": 47813,
-      "remainingCreditJpy": 32352.49,
-      "totalSpentJpy": 15460.51,
-      "grossCostJpy": 22900,
-      "costReductionJpy": 22900,
+      "remainingCreditJpy": 19745.72,
+      "totalSpentJpy": 28067.28,
+      "grossCostJpy": 56100,
+      "costReductionJpy": 56100,
       "netCostJpy": 0,
       "totalCreditUsd": 318.75,
-      "remainingCreditUsd": 215.68,
-      "totalSpentUsd": 103.07,
-      "grossCostUsd": 152.67,
+      "remainingCreditUsd": 131.64,
+      "totalSpentUsd": 187.11,
+      "grossCostUsd": 374,
       "trialDaysTotal": 90,
-      "trialDaysLeft": 38,
+      "trialDaysLeft": 20,
       "trialEndDate": "2026-12-31",
       "monthlyBudgetUsd": 50,
       "billingAccountStatus": "ACTIVE",
       "currencyCode": "JPY",
-      "bigQueryExportDataset": "mighty-link-ai-connect-xxxxxx:gcp_billing_export",
-      "bigQueryConnected": true
+      "bigQueryExportDataset": "antigravity-pj-xxxxxx:gcp_billing_export",
+      "bigQueryConnected": false,
+      "baselineDate": "2026-12-10",
+      "baselineRemainingCreditJpy": 19745.72,
+      "baselineTotalSpentJpy": 28067.28,
+      "baselineGrossCostJpy": 56100
     },
     "summary": {
-      "totalRequests": 1840,
-      "totalTokens": 38400000,
-      "activeUsers": 2,
-      "totalUsers": 2
+      "totalRequests": 2001,
+      "totalTokens": 39124500,
+      "activeUsers": 3,
+      "totalUsers": 3
     },
     "dailyHistory": [
       {
-        "date": "09/25",
+        "date": "11/12",
+        "isoDate": "2026-11-12",
         "requests": 0,
         "tokens": 0,
         "costUsd": 0,
-        "costJpy": 0
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       },
       {
-        "date": "09/26",
+        "date": "11/13",
+        "isoDate": "2026-11-13",
         "requests": 0,
         "tokens": 0,
         "costUsd": 0,
-        "costJpy": 0
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       },
       {
-        "date": "09/27",
+        "date": "11/14",
+        "isoDate": "2026-11-14",
         "requests": 0,
         "tokens": 0,
         "costUsd": 0,
-        "costJpy": 0
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       },
       {
-        "date": "09/28",
+        "date": "11/15",
+        "isoDate": "2026-11-15",
         "requests": 0,
         "tokens": 0,
         "costUsd": 0,
-        "costJpy": 0
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       },
       {
-        "date": "09/29",
+        "date": "11/16",
+        "isoDate": "2026-11-16",
         "requests": 0,
         "tokens": 0,
         "costUsd": 0,
-        "costJpy": 0
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       },
       {
-        "date": "09/30",
-        "requests": 120,
-        "tokens": 2500000,
-        "costUsd": 4.74,
-        "costJpy": 711
+        "date": "11/17",
+        "isoDate": "2026-11-17",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       },
       {
-        "date": "10/01",
-        "requests": 1560,
-        "tokens": 32500000,
-        "costUsd": 38.79,
-        "costJpy": 5818
+        "date": "11/18",
+        "isoDate": "2026-11-18",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       },
       {
-        "date": "10/02",
-        "requests": 640,
-        "tokens": 12800000,
-        "costUsd": 16.33,
-        "costJpy": 2450
+        "date": "11/19",
+        "isoDate": "2026-11-19",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       },
       {
-        "date": "10/03",
-        "requests": 1420,
-        "tokens": 28400000,
-        "costUsd": 45.47,
-        "costJpy": 6820
+        "date": "11/20",
+        "isoDate": "2026-11-20",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       },
       {
-        "date": "10/04",
-        "requests": 1680,
-        "tokens": 33600000,
-        "costUsd": 52.08,
-        "costJpy": 7812
+        "date": "11/21",
+        "isoDate": "2026-11-21",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "11/22",
+        "isoDate": "2026-11-22",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "11/23",
+        "isoDate": "2026-11-23",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "11/24",
+        "isoDate": "2026-11-24",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "11/25",
+        "isoDate": "2026-11-25",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "11/26",
+        "isoDate": "2026-11-26",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "11/27",
+        "isoDate": "2026-11-27",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "11/28",
+        "isoDate": "2026-11-28",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "11/29",
+        "isoDate": "2026-11-29",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "11/30",
+        "isoDate": "2026-11-30",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/01",
+        "isoDate": "2026-12-01",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/02",
+        "isoDate": "2026-12-02",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/03",
+        "isoDate": "2026-12-03",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/04",
+        "isoDate": "2026-12-04",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/05",
+        "isoDate": "2026-12-05",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/06",
+        "isoDate": "2026-12-06",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/07",
+        "isoDate": "2026-12-07",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/08",
+        "isoDate": "2026-12-08",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/09",
+        "isoDate": "2026-12-09",
+        "requests": 205,
+        "tokens": 922500,
+        "costUsd": 4.92,
+        "costJpy": 738,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/10",
+        "isoDate": "2026-12-10",
+        "requests": 403,
+        "tokens": 1813500,
+        "costUsd": 9.67,
+        "costJpy": 1451,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
+      },
+      {
+        "date": "12/11",
+        "isoDate": "2026-12-11",
+        "requests": 0,
+        "tokens": 0,
+        "costUsd": 0,
+        "costJpy": 0,
+        "source": "cloud_monitoring",
+        "isEstimatedCost": true
       }
     ],
     "users": [
       {
         "id": "U-01",
-        "name": "利用者A",
-        "email": "k***@ml-mightylink.com",
+        "name": "梅澤",
+        "email": "k-***@ml-mightylink.com",
         "department": "社内",
         "role": "Agent Platform ユーザー",
         "requestCount": 1620,
@@ -3015,12 +3809,12 @@
         "costJpy": 5280,
         "lastActive": "2026/10/03 11:45",
         "status": "active",
-        "primaryModel": "Agent Platform (Gemini 3.8 Flash / 3.1 Pro)"
+        "primaryModel": "Vertex AI (10/05 時点参考値)"
       },
       {
         "id": "U-02",
-        "name": "利用者B",
-        "email": "k***@ml-mightylink.com",
+        "name": "小林",
+        "email": "ko***@ml-mightylink.com",
         "department": "社内",
         "role": "Agent Platform ユーザー",
         "requestCount": 220,
@@ -3031,17 +3825,37 @@
         "costJpy": 538,
         "lastActive": "2026/10/01 18:20",
         "status": "active",
-        "primaryModel": "Agent Platform (Gemini 3.1 Pro)"
+        "primaryModel": "Vertex AI (10/05 時点参考値)"
+      },
+      {
+        "id": "U-03",
+        "name": "但木",
+        "email": "h-***@ml-mightylink.com",
+        "department": "社内",
+        "role": "Agent Platform ユーザー",
+        "requestCount": 161,
+        "inputTokens": 611800,
+        "outputTokens": 112700,
+        "totalTokens": 724500,
+        "costUsd": 3.86,
+        "costJpy": 579,
+        "lastActive": "2026/12/10 20:39",
+        "status": "active",
+        "primaryModel": "gemini-3.8-flash",
+        "auditLogRequestCount": 161,
+        "metricsSource": "audit_log",
+        "isEstimatedCost": true
       }
     ],
-    "syncMode": "snapshot_verified",
-    "syncModeLabel": "実機コンソール確定検証同期（保護中）",
+    "syncMode": "api_live",
+    "syncModeLabel": "完全API自動同期中",
     "syncDetails": {
       "authVerified": true,
       "projectId": "antigravity-pj-xxxxxx",
       "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-      "lastAuditCheck": "2026-11-23 13:39",
+      "lastAuditCheck": "2026-12-11 03:11",
       "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)"
-    }
+    },
+    "dailyHistorySource": "cloud_monitoring"
   }
 }

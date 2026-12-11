@@ -37,7 +37,7 @@ jobs:
             echo "GOOGLE_CHAT_WEBHOOK_URL が未設定のため通知をスキップします"
             exit 0
           fi
-          SITE="https://${GITHUB_REPOSITORY_OWNER}.github.io/ai-park"
+          SITE="https://portal.ai-park.workers.dev"
           if [ "$IS_IDEA" = "true" ]; then KIND=idea; PAGE="$SITE/idea-board"
           elif [ "$IS_AMBASSADOR" = "true" ]; then KIND=ambassador; PAGE="$SITE/ambassadors"
           elif [ "$IS_PROJECT" = "true" ]; then KIND=project; PAGE="$SITE/ai-projects"

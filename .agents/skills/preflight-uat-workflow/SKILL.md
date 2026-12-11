@@ -152,7 +152,7 @@ gh run watch <run_id> --exit-status
 - **デプロイ完了ハードゲート（先行ブラウザ検証の禁止）**: `gh run watch` がバックグラウンド実行になった場合は、同一ターンで `browser` サブエージェントを起動せず、完了通知を待って `status: completed`・`conclusion: success`・`headSha === push したコミット SHA` を確認してから Step 6 へ進む。
 
 ### Step 6: ブラウザ実機検証 & ユーザーへの報告・サインオフ
-1. Step 5 のデプロイ成功を確認後、組み込み `browser` サブエージェントを用いて、本番正規 URL（`next.config.ts` の `trailingSlash: true` に合わせた **末尾 `/` 付き** ＋ `?cachebust=<timestamp>`、例: `https://kanta13jp1.github.io/ai-park/azure-info/?cachebust=...`）へアクセスする。今回のコミットで新たに追加した DOM マーカー（新属性・新クラス・新ラベル等）が実画面に反映されていることを最初に確認し、旧キャッシュ検証による誤判定を防ぐ。あわせて末尾 `/` なし URL の解決および 404 パスでの Hydration エラー 0 件も点検する（なお `BROWSER_HOST_FACTS` の `latest_screenshot` が 404 画面で上書きされないよう、末尾なし／404 の点検は対象画面の最終レイアウト撮影より前に実施する）。
+1. Step 5 のデプロイ成功を確認後、組み込み `browser` サブエージェントを用いて、本番正規 URL（`next.config.ts` の `trailingSlash: true` に合わせた **末尾 `/` 付き** ＋ `?cachebust=<timestamp>`、例: `https://portal.ai-park.workers.dev/azure-info/?cachebust=...`）へアクセスする。今回のコミットで新たに追加した DOM マーカー（新属性・新クラス・新ラベル等）が実画面に反映されていることを最初に確認し、旧キャッシュ検証による誤判定を防ぐ。あわせて末尾 `/` なし URL の解決および 404 パスでの Hydration エラー 0 件も点検する（なお `BROWSER_HOST_FACTS` の `latest_screenshot` が 404 画面で上書きされないよう、末尾なし／404 の点検は対象画面の最終レイアウト撮影より前に実施する）。
 2. `1280x800` と `768x1024` の両解像度で、HTTP 200・ルート固有 `document.title`・`ConsoleErrors: 0`・水平オーバーフローなし・`HeroBanner` `Search ⌘K` と `<h1>` の非重複・主要ボタンの折り返し／非クリップ・WAI-ARIA 動作を実測する。
 3. 検証結果は `BROWSER_HOST_FACTS`（訪問オリジン・最新スクリーンショット）と照合し、スクリーンショットを目視確認したうえで各小項目の点検根拠・合格判定の要約を報告し、サインオフを得る。
 4. **`browser` サブエージェントがコンテキスト予算等で利用不可な場合の `chrome_devtools` MCP フォールバック**:
@@ -220,7 +220,7 @@ gh run watch <run_id> --exit-status
   - 未連携機能に `🚧 工事中` `📋 準備中` `🧪 PoC中` 等の注記が漏れていないか確認する。
   - `preflight-checklist.ts` は `verify-deployment-gate.mjs` の正規表現で解析されるため、①トップレベルは `id` → `name` → `path` → … → `overallStatus: "passed"` → `checks` → `environment` の順、②各評価軸内は `passed: true` → `evidence` → `points` → `subChecks` の順（`{}` を含む `subChecks` より前に `evidence` を置く）、③`evidence` 文字列内にエスケープ引用符 `\"` を含めないこと（`role=tablist` 等と表記）を厳守する。また並行セッションが別機能の UAT を追記し得るため、本文へ固定の総登録件数ハードコードを避ける。
 - **デプロイ後に画面が更新されない場合**:
-  - GitHub Pages / CDN のキャッシュの影響があるため、URLに `?cachebust=<現在時刻>` を付与するか、ブラウザでスーパーリロード（`Ctrl+F5` または `Shift+Reload`）を行う。
+  - Cloudflare CDN / ブラウザキャッシュの影響があるため、URLに `?cachebust=<現在時刻>` を付与するか、ブラウザでスーパーリロード（`Ctrl+F5` または `Shift+Reload`）を行う。
 - **本番 URL で末尾 `/` 付きが 404 になる・`404.html` 上で Hydration エラーが出る場合**:
-  - `.github/workflows/deploy.yml` の `actions/configure-pages@v5` に `static_site_generator: next` を指定すると、`configure-pages` が空白の `next.config.js` を生成して `next.config.ts`（`trailingSlash: true`）を上書きするため、`/<route>.html` 出力へ変わり末尾 `/` 付き URL が 404 になる。`static_site_generator: next` を指定せず `next.config.ts` を正本維持すること。また `Sidebar.tsx` など `usePathname()` を用いるクライアントコンポーネントはハイドレーション完了前（`useSyncExternalStore`）に空文字扱いとし、静的 `404.html` での React Error #418 を防ぐ。
+  - `next.config.ts`（`trailingSlash: true`）が静的エクスポートで維持されているか確認する。また `Sidebar.tsx` など `usePathname()` を用いるクライアントコンポーネントはハイドレーション完了前（`useSyncExternalStore`）に空文字扱いとし、静的 `404.html` での React Error #418 を防ぐ。
 

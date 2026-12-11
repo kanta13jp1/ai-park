@@ -77,7 +77,7 @@ test("generateChatReportText formats 0..1 bestScore as integer percentage and us
   assert.ok(report.includes("(正答率: 80%)"), `Expected 80% score in report, got:\n${report}`);
   assert.ok(report.includes("(正答率: 100%)"), `Expected 100% score in report, got:\n${report}`);
   assert.equal(report.includes("(正答率: 0.8%)"), false, "Must not render decimal bestScore as 0.8%");
-  assert.ok(report.includes("https://kanta13jp1.github.io/ai-park/academy/"));
+  assert.ok(report.includes("https://portal.ai-park.workers.dev/academy/"));
 });
 
 test("academy page calculates quiz completion via PASS_RATE and avoids h4 heading skips", () => {

@@ -2,8 +2,8 @@
 
 社員が実際に見て判断に使う社内ポータルサイトです。AI活用の学習コンテンツ、認定資格の学習ハブ、AIニュースの自動収集、Google Cloud の利用実績ダッシュボードなどを 1 か所に集約しています。
 
-- 公開サイト: https://kanta13jp1.github.io/ai-park/
-- 技術構成: Next.js 16（静的エクスポート `output: "export"`）+ React 19 + TypeScript + Tailwind CSS 4、GitHub Pages へデプロイ
+- 公開サイト: https://portal.ai-park.workers.dev/ （Cloudflare Access による `@ml-mightylink.com` 限定公開）
+- 技術構成: Next.js 16（静的エクスポート `output: "export"`）+ React 19 + TypeScript + Tailwind CSS 4、Cloudflare Workers へデプロイ
 
 > このリポジトリで作業する前に、必ず [AGENTS.md](./AGENTS.md) を読んでください。最重要ルールは「架空の内容を載せない」ことです。確認できていない内容（実在しない人物・部署名、測っていない数値、決まっていない予定など）は、事実のように掲載しません。内容がまだ無いページは工事中表示（`ComingSoonPage`）にします。
 
@@ -86,13 +86,13 @@ npm run check:gate
 npm run build
 ```
 
-`main` への push はそのまま本番（GitHub Pages）へ反映されます。
+`main` への push はそのまま本番（Cloudflare Workers）へ反映されます。
 
 ## 自動化ワークフロー
 
 | ワークフロー | 内容 |
 | --- | --- |
-| `deploy.yml` | GitHub Pages へのデプロイ |
+| `deploy.yml` | Cloudflare Workers へのデプロイ |
 | `sync-ai-news.yml` | AI ニュースデータの定期同期 |
 | `sync-gcp-usage.yml` | GCP Antigravity 利用実績データの定期同期 |
 | `feedback-google-chat.yml` | Issue の Google Chat 通知 |

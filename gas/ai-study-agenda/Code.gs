@@ -17,7 +17,7 @@ const CONFIG = {
   // 何日先までの予定を確認するか
   LOOKAHEAD_DAYS: 60,
   GITHUB_REPO: "kanta13jp1/ai-park",
-  SITE_URL: "https://kanta13jp1.github.io/ai-park",
+  SITE_URL: "https://portal.ai-park.workers.dev",
 };
 
 // アジェンダの目印。説明欄にこれがあれば追加済みとみなす（消すと次回の実行で作り直す）
@@ -100,12 +100,10 @@ function addAgendaToStudySessions() {
 
 /**
  * AI Park の状況（公開 Issue の一覧）を集める（test ラベルは除外）
- * GitHub API を直接呼ぶと Google の共有 IP の上限（403）に当たりやすいため、
- * サイトが公開している park-status.json を優先して読み、失敗したときだけ GitHub API を使う。
+ * Cloudflare Workers 移行に伴い GitHub API から直接取得する。
  */
 function fetchParkStatus_() {
   const sources = [
-    CONFIG.SITE_URL + "/park-status.json",
     "https://api.github.com/repos/" + CONFIG.GITHUB_REPO + "/issues?state=open&per_page=100&sort=created&direction=desc",
   ];
   let issues = null;

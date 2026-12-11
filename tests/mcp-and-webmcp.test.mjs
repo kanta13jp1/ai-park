@@ -169,7 +169,7 @@ test("Stdio MCP server (.agents/plugins/ai-park-mcp/bin/server.mjs) serves tools
     assert.ok(searchRes.structuredContent.totalHits > 0);
     assert.ok(
       searchRes.structuredContent.hits.some((h) =>
-        String(h.url).startsWith("https://kanta13jp1.github.io/ai-park/")
+        String(h.url).startsWith("https://portal.ai-park.workers.dev/")
       )
     );
 

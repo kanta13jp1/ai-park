@@ -453,7 +453,7 @@ export function generateVideoChatReport(
 
   lines.push(
     "",
-    "■ 学習ページ: https://kanta13jp1.github.io/ai-park/antigravity-info/?tab=videos",
+    "■ 学習ページ: https://portal.ai-park.workers.dev/antigravity-info/?tab=videos",
     "━━━━━━━━━━━━━━━━━━━━━"
   );
 

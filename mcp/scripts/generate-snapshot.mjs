@@ -84,7 +84,7 @@ async function main() {
 
   const snapshot = {
     generatedFrom: "kanta13jp1/ai-park SSOT",
-    siteBaseUrl: "https://kanta13jp1.github.io/ai-park",
+    siteBaseUrl: "https://portal.ai-park.workers.dev",
     githubRepo: "kanta13jp1/ai-park",
     routeMetadata: routeMetaMod.ROUTE_METADATA ?? {},
     navigationSections: navMod.navigationSections ?? [],

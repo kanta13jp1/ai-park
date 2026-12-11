@@ -400,7 +400,7 @@ export function OfficialVideoHub({
     const url =
       typeof window !== "undefined"
         ? `${window.location.origin}${window.location.pathname}?tab=videos&v=${encodeURIComponent(videoId)}`
-        : `https://kanta13jp1.github.io/ai-park/antigravity-info/?tab=videos&v=${encodeURIComponent(videoId)}`;
+        : `https://portal.ai-park.workers.dev/antigravity-info/?tab=videos&v=${encodeURIComponent(videoId)}`;
     void handleCopyWithFeedback(`link-${videoId}`, url, "動画の直接リンクをコピーしました。");
   };
 

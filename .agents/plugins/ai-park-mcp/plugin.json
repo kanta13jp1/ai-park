@@ -13,7 +13,7 @@
   "author": {
     "name": "MightyLINK AI推進担当"
   },
-  "homepage": "https://kanta13jp1.github.io/ai-park/mcp-hub/",
+  "homepage": "https://portal.ai-park.workers.dev/mcp-hub/",
   "repository": "https://github.com/kanta13jp1/ai-park",
   "license": "MIT",
   "keywords": ["ai-park", "portal", "github-issues", "mcp-apps", "search"]
