@@ -22,7 +22,7 @@
 // - リリース一覧・ニュース: https://developer.apple.com/news/releases/ ／ https://developer.apple.com/news/
 // - WWDC・動画: https://developer.apple.com/wwdc26/ ／ https://developer.apple.com/videos/
 // - HIG: https://developer.apple.com/design/human-interface-guidelines/
-// - プライバシー: https://developer.apple.com/app-store/user-privacy-and-data-use/ ／
+// - プライバシー: https://developer.apple.com/support/user-privacy-and-data-use/ ／
 //   https://developer.apple.com/documentation/bundleresources/privacy-manifest-files
 // - Small Business Program（手数料 15%）: https://developer.apple.com/app-store/small-business-program/
 // - Swift.org: https://www.swift.org/ ／ https://www.swift.org/getting-started/ ／ https://www.swift.org/packages/
@@ -717,7 +717,7 @@ export const iosFeatures: IosFeature[] = [
     ],
     practicalTip:
       "実際に収集しているデータと申告内容のズレは審査・信頼の両面で問題になります。解析 SDK の追加時は申告もセットで更新します。",
-    docUrl: "https://developer.apple.com/app-store/user-privacy-and-data-use/",
+    docUrl: "https://developer.apple.com/support/user-privacy-and-data-use/",
   },
   {
     id: "security-docs",
