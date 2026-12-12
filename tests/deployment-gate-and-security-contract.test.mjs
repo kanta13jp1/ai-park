@@ -1,0 +1,38 @@
+import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+import test from "node:test";
+
+const rootDir = process.cwd();
+
+test("next.config.ts preserves static export and trailingSlash invariants", () => {
+  const cfg = fs.readFileSync(path.join(rootDir, "next.config.ts"), "utf-8");
+  assert.match(cfg, /output:\s*["']export["']/);
+  assert.match(cfg, /trailingSlash:\s*true/);
+  assert.match(cfg, /unoptimized:\s*true/);
+});
+
+test("deploy.yml runs all 5 CI verification gates for Cloudflare Workers portal", () => {
+  const wf = fs.readFileSync(path.join(rootDir, ".github", "workflows", "deploy.yml"), "utf-8");
+  for (const required of [
+    "npm run lint",
+    "tsc --noEmit",
+    "npm test",
+    "npm run check:gate",
+    "next build --webpack",
+  ]) {
+    assert.ok(wf.includes(required), `Missing required deploy step/command: ${required}`);
+  }
+});
+
+test("verify-deployment-gate.mjs syntax is valid and checks feature-status plus preflight-checklist", () => {
+  const gatePath = path.join(rootDir, "scripts", "verify-deployment-gate.mjs");
+  assert.equal(fs.existsSync(gatePath), true);
+  execFileSync(process.execPath, ["--check", gatePath], { stdio: "pipe" });
+  const src = fs.readFileSync(gatePath, "utf-8");
+  assert.match(src, /feature-status\.ts/);
+  assert.match(src, /preflight-checklist\.ts/);
+  assert.match(src, /process\.exit\(1\)/);
+  assert.match(src, /process\.exit\(0\)/);
+});
