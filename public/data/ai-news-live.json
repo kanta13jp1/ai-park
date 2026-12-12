@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-11T08:58:18.040Z",
-  "lastSyncedAtFormatted": "2026/12/11 17:58:18",
+  "lastSyncedAt": "2026-12-12T05:22:22.187Z",
+  "lastSyncedAtFormatted": "2026/12/12 14:22:22",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 65,
@@ -21,6 +21,253 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-ainews-template-substack-style-c0d3c3f9f64c1b07",
+      "title": "Latent Space: [AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "date": "2026/12/12",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-ainews-template-substack-style-02ee96225573512b",
+      "title": "Latent Space: [AINews] TRACE Act tracks Open Weights Downloads",
+      "date": "2026/12/12",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] TRACE Act tracks Open Weights Downloads」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-copilot-2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "title": "GitHub Copilot: GPT-6.3 Astra in GitHub Copilot",
+      "date": "2026/12/12",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first...",
+      "impactForStaff": "GitHub Copilotの公式アップデート「GPT-6.3 Astra in GitHub Copilot」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-copilot-2026-12-11-two-fixes-to-copilot-usage-reporting-",
+      "title": "GitHub Copilot: Improvements to GitHub Copilot usage reporting",
+      "date": "2026/12/12",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting...",
+      "impactForStaff": "GitHub Copilotの公式アップデート「Improvements to GitHub Copilot usage reporting」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-deepmind-canos-pst-and-canos-switch-easing-power-grid-con",
+      "title": "Google DeepMind: Easing power grid congestion",
+      "date": "2026/12/11",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Easing power grid congestion」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "企画・データ推進"
+      ],
+      "sourceName": "Google DeepMind Official Feed",
+      "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "tags": [
+        "Google DeepMind",
+        "Frontier AI",
+        "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-introducing-gpt-6-3-astra",
+      "title": "OpenAI: Introducing GPT‑6.3 Astra",
+      "date": "2026/12/11",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Introducing GPT‑6.3 Astra」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-mozilla-firefox-security",
+      "title": "OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "date": "2026/12/11",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Mozilla used GPT-6 Cyber to find 146 Firefox bugs」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-training-swarms-part-2",
+      "title": "Hugging Face: Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "date": "2026/12/11",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-hf-s3ream",
+      "title": "Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "date": "2026/12/11",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-claude-code-v21346",
+      "title": "Claude Code: v2.1.346",
+      "date": "2026/12/11",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>sandbox.allowNewRepositories</code> for macOS: with it on, sandboxed commands can clone or create git repositories inside your project</li> <li>Added a warning to <code>claude plugin uninstall</code> and...",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.346」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-openai-codex-rust-v01780-alpha3",
       "title": "OpenAI Codex: 0.178.0-alpha.3",
@@ -46,21 +293,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01771",
-      "title": "OpenAI Codex: 0.177.1",
+      "id": "live-openai-codex-rust-v01773",
+      "title": "OpenAI Codex: 0.177.3",
       "date": "2026/12/11",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<h2>Changelog</h2> <p>Full Changelog: <a class=\"commit-link\" href=\"https://github.com/openai/codex/compare/rust-v0.177.0...rust-v0.177.1\"><tt>rust-v0.177.0...rust-v0.177.1</tt></a></p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.1」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<h2>New Features</h2> <ul> <li>GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6952323396\"...",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.3」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -145,106 +392,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-honoring-human-rights-defenders",
-      "title": "OpenAI: Honoring human rights defenders",
-      "date": "2026/12/10",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Honoring human rights defenders」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-au-privacy-information",
-      "title": "OpenAI: Additional privacy information for Australian users",
-      "date": "2026/12/10",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Additional privacy information for Australian users」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/policies/au-privacy-information",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-open-data-behind-nemotron-models",
-      "title": "Hugging Face: The Open Data Behind Nemotron Models",
-      "date": "2026/12/10",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「The Open Data Behind Nemotron Models」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-google-cloud-neurips",
-      "title": "Hugging Face: Training the next Olmo with Google Cloud TPUs",
-      "date": "2026/12/10",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Training the next Olmo with Google Cloud TPUs」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-github-ai-update-on-the-may-2026-github-security-incident",
       "title": "GitHub Blog (AI & ML): Update on the May 2026 GitHub security incident",
       "date": "2026/12/10",
@@ -295,56 +442,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-lovable",
-      "title": "Latent Space: Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-      "date": "2026/12/10",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space ×...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/lovable/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-decision-models-security",
-      "title": "Latent Space: Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-      "date": "2026/12/10",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/decision-models-security/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-meta-muse-muse-for-small-business-launches-in-australia",
       "title": "Meta Newsroom (Muse): Less busywork, more room to grow: Muse for Small Business launches in Australia",
       "date": "2026/12/10",
@@ -387,54 +484,6 @@
       "tags": [
         "Claude Code",
         "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-10-programmatic-tool-calling-in-github-c",
-      "title": "GitHub Copilot: Programmatic tool calling in GitHub Copilot",
-      "date": "2026/12/10",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub Copilotの公式アップデート「Programmatic tool calling in GitHub Copilot」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-10-github-desktop-4-0-account-aware-auth",
-      "title": "GitHub Copilot: GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-      "date": "2026/12/10",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits...",
-      "impactForStaff": "GitHub Copilotの公式アップデート「GitHub Desktop 4.0: Copilot-assisted and per-account commits」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
         "AI Coding",
         "公式発表"
       ],
@@ -566,30 +615,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-claude-code-v21340",
-      "title": "Claude Code: v2.1.340",
-      "date": "2026/12/08",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>lockedEffortLevel</code> to managed settings, so admins can lock the effort level for their organization</li> <li>Added Google sign-in in <code>/login</code> for organizations that use Vertex AI and are managed...",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.340」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-meta-muse-meet-muse-your-personal-ai-agent-now-in-the-eu",
       "title": "Meta Newsroom (Muse): Meet Muse: Your Personal AI Agent, Now in the EU",
       "date": "2026/12/07",
@@ -709,31 +734,6 @@
         "Mistral AI",
         "Open Weights",
         "基盤モデル",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-deepmind-cellgemma-predicting-cell-responses-to-help-acce",
-      "title": "Google DeepMind: CellGemma: Predicting cell responses to help accelerate cancer research",
-      "date": "2026/12/01",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Google DeepMindの最新知能・推論モデル「CellGemma: Predicting cell responses to help accelerate cancer research」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "企画・データ推進"
-      ],
-      "sourceName": "Google DeepMind Official Feed",
-      "sourceUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "tags": [
-        "Google DeepMind",
-        "Frontier AI",
-        "Gemini",
         "公式発表"
       ],
       "isLiveSynced": true
