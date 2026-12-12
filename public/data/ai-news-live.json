@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-12T05:22:22.187Z",
-  "lastSyncedAtFormatted": "2026/12/12 14:22:22",
+  "lastSyncedAt": "2026-12-12T21:44:15.503Z",
+  "lastSyncedAtFormatted": "2026/12/13 6:44:15",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 65,
@@ -72,6 +72,78 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-openai-codex-rust-v01780-alpha5",
+      "title": "OpenAI Codex: 0.178.0-alpha.5",
+      "date": "2026/12/12",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.178.0-alpha.5</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.178.0-alpha.5」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01780-alpha4",
+      "title": "OpenAI Codex: 0.178.0-alpha.4",
+      "date": "2026/12/12",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.178.0-alpha.4</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.178.0-alpha.4」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-copilot-2026-12-12-decision-models-in-github-copilot-cli",
+      "title": "GitHub Copilot: Decision models in GitHub Copilot",
+      "date": "2026/12/12",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub Copilotの公式アップデート「Decision models in GitHub Copilot」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-github-copilot-2026-12-11-gpt-6-3-astra-in-github-copilot",
       "title": "GitHub Copilot: GPT-6.3 Astra in GitHub Copilot",
       "date": "2026/12/12",
@@ -87,30 +159,6 @@
       ],
       "sourceName": "GitHub Copilot Official Feed",
       "sourceUrl": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-11-two-fixes-to-copilot-usage-reporting-",
-      "title": "GitHub Copilot: Improvements to GitHub Copilot usage reporting",
-      "date": "2026/12/12",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting...",
-      "impactForStaff": "GitHub Copilotの公式アップデート「Improvements to GitHub Copilot usage reporting」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
       "tags": [
         "GitHub Copilot",
         "GitHub",
@@ -263,54 +311,6 @@
       "tags": [
         "Claude Code",
         "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01780-alpha3",
-      "title": "OpenAI Codex: 0.178.0-alpha.3",
-      "date": "2026/12/11",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.178.0-alpha.3</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.178.0-alpha.3」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01773",
-      "title": "OpenAI Codex: 0.177.3",
-      "date": "2026/12/11",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>New Features</h2> <ul> <li>GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (<a class=\"issue-link js-issue-link\" data-error-text=\"Failed to load title\" data-id=\"6952323396\"...",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.177.3」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
         "AI Coding",
         "公式発表"
       ],
