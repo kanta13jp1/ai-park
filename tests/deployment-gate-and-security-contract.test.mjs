@@ -36,3 +36,14 @@ test("verify-deployment-gate.mjs syntax is valid and checks feature-status plus 
   assert.match(src, /process\.exit\(1\)/);
   assert.match(src, /process\.exit\(0\)/);
 });
+
+test("verify-deployment-gate.mjs enforces forbidden production badges and disclaimer keywords", () => {
+  const gatePath = path.join(rootDir, "scripts", "verify-deployment-gate.mjs");
+  const src = fs.readFileSync(gatePath, "utf-8");
+  for (const badge of ["稼働中", "公開中", "正式運用", "本番稼働", "NEW", "β版"]) {
+    assert.ok(src.includes(badge), `Missing forbidden badge rule: ${badge}`);
+  }
+  for (const kw of ["工事中", "準備中", "PoC", "サンプル"]) {
+    assert.ok(src.includes(kw), `Missing disclaimer keyword: ${kw}`);
+  }
+});
