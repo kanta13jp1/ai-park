@@ -47,3 +47,10 @@ test("verify-deployment-gate.mjs enforces forbidden production badges and discla
     assert.ok(src.includes(kw), `Missing disclaimer keyword: ${kw}`);
   }
 });
+
+test('tsconfig.json enforces strict type checking and deployment gate avoids ts suppressions', () => {
+  const tsconfig = JSON.parse(fs.readFileSync(path.join(rootDir, 'tsconfig.json'), 'utf-8'));
+  assert.equal(tsconfig.compilerOptions?.strict, true);
+  const gateSrc = fs.readFileSync(path.join(rootDir, 'scripts', 'verify-deployment-gate.mjs'), 'utf-8');
+  assert.equal(/@ts-(?:ignore|nocheck)/.test(gateSrc), false);
+});
