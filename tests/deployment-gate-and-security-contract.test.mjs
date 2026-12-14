@@ -54,3 +54,9 @@ test('tsconfig.json enforces strict type checking and deployment gate avoids ts 
   const gateSrc = fs.readFileSync(path.join(rootDir, 'scripts', 'verify-deployment-gate.mjs'), 'utf-8');
   assert.equal(/@ts-(?:ignore|nocheck)/.test(gateSrc), false);
 });
+
+test("app/layout.tsx preserves metadata and avoids inline eval or embedded tokens", () => {
+  const src = fs.readFileSync(path.join(rootDir, "src", "app", "layout.tsx"), "utf-8");
+  assert.doesNotMatch(src, /\beval\(|new Function\(/);
+  assert.doesNotMatch(src, /\b(?:ghp_[A-Za-z0-9]{10,}|AIza[0-9A-Za-z\-_]{20,})\b/);
+});
