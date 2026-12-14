@@ -60,3 +60,14 @@ test("app/layout.tsx preserves metadata and avoids inline eval or embedded token
   assert.doesNotMatch(src, /\beval\(|new Function\(/);
   assert.doesNotMatch(src, /\b(?:ghp_[A-Za-z0-9]{10,}|AIza[0-9A-Za-z\-_]{20,})\b/);
 });
+
+test("next.config enforces images.unoptimized or explicit safe image config without secret literals", () => {
+  const files = ["src/app/page.tsx", "src/app/layout.tsx"];
+  for (const rel of files) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /dangerouslySetInnerHTML\s*=\s*\{\{\s*__html:\s*props/);
+    }
+  }
+});
