@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T10:42:47.356Z",
-  "syncedAt": "2026-12-13 19:42",
+  "updatedAt": "2026-12-14T11:27:57.389Z",
+  "syncedAt": "2026-12-14 20:27",
   "dataSource": "Google Cloud Logging & Monitoring 実測同期（Billing は 11/27 確定保護）",
   "isLive": true,
   "gcpInfo": {
@@ -19,7 +19,7 @@
     "totalSpentUsd": 187.11,
     "grossCostUsd": 374,
     "trialDaysTotal": 90,
-    "trialDaysLeft": 18,
+    "trialDaysLeft": 17,
     "trialEndDate": "2026-12-31",
     "monthlyBudgetUsd": 50,
     "billingAccountStatus": "ACTIVE",
@@ -38,16 +38,6 @@
     "totalUsers": 3
   },
   "dailyHistory": [
-    {
-      "date": "11/14",
-      "isoDate": "2026-11-14",
-      "requests": 0,
-      "tokens": 0,
-      "costUsd": 0,
-      "costJpy": 0,
-      "source": "cloud_monitoring",
-      "isEstimatedCost": true
-    },
     {
       "date": "11/15",
       "isoDate": "2026-11-15",
@@ -337,6 +327,16 @@
       "costJpy": 15,
       "source": "cloud_monitoring",
       "isEstimatedCost": true
+    },
+    {
+      "date": "12/14",
+      "isoDate": "2026-12-14",
+      "requests": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "costJpy": 0,
+      "source": "cloud_monitoring",
+      "isEstimatedCost": true
     }
   ],
   "users": [
@@ -398,7 +398,7 @@
     "authVerified": true,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-13 19:42",
+    "lastAuditCheck": "2026-12-14 20:27",
     "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)"
   },
   "dailyHistorySource": "cloud_monitoring"
