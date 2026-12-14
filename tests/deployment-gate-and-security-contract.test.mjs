@@ -71,3 +71,13 @@ test("next.config enforces images.unoptimized or explicit safe image config with
     }
   }
 });
+
+test("app layout and page avoid hardcoded localhost URLs and eval sinks", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /http:\/\/localhost:\d+|\beval\s*\(|new Function\s*\(/);
+    }
+  }
+});
