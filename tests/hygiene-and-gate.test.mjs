@@ -53,3 +53,14 @@ test("Deployment quality gate (verify-deployment-gate.mjs) passes cleanly", () =
   });
   assert.match(stdout, /品質ゲート通過/);
 });
+
+test("Public JSON datasets under public/data parse cleanly without UTF-8 BOM", () => {
+  const dataDir = path.join(rootDir, "public", "data");
+  const jsonFiles = walkFiles(dataDir, (n) => n.endsWith(".json"));
+  assert.ok(jsonFiles.length > 0, "Expected public/data JSON files");
+  for (const file of jsonFiles) {
+    const raw = fs.readFileSync(file, "utf8");
+    assert.ok(!raw.startsWith("\uFEFF"), `${path.relative(rootDir, file)} must not have UTF-8 BOM`);
+    JSON.parse(raw);
+  }
+});
