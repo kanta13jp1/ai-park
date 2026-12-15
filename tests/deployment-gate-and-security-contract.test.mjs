@@ -81,3 +81,13 @@ test("app layout and page avoid hardcoded localhost URLs and eval sinks", () => 
     }
   }
 });
+
+test("app layout and page avoid document.write and hardcoded secret prefixes", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /document\.write\s*\(|ghp_[A-Za-z0-9]{15,}|AIza[0-9A-Za-z_-]{20,}/);
+    }
+  }
+});
