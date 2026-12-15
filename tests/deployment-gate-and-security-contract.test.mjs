@@ -91,3 +91,13 @@ test("app layout and page avoid document.write and hardcoded secret prefixes", (
     }
   }
 });
+
+test("app layout and page avoid eval calls and stripe live keys", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /\beval\s*\(|sk_live_[A-Za-z0-9]{12,}/);
+    }
+  }
+});
