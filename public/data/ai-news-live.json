@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-14T07:26:59.836Z",
-  "lastSyncedAtFormatted": "2026/12/14 16:26:59",
+  "lastSyncedAt": "2026-12-15T09:40:32.727Z",
+  "lastSyncedAtFormatted": "2026/12/15 18:40:32",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 65,
@@ -21,6 +21,228 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-ainews-template-substack-style-6ccd999f58f86e89",
+      "title": "Latent Space: [AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+      "date": "2026/12/15",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01790-alpha3",
+      "title": "OpenAI Codex: 0.179.0-alpha.3",
+      "date": "2026/12/15",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.179.0-alpha.3</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.179.0-alpha.3」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-norad-tracks-santa-2026",
+      "title": "OpenAI: OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "date": "2026/12/14",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/norad-tracks-santa-2026",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-meet-skydive",
+      "title": "OpenAI: Meet Skydive",
+      "date": "2026/12/14",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Meet Skydive」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/meet-skydive",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-preserving-human-understanding",
+      "title": "OpenAI: Preserving human understanding in the age of superintelligence",
+      "date": "2026/12/14",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Preserving human understanding in the age of superintelligence」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/preserving-human-understanding",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-programmatic-inference",
+      "title": "Hugging Face: Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "date": "2026/12/14",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Programmatic Inference: Compiling Requests into Self-Verifying Programs」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-figma-workflow-lab-mcp",
+      "title": "Figma Blog: Workflow lab: From existing code to editable designs with MCP",
+      "date": "2026/12/14",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Figma’s MCP server lets coding agents create and edit designs on the canvas. See how one engineer uses it to bring an existing app into Figma and guide Codex through an onboarding redesign.",
+      "impactForStaff": "Figma公式ブログ「Workflow lab: From existing code to editable designs with MCP」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
+      "recommendedFor": [
+        "デザイナー",
+        "フロントエンド開発者",
+        "プロダクトマネージャー"
+      ],
+      "sourceName": "Figma Blog Official Feed",
+      "sourceUrl": "https://www.figma.com/blog/workflow-lab-mcp/",
+      "tags": [
+        "Figma",
+        "UI/UX",
+        "Design System",
+        "デザイン連携"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-claude-code-v21347",
+      "title": "Claude Code: v2.1.347",
+      "date": "2026/12/14",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>/eval-builder</code> (beta on paid Claude plans) to test <code>/code-review</code> on your past pull requests and see if a <code>REVIEW.md</code> change helps</li> <li>Added a prompt to allow an action that auto...",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.347」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01800-alpha1",
+      "title": "OpenAI Codex: rust-v0.180.0-alpha.1",
+      "date": "2026/12/14",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.180.0-alpha.1</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.180.0-alpha.1」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-ainews-template-substack-style-c0d3c3f9f64c1b07",
       "title": "Latent Space: [AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
@@ -43,79 +265,6 @@
         "AI Engineering",
         "Agentic AI",
         "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-ainews-template-substack-style-02ee96225573512b",
-      "title": "Latent Space: [AINews] TRACE Act tracks Open Weights Downloads",
-      "date": "2026/12/12",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] TRACE Act tracks Open Weights Downloads」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01780-alpha5",
-      "title": "OpenAI Codex: 0.178.0-alpha.5",
-      "date": "2026/12/12",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.178.0-alpha.5</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.178.0-alpha.5」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01780-alpha4",
-      "title": "OpenAI Codex: 0.178.0-alpha.4",
-      "date": "2026/12/12",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.178.0-alpha.4</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.178.0-alpha.4」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
       ],
       "isLiveSynced": true
     },
@@ -193,56 +342,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-introducing-gpt-6-3-astra",
-      "title": "OpenAI: Introducing GPT‑6.3 Astra",
-      "date": "2026/12/11",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Introducing GPT‑6.3 Astra」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-mozilla-firefox-security",
-      "title": "OpenAI: How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "date": "2026/12/11",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Mozilla used GPT-6 Cyber to find 146 Firefox bugs」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-huggingface-training-swarms-part-2",
       "title": "Hugging Face: Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "date": "2026/12/11",
@@ -259,31 +358,6 @@
       ],
       "sourceName": "Hugging Face Official Feed",
       "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-hf-s3ream",
-      "title": "Hugging Face: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "date": "2026/12/11",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
       "tags": [
         "Hugging Face",
         "OSS AI",
@@ -362,31 +436,6 @@
         "Google DeepMind",
         "Frontier AI",
         "Gemini",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-investing-in-san-francisco-housing",
-      "title": "OpenAI: Investing in San Francisco",
-      "date": "2026/12/10",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Investing in San Francisco」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
         "公式発表"
       ],
       "isLiveSynced": true
@@ -511,55 +560,6 @@
         "UI/UX",
         "Design System",
         "デザイン連携"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-figma-inside-a-figma-pms-ai-toolkit",
-      "title": "Figma Blog: Inside a Figma PM’s AI toolkit",
-      "date": "2026/12/09",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his team’s experiments became a shared toolkit for other PMs.",
-      "impactForStaff": "Figma公式ブログ「Inside a Figma PM’s AI toolkit」。UI/UXデザインとAI・コード連携のワークフロー改善に参考となる情報です。",
-      "recommendedFor": [
-        "デザイナー",
-        "フロントエンド開発者",
-        "プロダクトマネージャー"
-      ],
-      "sourceName": "Figma Blog Official Feed",
-      "sourceUrl": "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
-      "tags": [
-        "Figma",
-        "UI/UX",
-        "Design System",
-        "デザイン連携"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-claude-code-v21341",
-      "title": "Claude Code: v2.1.341",
-      "date": "2026/12/09",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>customHeadersHelper</code>, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token</li> <li>Fixed sessions starting in auto mode when <code>\"defaultMode\":...",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.341」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
-        "公式発表"
       ],
       "isLiveSynced": true
     },
