@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T05:07:36.785Z",
-  "syncedAt": "2026-12-16 14:07",
+  "updatedAt": "2026-12-16T07:57:13.280Z",
+  "syncedAt": "2026-12-16 16:57",
   "dataSource": "Google Cloud Logging & Monitoring 実測同期（Billing は 12/16 確定保護）",
   "isLive": true,
   "gcpInfo": {
@@ -32,8 +32,8 @@
     "baselineGrossCostJpy": 56100
   },
   "summary": {
-    "totalRequests": 2051,
-    "totalTokens": 39349500,
+    "totalRequests": 2135,
+    "totalTokens": 39727500,
     "activeUsers": 3,
     "totalUsers": 3
   },
@@ -331,10 +331,10 @@
     {
       "date": "12/16",
       "isoDate": "2026-12-16",
-      "requests": 0,
-      "tokens": 0,
-      "costUsd": 0,
-      "costJpy": 0,
+      "requests": 138,
+      "tokens": 621000,
+      "costUsd": 3.31,
+      "costJpy": 497,
       "source": "cloud_monitoring",
       "isEstimatedCost": true
     }
@@ -378,16 +378,16 @@
       "email": "h-***@ml-mightylink.com",
       "department": "社内",
       "role": "Agent Platform ユーザー",
-      "requestCount": 211,
-      "inputTokens": 801800,
-      "outputTokens": 147700,
-      "totalTokens": 949500,
-      "costUsd": 5.06,
-      "costJpy": 759,
-      "lastActive": "2026/12/15 19:14",
+      "requestCount": 295,
+      "inputTokens": 1121000,
+      "outputTokens": 206500,
+      "totalTokens": 1327500,
+      "costUsd": 7.08,
+      "costJpy": 1062,
+      "lastActive": "2026/12/16 15:49",
       "status": "active",
       "primaryModel": "gemini-3.8-flash",
-      "auditLogRequestCount": 211,
+      "auditLogRequestCount": 295,
       "metricsSource": "audit_log",
       "isEstimatedCost": true
     }
@@ -398,7 +398,7 @@
     "authVerified": true,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-16 14:07",
+    "lastAuditCheck": "2026-12-16 16:57",
     "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)"
   },
   "dailyHistorySource": "cloud_monitoring"
