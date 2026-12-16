@@ -91,6 +91,163 @@ export function buildInternalPayload(data, memberDirectory = {}, rawEmailsByMask
   return clone;
 }
 
+export function redactBqIdentifiers(text, projectId = '', billingAccountId = '') {
+  if (typeof text !== 'string' || !text) {
+    return '';
+  }
+  let sanitized = text;
+  if (projectId) {
+    sanitized = sanitized.replaceAll(projectId, 'antigravity-pj-xxxxxx');
+  }
+  if (billingAccountId) {
+    sanitized = sanitized.replaceAll(billingAccountId, '012EB1-xxxxxx-xxxxxx');
+    const underscoredBilling = billingAccountId.replaceAll('-', '_');
+    if (underscoredBilling && underscoredBilling !== billingAccountId) {
+      sanitized = sanitized.replaceAll(underscoredBilling, '012EB1_xxxxxx_xxxxxx');
+    }
+  }
+  return sanitized;
+}
+
+function summarizeBqErrorBody(rawBody, projectId, billingAccountId) {
+  let msg = '';
+  try {
+    const parsed = JSON.parse(rawBody);
+    msg = parsed?.error?.message || rawBody;
+  } catch {
+    msg = rawBody;
+  }
+  return redactBqIdentifiers(String(msg || '').replace(/\s+/g, ' ').trim(), projectId, billingAccountId).slice(0, 240);
+}
+
+export async function queryBigQueryBillingExport(
+  accessToken,
+  bqProjectId,
+  billingAccountId,
+  baselineDate,
+  options = {},
+) {
+  const { fetchImpl = fetch } = options;
+  const authHeaders = { Authorization: `Bearer ${accessToken}` };
+
+  const dsRes = await fetchImpl(
+    `https://bigquery.googleapis.com/bigquery/v2/projects/${bqProjectId}/datasets/gcp_billing_export`,
+    { headers: authHeaders },
+  );
+  if (!dsRes.ok) {
+    const rawBody = await dsRes.text().catch(() => '');
+    return {
+      ok: false,
+      stage: 'dataset',
+      status: dsRes.status,
+      errorSummary: summarizeBqErrorBody(rawBody, bqProjectId, billingAccountId),
+    };
+  }
+  const dsData = await dsRes.json();
+  const location = typeof dsData?.location === 'string' && dsData.location ? dsData.location : undefined;
+
+  const tablesRes = await fetchImpl(
+    `https://bigquery.googleapis.com/bigquery/v2/projects/${bqProjectId}/datasets/gcp_billing_export/tables?maxResults=50`,
+    { headers: authHeaders },
+  );
+  if (!tablesRes.ok) {
+    const rawBody = await tablesRes.text().catch(() => '');
+    return {
+      ok: false,
+      stage: 'tables',
+      status: tablesRes.status,
+      location,
+      errorSummary: summarizeBqErrorBody(rawBody, bqProjectId, billingAccountId),
+    };
+  }
+  const tablesData = await tablesRes.json();
+  const tables = Array.isArray(tablesData?.tables) ? tablesData.tables : [];
+  const preferredTableId = `gcp_billing_export_v1_${String(billingAccountId || '').replace(/-/g, '_')}`;
+  const matched =
+    tables.find((t) => t?.tableReference?.tableId === preferredTableId) ||
+    tables.find((t) => /^gcp_billing_export_v1_[A-Za-z0-9_]+$/.test(t?.tableReference?.tableId || ''));
+
+  const tableId = matched?.tableReference?.tableId;
+  if (!tableId) {
+    return {
+      ok: false,
+      stage: 'no_table',
+      location,
+      tableCount: tables.length,
+    };
+  }
+
+  const tp = matched.timePartitioning;
+  let dateFilter = `WHERE usage_start_time >= TIMESTAMP('${baselineDate}T00:00:00Z')`;
+  if (tp && !tp.field) {
+    dateFilter = `WHERE _PARTITIONTIME >= TIMESTAMP('${baselineDate}T00:00:00Z')`;
+  } else if (tp?.field && /^[A-Za-z_][A-Za-z0-9_]*$/.test(tp.field)) {
+    dateFilter = `WHERE ${tp.field} >= TIMESTAMP('${baselineDate}T00:00:00Z')`;
+  }
+
+  const query = `
+    SELECT
+      SUM(cost) as total_cost,
+      SUM((SELECT COALESCE(SUM(amount), 0) FROM UNNEST(credits))) as total_credits,
+      currency
+    FROM \`${bqProjectId}.gcp_billing_export.${tableId}\`
+    ${dateFilter}
+    GROUP BY currency
+  `;
+
+  const bqRes = await fetchImpl(
+    `https://bigquery.googleapis.com/bigquery/v2/projects/${bqProjectId}/queries`,
+    {
+      method: 'POST',
+      headers: {
+        ...authHeaders,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({
+        query,
+        useLegacySql: false,
+        ...(location ? { location } : {}),
+      }),
+    },
+  );
+
+  if (!bqRes.ok) {
+    const rawBody = await bqRes.text().catch(() => '');
+    return {
+      ok: false,
+      stage: 'query',
+      status: bqRes.status,
+      location,
+      tableId,
+      errorSummary: summarizeBqErrorBody(rawBody, bqProjectId, billingAccountId),
+    };
+  }
+
+  const bqData = await bqRes.json();
+  if (Array.isArray(bqData?.rows) && bqData.rows.length > 0) {
+    const row = bqData.rows[0].f || [];
+    const bqCost = parseFloat(row[0]?.v ?? 0) || 0;
+    const bqCredits = Math.abs(parseFloat(row[1]?.v ?? 0) || 0);
+    const currency = row[2]?.v || 'JPY';
+    return {
+      ok: true,
+      hasRows: true,
+      bqCost,
+      bqCredits,
+      currency,
+      location,
+      tableId,
+    };
+  }
+
+  return {
+    ok: true,
+    hasRows: false,
+    location,
+    tableId,
+  };
+}
+
 export function applyBigQueryBillingDelta(gcpInfo, bqCost, bqCredits) {
   if (!gcpInfo || typeof gcpInfo !== 'object') {
     return gcpInfo;
@@ -700,44 +857,26 @@ export async function syncUsageData() {
         const bqProjectId = BQ_PROJECT_ID;
         const rawBaselineDate = currentData.gcpInfo?.baselineDate || '';
         const baselineDate = /^\d{4}-\d{2}-\d{2}$/.test(rawBaselineDate) ? rawBaselineDate : '2026-12-10';
-        const bqQuery = `
-          SELECT
-            SUM(cost) as total_cost,
-            SUM((SELECT COALESCE(SUM(amount), 0) FROM UNNEST(credits))) as total_credits,
-            currency
-          FROM \`${BQ_PROJECT_ID}.gcp_billing_export.gcp_billing_export_v1_*\`
-          WHERE _PARTITIONDATE >= DATE('${baselineDate}')
-          GROUP BY currency
-        `;
-        const bqRes = await fetch(`https://bigquery.googleapis.com/bigquery/v2/projects/${bqProjectId}/queries`, {
-          method: 'POST',
-          headers: {
-            Authorization: `Bearer ${accessToken}`,
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify({
-            query: bqQuery,
-            useLegacySql: false,
-          }),
-        });
+        const bqResult = await queryBigQueryBillingExport(
+          accessToken,
+          bqProjectId,
+          BILLING_ACCOUNT_ID,
+          baselineDate,
+        );
 
-        if (bqRes.ok) {
-          const bqData = await bqRes.json();
-          if (bqData.rows && bqData.rows.length > 0) {
-            const row = bqData.rows[0].f;
-            const bqCost = parseFloat(row[0].v || 0);
-            const bqCredits = Math.abs(parseFloat(row[1].v || 0));
-            console.log(`[INFO] BigQuery Billing Export Query Success: Cost=${bqCost}, Credits=${bqCredits}`);
-            applyBigQueryBillingDelta(currentData.gcpInfo, bqCost, bqCredits);
-            hasLiveSuccess = true;
-          } else {
-            console.log('[INFO] BigQuery dataset ready. Awaiting initial export table population from Cloud Billing.');
-          }
+        if (bqResult.ok && bqResult.hasRows) {
+          console.log(`[INFO] BigQuery Billing Export Query Success (location=${bqResult.location || 'default'}): Cost=${bqResult.bqCost}, Credits=${bqResult.bqCredits}, Currency=${bqResult.currency}`);
+          applyBigQueryBillingDelta(currentData.gcpInfo, bqResult.bqCost, bqResult.bqCredits);
+          hasLiveSuccess = true;
+        } else if (bqResult.ok) {
+          console.log(`[INFO] BigQuery billing table ready (location=${bqResult.location || 'default'}), 0 rows since ${baselineDate}.`);
+        } else if (bqResult.stage === 'no_table') {
+          console.log(`[INFO] BigQuery dataset ready (location=${bqResult.location || 'default'}, tables=${bqResult.tableCount}). Awaiting initial export table population from Cloud Billing.`);
         } else {
-          console.log(`[INFO] BigQuery billing export table pending or inaccessible (HTTP ${bqRes.status}). Using verified console metrics as fallback.`);
+          console.log(`[INFO] BigQuery billing export ${bqResult.stage} check failed (HTTP ${bqResult.status}, location=${bqResult.location || 'unknown'}): ${bqResult.errorSummary || 'no details'}. Using verified console metrics as fallback.`);
         }
       } catch (bqErr) {
-        console.warn('[WARN] BigQuery check skipped:', bqErr.message);
+        console.warn('[WARN] BigQuery check skipped:', redactBqIdentifiers(bqErr.message, BQ_PROJECT_ID, BILLING_ACCOUNT_ID));
       }
 
       const loggingRes = await fetchAllLoggingEntries(accessToken, PROJECT_ID, filter);

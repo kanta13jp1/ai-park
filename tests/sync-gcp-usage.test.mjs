@@ -10,6 +10,8 @@ import {
   fetchMonitoringTimeSeries,
   maskEmail,
   mergeLoggingEntries,
+  queryBigQueryBillingExport,
+  redactBqIdentifiers,
   resolveAuthSource,
   resolveDisplayName,
   sanitizeForPublish,
@@ -496,4 +498,165 @@ test("fetchMonitoringTimeSeries paginates and handles HTTP failures safely", asy
   });
   assert.equal(errRes.ok, false);
   assert.equal(errRes.status, 403);
+});
+
+test("queryBigQueryBillingExport detects dataset location, discovers exact table without wildcard, and uses _PARTITIONTIME", async () => {
+  const calls = [];
+  const mockFetch = async (url, init = {}) => {
+    calls.push({ url, init });
+    if (url.endsWith("/datasets/gcp_billing_export")) {
+      return { ok: true, status: 200, json: async () => ({ location: "asia-northeast1" }) };
+    }
+    if (url.includes("/datasets/gcp_billing_export/tables")) {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          tables: [
+            {
+              tableReference: { tableId: "gcp_billing_export_v1_012EB1_111111_222222" },
+              timePartitioning: { type: "DAY" },
+            },
+          ],
+        }),
+      };
+    }
+    if (url.endsWith("/queries")) {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          rows: [{ f: [{ v: "1200.5" }, { v: "-1200.5" }, { v: "JPY" }] }],
+        }),
+      };
+    }
+    throw new Error(`Unexpected URL: ${url}`);
+  };
+
+  const res = await queryBigQueryBillingExport(
+    "tok",
+    "real-proj-123",
+    "012EB1-111111-222222",
+    "2026-12-10",
+    { fetchImpl: mockFetch },
+  );
+
+  assert.equal(res.ok, true);
+  assert.equal(res.hasRows, true);
+  assert.equal(res.location, "asia-northeast1");
+  assert.equal(res.tableId, "gcp_billing_export_v1_012EB1_111111_222222");
+  assert.equal(res.bqCost, 1200.5);
+  assert.equal(res.bqCredits, 1200.5);
+  assert.equal(res.currency, "JPY");
+
+  const queryPayload = JSON.parse(calls[2].init.body);
+  assert.equal(queryPayload.location, "asia-northeast1");
+  assert.equal(queryPayload.useLegacySql, false);
+  assert.doesNotMatch(queryPayload.query, /gcp_billing_export_v1_\*/);
+  assert.match(queryPayload.query, /`real-proj-123\.gcp_billing_export\.gcp_billing_export_v1_012EB1_111111_222222`/);
+  assert.match(queryPayload.query, /WHERE _PARTITIONTIME >= TIMESTAMP\('2026-12-10T00:00:00Z'\)/);
+});
+
+test("queryBigQueryBillingExport uses column-partitioned or usage_start_time fallback filters", async () => {
+  const capturedQueries = [];
+  const makeMockFetch = (tableMeta) => async (url, init = {}) => {
+    if (url.endsWith("/datasets/gcp_billing_export")) {
+      return { ok: true, status: 200, json: async () => ({ location: "US" }) };
+    }
+    if (url.includes("/datasets/gcp_billing_export/tables")) {
+      return { ok: true, status: 200, json: async () => ({ tables: [tableMeta] }) };
+    }
+    capturedQueries.push(JSON.parse(init.body).query);
+    return { ok: true, status: 200, json: async () => ({ rows: [] }) };
+  };
+
+  const colRes = await queryBigQueryBillingExport("tok", "p", "012EB1-AAA-BBB", "2026-12-10", {
+    fetchImpl: makeMockFetch({
+      tableReference: { tableId: "gcp_billing_export_v1_012EB1_AAA_BBB" },
+      timePartitioning: { type: "DAY", field: "export_time" },
+    }),
+  });
+  assert.equal(colRes.ok, true);
+  assert.equal(colRes.hasRows, false);
+  assert.match(capturedQueries[0], /WHERE export_time >= TIMESTAMP\('2026-12-10T00:00:00Z'\)/);
+
+  const unpartRes = await queryBigQueryBillingExport("tok", "p", "012EB1-AAA-BBB", "2026-12-10", {
+    fetchImpl: makeMockFetch({
+      tableReference: { tableId: "gcp_billing_export_v1_012EB1_AAA_BBB" },
+    }),
+  });
+  assert.equal(unpartRes.ok, true);
+  assert.equal(unpartRes.hasRows, false);
+  assert.match(capturedQueries[1], /WHERE usage_start_time >= TIMESTAMP\('2026-12-10T00:00:00Z'\)/);
+});
+
+test("queryBigQueryBillingExport reports no_table when dataset has no export tables", async () => {
+  const mockFetch = async (url) => {
+    if (url.endsWith("/datasets/gcp_billing_export")) {
+      return { ok: true, status: 200, json: async () => ({ location: "US" }) };
+    }
+    if (url.includes("/datasets/gcp_billing_export/tables")) {
+      return { ok: true, status: 200, json: async () => ({ tables: [] }) };
+    }
+    throw new Error("Should not call queries endpoint when no table exists");
+  };
+
+  const res = await queryBigQueryBillingExport("tok", "p", "012EB1-AAA-BBB", "2026-12-10", {
+    fetchImpl: mockFetch,
+  });
+  assert.deepEqual(res, {
+    ok: false,
+    stage: "no_table",
+    location: "US",
+    tableCount: 0,
+  });
+});
+
+test("queryBigQueryBillingExport sanitizes project and billing identifiers from HTTP 400/403 errors", async () => {
+  const mockFetch = async (url) => {
+    if (url.endsWith("/datasets/gcp_billing_export")) {
+      return { ok: true, status: 200, json: async () => ({ location: "asia-northeast1" }) };
+    }
+    if (url.includes("/datasets/gcp_billing_export/tables")) {
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          tables: [{ tableReference: { tableId: "gcp_billing_export_v1_012EB1_SECRET_999" } }],
+        }),
+      };
+    }
+    return {
+      ok: false,
+      status: 403,
+      text: async () =>
+        JSON.stringify({
+          error: {
+            message:
+              "Access Denied: Table secret-proj-999:gcp_billing_export.gcp_billing_export_v1_012EB1_SECRET_999 for billing 012EB1-SECRET-999",
+          },
+        }),
+    };
+  };
+
+  const res = await queryBigQueryBillingExport(
+    "tok",
+    "secret-proj-999",
+    "012EB1-SECRET-999",
+    "2026-12-10",
+    { fetchImpl: mockFetch },
+  );
+
+  assert.equal(res.ok, false);
+  assert.equal(res.stage, "query");
+  assert.equal(res.status, 403);
+  assert.equal(res.location, "asia-northeast1");
+  assert.doesNotMatch(res.errorSummary, /secret-proj-999/);
+  assert.doesNotMatch(res.errorSummary, /012EB1-SECRET-999/);
+  assert.doesNotMatch(res.errorSummary, /012EB1_SECRET_999/);
+  assert.match(res.errorSummary, /antigravity-pj-xxxxxx/);
+  assert.equal(
+    redactBqIdentifiers("proj=secret-proj-999 id=012EB1-SECRET-999 tbl=012EB1_SECRET_999", "secret-proj-999", "012EB1-SECRET-999"),
+    "proj=antigravity-pj-xxxxxx id=012EB1-xxxxxx-xxxxxx tbl=012EB1_xxxxxx_xxxxxx",
+  );
 });
