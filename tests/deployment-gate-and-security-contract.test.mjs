@@ -141,3 +141,13 @@ test("app layout and page avoid dangerouslySetInnerHTML and hardcoded AIza keys"
     }
   }
 });
+
+test("app layout and page avoid javascript: hrefs and eval() calls", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /javascript:|eval\s*\(/);
+    }
+  }
+});
