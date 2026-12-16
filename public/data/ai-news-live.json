@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-16T05:40:18.659Z",
-  "lastSyncedAtFormatted": "2026/12/16 14:40:18",
+  "lastSyncedAt": "2026-12-16T16:49:02.066Z",
+  "lastSyncedAtFormatted": "2026/12/17 1:49:02",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,106 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-deepmind-advancing-frontier-cyber-defense-with-gemini-tit",
+      "title": "Google DeepMind: Advancing frontier cyber defense with Gemini Titanium",
+      "date": "2026/12/16",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Advancing frontier cyber defense with Gemini Titanium」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "企画・データ推進"
+      ],
+      "sourceName": "Google DeepMind Official Feed",
+      "sourceUrl": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "tags": [
+        "Google DeepMind",
+        "Frontier AI",
+        "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-deutsche-telekom-iaw",
+      "title": "OpenAI: How Deutsche Telekom turns conversation into connection",
+      "date": "2026/12/16",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Deutsche Telekom turns conversation into connection」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-hugging-face-memo-series-security",
+      "title": "Hugging Face: Hugging Face Memo Series",
+      "date": "2026/12/16",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Hugging Face Memo Series」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-huggingface-tokenizers-v1-release",
+      "title": "Hugging Face: tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "date": "2026/12/16",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「tokenizers v1.0.0: Faster. Correct. Everywhere.」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/tokenizers-v1-release",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-ainews-template-substack-style-bd107cc9b44bc123",
       "title": "Latent Space: [AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
@@ -296,31 +396,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-the-judgement-bubble",
-      "title": "OpenAI: The judgement bubble",
-      "date": "2026/12/15",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「The judgement bubble」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/the-judgement-bubble",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-openai-dynamic-weird-machine-programming",
       "title": "OpenAI: Dynamic Weird Machine Programming",
       "date": "2026/12/15",
@@ -346,77 +421,27 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-enterprise-ai-in-2027",
-      "title": "OpenAI: AI use is accelerating. So is the gap between companies.",
+      "id": "live-openai-the-judgement-bubble",
+      "title": "OpenAI: The judgement bubble",
       "date": "2026/12/15",
       "category": "model",
       "categoryLabel": "基盤モデル・LLM",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「AI use is accelerating. So is the gap between companies.」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「The judgement bubble」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
       "recommendedFor": [
         "全社員",
         "エンジニア",
         "ライター"
       ],
       "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/enterprise-ai-in-2027",
+      "sourceUrl": "https://openai.com/index/the-judgement-bubble",
       "tags": [
         "OpenAI",
         "ChatGPT",
         "Codex",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-nvidia-kumo-labs-tabular-language-prediction-mod",
-      "title": "Hugging Face: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "date": "2026/12/15",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context...」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-ash-on-a-real-robot-arm",
-      "title": "Hugging Face: Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "date": "2026/12/15",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
@@ -612,31 +637,6 @@
         "Claude Code",
         "Anthropic",
         "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-deepmind-canos-pst-and-canos-switch-easing-power-grid-con",
-      "title": "Google DeepMind: Easing power grid congestion",
-      "date": "2026/12/11",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Easing power grid congestion」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "企画・データ推進"
-      ],
-      "sourceName": "Google DeepMind Official Feed",
-      "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "tags": [
-        "Google DeepMind",
-        "Frontier AI",
-        "Gemini",
         "公式発表"
       ],
       "isLiveSynced": true
