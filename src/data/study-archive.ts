@@ -88,7 +88,7 @@ export const weeklyProgressSheet: WeeklyProgressSheetConfig = {
  * - 2026-12-16 開催回: Google Drive 録画リンク
  *   (https://drive.google.com/file/d/1caocPggfxf_v4RndMj5FleZ2mBOxHKXT/view)
  *   および Google Docs 議事メモ
- *   (https://docs.google.com/document/d/1nLT24re7ULuQ2Dv7Gwzlck_9PvJSmPHVqOErQMUsNzE/edit)。
+ *   (https://docs.google.com/document/d/1Wmw1JcqHeb19QBE10WdvK7tneePN18ABlYBO6nXiJlM/edit)。
  * - 2026-11-18 開催回: 梅澤さん共有の Google Drive 録画リンク
  *   (https://drive.google.com/file/d/1xKTSDvNEP1SxIG0NfdeOEObTYP1UoI9I/view?usp=sharing)
  *   および Google Chat「AI勉強会」スペースの次回開催告知（2026-12-16 15:00-16:00）。
@@ -112,7 +112,7 @@ export const studySessions: StudySession[] = [
     videoDriveUrl:
       "https://drive.google.com/file/d/1caocPggfxf_v4RndMj5FleZ2mBOxHKXT/view",
     minutesDocUrl:
-      "https://docs.google.com/document/d/1nLT24re7ULuQ2Dv7Gwzlck_9PvJSmPHVqOErQMUsNzE/edit",
+      "https://docs.google.com/document/d/1Wmw1JcqHeb19QBE10WdvK7tneePN18ABlYBO6nXiJlM/edit",
     nextSession: {
       date: "2027-01-13",
       timeRange: "15:00〜16:00（仮）",
