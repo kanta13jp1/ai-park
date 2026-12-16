@@ -85,12 +85,69 @@ export const weeklyProgressSheet: WeeklyProgressSheetConfig = {
  * 開催回ごとの AI 勉強会アーカイブデータ
  *
  * 出どころメモ（AGENTS.md 準拠）:
+ * - 2026-12-16 開催回: Google Drive 録画リンク
+ *   (https://drive.google.com/file/d/1caocPggfxf_v4RndMj5FleZ2mBOxHKXT/view)
+ *   および Google Docs 議事メモ
+ *   (https://docs.google.com/document/d/1nLT24re7ULuQ2Dv7Gwzlck_9PvJSmPHVqOErQMUsNzE/edit)。
  * - 2026-11-18 開催回: 梅澤さん共有の Google Drive 録画リンク
  *   (https://drive.google.com/file/d/1xKTSDvNEP1SxIG0NfdeOEObTYP1UoI9I/view?usp=sharing)
  *   および Google Chat「AI勉強会」スペースの次回開催告知（2026-12-16 15:00-16:00）。
  * - 公開サイト・公開リポジトリのため、社員の実名・案件の固有名詞・議事メモ本文は記載しない。
  */
 export const studySessions: StudySession[] = [
+  {
+    id: "2026-12-16",
+    roundLabel: "2026年12月回",
+    date: "2026-12-16",
+    timeRange: "15:00〜16:00",
+    title: "Gemini × Antigravity 併用レビュー実践 & AGENTS.md / Skills 活用",
+    summary:
+      "GitHub 開発フロー体験（ステップ 2）の PR レビューでつまずきやすい点をハンズオンで確認し、社内アカウントの Gemini（上位モデル）で指示プロンプトを作成して Antigravity へ実作業を委譲する併用フローや、AGENTS.md・SKILL.md（/learn・フック）の活用法、AI Park の移転先と当月の利用枠仕様を共有しました。",
+    topics: [
+      "GitHub 開発フロー体験（Issue / ブランチ / PR 差分レビュー）のつまずき解消",
+      "社内 Gemini（上位モデル）× Antigravity の併用レビュー・修正フロー実践",
+      "AGENTS.md・SKILL.md（/learn・フック自動化）の使い分けと整理方法",
+      "AI Park 移転先（Cloudflare Access 認証）および当月クレジット上限枠の確認",
+    ],
+    videoDriveUrl:
+      "https://drive.google.com/file/d/1caocPggfxf_v4RndMj5FleZ2mBOxHKXT/view",
+    minutesDocUrl:
+      "https://docs.google.com/document/d/1nLT24re7ULuQ2Dv7Gwzlck_9PvJSmPHVqOErQMUsNzE/edit",
+    nextSession: {
+      date: "2027-01-13",
+      timeRange: "15:00〜16:00（仮）",
+    },
+    tasks: [
+      {
+        step: "継続課題（ステップ 2）",
+        title: "PR 差分レビュー・マージ確認と週次共有",
+        description:
+          "GitHub の Issue → ブランチ → 実装 → PR 作成・差分確認・マージまでを一通り体験し、進捗やつまずきを週次で共有する。",
+      },
+      {
+        step: "推進担当アクション",
+        title: "プライベートリポジトリの PR 差分レビュー手順整理",
+        description:
+          "社内ブラウザ版 Gemini（上位モデル）でプライベートリポジトリの PR 差分（git diff / gh pr diff の .txt 出力添付等）を手軽にレビューする手順をまとめ、Google Chat で共有する。",
+      },
+      {
+        step: "ルール・スキル整備",
+        title: "AGENTS.md / SKILL.md の段階的な蓄積と整理",
+        description:
+          "うまくいった対応や不具合修正のタイミングで /learn や AGENTS.md を更新し、公開前チェックなどの定型手順は SKILL.md やフックにまとめる。",
+        relatedHref: "/skills-hub",
+        relatedLabel: "社内 Skills カタログ",
+      },
+      {
+        step: "次月方針調整（12月中）",
+        title: "2027年1月以降の Antigravity 利用方針・次ステップ相談",
+        description:
+          "当月のクレジット上限枠（上限到達時は自動停止・自動課金なし）を踏まえ、来年1月以降の運用方針と次の学習ステップを Google Chat で相談・決定する。",
+        relatedHref: "/calendar",
+        relatedLabel: "AI Park カレンダー",
+      },
+    ],
+  },
   {
     id: "2026-11-18",
     roundLabel: "2026年11月回",

@@ -38,18 +38,24 @@ function assertAllButtonsHaveTypeButton(source, fileLabel) {
   }
 }
 
-test("study-archive data contains verified 2026-11-18 session, valid Drive/Docs URLs, and no PII", () => {
+test("study-archive data contains verified 2026-12-16 and 2026-11-18 sessions, valid Drive/Docs URLs, and no PII", () => {
   const dataPath = path.join(rootDir, "src", "data", "study-archive.ts");
   const content = fs.readFileSync(dataPath, "utf8");
 
+  assert.match(content, /id:\s*"2026-12-16"/);
+  assert.match(content, /date:\s*"2026-12-16"/);
   assert.match(content, /id:\s*"2026-11-18"/);
   assert.match(content, /date:\s*"2026-11-18"/);
+
+  const decIndex = content.indexOf('id: "2026-12-16"');
+  const novIndex = content.indexOf('id: "2026-11-18"');
+  assert.ok(decIndex !== -1 && novIndex !== -1 && decIndex < novIndex, "Latest 2026-12-16 session must be first in studySessions");
 
   const driveMatches = [...content.matchAll(/https:\/\/drive\.google\.com\/file\/d\/[a-zA-Z0-9_-]+[^\s"']*/g)];
   const docsMatches = [...content.matchAll(/https:\/\/docs\.google\.com\/document\/d\/[a-zA-Z0-9_-]+[^\s"']*/g)];
   const sheetsMatches = [...content.matchAll(/https:\/\/docs\.google\.com\/spreadsheets\/d\/[a-zA-Z0-9_-]+[^\s"']*/g)];
-  assert.ok(driveMatches.length >= 1, "At least one Google Drive video URL should be registered");
-  assert.ok(docsMatches.length >= 1, "At least one Google Docs minutes URL should be registered");
+  assert.ok(driveMatches.length >= 2, "At least two Google Drive video URLs should be registered");
+  assert.ok(docsMatches.length >= 2, "At least two Google Docs minutes URLs should be registered");
   assert.ok(sheetsMatches.length >= 1, "Weekly progress Google Sheets URL should be registered");
   assert.ok(content.includes("toSheetsPreviewUrl"), "toSheetsPreviewUrl helper should be exported");
 
@@ -64,7 +70,7 @@ test("study-archive data contains verified 2026-11-18 session, valid Drive/Docs 
   }
 
   // 社員実名・社員メールアドレス・生電話番号など公開禁止情報が含まれないこと
-  assert.equal(/但木|小林|杉村|藤井/.test(content), false, "Member real names must not appear");
+  assert.equal(/但木|小林|杉村|藤井|牛玖/.test(content), false, "Member real names must not appear");
   assert.equal(/@ml-mightylink\.com/i.test(content), false, "Employee email domain must not appear");
   assert.equal(/\b0\d{1,3}-\d{2,4}-\d{4}\b/.test(content), false, "Raw phone number must not appear");
 });
