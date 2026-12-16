@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-16T16:49:02.066Z",
-  "lastSyncedAtFormatted": "2026/12/17 1:49:02",
+  "lastSyncedAt": "2026-12-16T23:49:53.951Z",
+  "lastSyncedAtFormatted": "2026/12/17 8:49:53",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,31 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-deepmind-introducing-gemini-live-duplex-1-and-gemini-live",
+      "title": "Google DeepMind: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "date": "2026/12/16",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live...」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "企画・データ推進"
+      ],
+      "sourceName": "Google DeepMind Official Feed",
+      "sourceUrl": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "tags": [
+        "Google DeepMind",
+        "Frontier AI",
+        "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-deepmind-advancing-frontier-cyber-defense-with-gemini-tit",
       "title": "Google DeepMind: Advancing frontier cyber defense with Gemini Titanium",
@@ -63,6 +88,31 @@
       ],
       "sourceName": "OpenAI Official Feed",
       "sourceUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-brex-daybreak-security-reviews",
+      "title": "OpenAI: How Brex is testing Daybreak to speed up security reviews",
+      "date": "2026/12/16",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「How Brex is testing Daybreak to speed up security reviews」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "tags": [
         "OpenAI",
         "ChatGPT",
@@ -122,6 +172,31 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-github-ai-how-to-use-evals-to-make-github-copilot-more-eff",
+      "title": "GitHub Blog (AI & ML): How to use evals to make GitHub Copilot more effective",
+      "date": "2026/12/16",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub公式AIブログ「How to use evals to make GitHub Copilot more effective」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-latentspace-ainews-template-substack-style-bd107cc9b44bc123",
       "title": "Latent Space: [AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
       "date": "2026/12/16",
@@ -143,6 +218,30 @@
         "AI Engineering",
         "Agentic AI",
         "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-meta-muse-introducing-muse-image-2-muse-video-2-new-ai-fea",
+      "title": "Meta Newsroom (Muse): Tell Your Story With New Muse Image and Video Features",
+      "date": "2026/12/16",
+      "category": "muse",
+      "categoryLabel": "Meta / Muse",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2. The post Tell Your Story With New Muse Image and Video Features appeared first on Meta Newsroom.",
+      "impactForStaff": "Meta公式発表「Tell Your Story With New Muse Image and Video Features」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Meta Newsroom (Muse) Official Feed",
+      "sourceUrl": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "tags": [
+        "Meta",
+        "Muse",
+        "パーソナルAIエージェント",
+        "公式発表"
       ],
       "isLiveSynced": true
     },
@@ -190,6 +289,78 @@
         "Meta",
         "Muse",
         "パーソナルAIエージェント",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-claude-code-v21351",
+      "title": "Claude Code: v2.1.351",
+      "date": "2026/12/16",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Bug fixes and reliability improvements</li> </ul>",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.351」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-claude-code-v21350",
+      "title": "Claude Code: v2.1.350",
+      "date": "2026/12/16",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Bug fixes and reliability improvements</li> </ul>",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.350」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-claude-code-v21349",
+      "title": "Claude Code: v2.1.349",
+      "date": "2026/12/16",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See <a href=\"https://code.claude.com/docs/en/mcp\" rel=\"nofollow\">https://code.claude.com/docs/en/mcp</a>, and share feedback at <a...",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.349」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
         "公式発表"
       ],
       "isLiveSynced": true
@@ -243,6 +414,30 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-github-copilot-2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "title": "GitHub Copilot: MCP Apps in the GitHub Copilot app",
+      "date": "2026/12/16",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub Copilotの公式アップデート「MCP Apps in the GitHub Copilot app」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-deepmind-lyria-4-evolving-music-generation-into-co-produc",
       "title": "Google DeepMind: Lyria 4: Evolving music generation into co-production",
       "date": "2026/12/15",
@@ -284,31 +479,6 @@
       ],
       "sourceName": "Google DeepMind Official Feed",
       "sourceUrl": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "tags": [
-        "Google DeepMind",
-        "Frontier AI",
-        "Gemini",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-deepmind-gemini-decision-2-a-frontier-decision-model",
-      "title": "Google DeepMind: Gemini Decision 2: A frontier decision model",
-      "date": "2026/12/15",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Gemini Decision 2: A frontier decision model」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "企画・データ推進"
-      ],
-      "sourceName": "Google DeepMind Official Feed",
-      "sourceUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "tags": [
         "Google DeepMind",
         "Frontier AI",
@@ -421,31 +591,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-the-judgement-bubble",
-      "title": "OpenAI: The judgement bubble",
-      "date": "2026/12/15",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「The judgement bubble」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/the-judgement-bubble",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-github-ai-how-github-copilot-fusion-can-save-energy-on-cod",
       "title": "GitHub Blog (AI & ML): How GitHub Copilot Fusion can save energy on coding agent tasks",
       "date": "2026/12/15",
@@ -546,30 +691,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-claude-code-v21348",
-      "title": "Claude Code: v2.1.348",
-      "date": "2026/12/15",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>attachments</code> to the input of <code>UserPromptSubmit</code> hooks: the images and documents sent with the prompt, with a file path for each image</li> <li>Added keys to select text and open links in...",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.348」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-github-copilot-2026-12-15-github-copilot-models-deprecated-on-d",
       "title": "GitHub Copilot: GitHub Copilot models deprecated on December 14, 2026",
       "date": "2026/12/15",
@@ -589,127 +710,6 @@
         "GitHub Copilot",
         "GitHub",
         "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-15-kimi-k3-1-pro-is-now-available-in-git",
-      "title": "GitHub Copilot: Kimi K3.1 Pro is now available in GitHub Copilot",
-      "date": "2026/12/15",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub Copilotの公式アップデート「Kimi K3.1 Pro is now available in GitHub Copilot」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-claude-code-v21347",
-      "title": "Claude Code: v2.1.347",
-      "date": "2026/12/14",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>/eval-builder</code> (beta on paid Claude plans) to test <code>/code-review</code> on your past pull requests and see if a <code>REVIEW.md</code> change helps</li> <li>Added a prompt to allow an action that auto...",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.347」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-claude-code-v21346",
-      "title": "Claude Code: v2.1.346",
-      "date": "2026/12/11",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Added <code>sandbox.allowNewRepositories</code> for macOS: with it on, sandboxed commands can clone or create git repositories inside your project</li> <li>Added a warning to <code>claude plugin uninstall</code> and...",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.346」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-update-on-the-may-2026-github-security-incident",
-      "title": "GitHub Blog (AI & ML): Update on the May 2026 GitHub security incident",
-      "date": "2026/12/10",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub公式AIブログ「Update on the May 2026 GitHub security incident」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-meta-muse-muse-for-small-business-launches-in-australia",
-      "title": "Meta Newsroom (Muse): Less busywork, more room to grow: Muse for Small Business launches in Australia",
-      "date": "2026/12/10",
-      "category": "muse",
-      "categoryLabel": "Meta / Muse",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The post Less busywork, more room to grow: Muse for Small Business launches in Australia appeared first on Meta...",
-      "impactForStaff": "Meta公式発表「Less busywork, more room to grow: Muse for Small Business launches in Australia」。MetaのパーソナルAIエージェント「Muse」の提供動向として確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Meta Newsroom (Muse) Official Feed",
-      "sourceUrl": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
-      "tags": [
-        "Meta",
-        "Muse",
-        "パーソナルAIエージェント",
         "公式発表"
       ],
       "isLiveSynced": true
