@@ -121,3 +121,13 @@ test("app layout and page avoid debugger statements and google oauth client secr
     }
   }
 });
+
+test("app layout and page avoid hardcoded stripe or jwt secrets", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /sk_live_[A-Za-z0-9]{12,}|eyJ[A-Za-z0-9_-]{12,}\.eyJ[A-Za-z0-9_-]{12,}/);
+    }
+  }
+});
