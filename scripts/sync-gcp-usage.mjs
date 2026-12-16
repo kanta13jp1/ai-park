@@ -778,12 +778,12 @@ export async function syncUsageData() {
       projectId: PROJECT_ID,
       billingAccountId: BILLING_ACCOUNT_ID,
       totalCreditUsd: 318.75,
-      remainingCreditUsd: 131.64,
-      totalSpentUsd: 187.11,
+      remainingCreditUsd: 123.61,
+      totalSpentUsd: 195.14,
       grossCostUsd: 374,
       totalCreditJpy: 47813,
-      remainingCreditJpy: 19745.72,
-      totalSpentJpy: 28067.28,
+      remainingCreditJpy: 18541.67,
+      totalSpentJpy: 29271.33,
       grossCostJpy: 56100,
       netCostJpy: 0,
       trialDaysTotal: 90,
@@ -957,9 +957,12 @@ export async function syncUsageData() {
     currentData.updatedAt = now.toISOString();
     currentData.syncedAt = formattedDate;
     currentData.isLive = true;
+    const rawBaseline = currentData.gcpInfo?.baselineDate || '2026-12-16';
+    const baselineMatch = /^(\d{4})-(\d{2})-(\d{2})$/.exec(rawBaseline);
+    const baselineMd = baselineMatch ? `${baselineMatch[2]}/${baselineMatch[3]}` : '12/16';
     currentData.dataSource = currentData.gcpInfo?.bigQueryConnected
       ? 'Google Cloud Billing (BigQuery) & Cloud Logging / Monitoring 完全実測同期'
-      : 'Google Cloud Logging & Monitoring 実測同期（Billing は 11/27 確定保護）';
+      : `Google Cloud Logging & Monitoring 実測同期（Billing は ${baselineMd} 確定保護）`;
     currentData.syncDetails = {
       authVerified: true,
       projectId: PROJECT_ID,
