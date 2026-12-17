@@ -205,3 +205,13 @@ test("app layout and page avoid javascript: href literals", () => {
     }
   }
 });
+
+test("app layout and page avoid new Function and eval sinks", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /\bnew\s+Function\s*\(|\beval\s*\(/);
+    }
+  }
+});
