@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-17T04:59:07.962Z",
-  "lastSyncedAtFormatted": "2026/12/17 13:59:07",
+  "lastSyncedAt": "2026-12-17T12:34:20.200Z",
+  "lastSyncedAtFormatted": "2026/12/17 21:34:20",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,56 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-openai-perfectted",
+      "title": "OpenAI: PerfectTed is making AI everyone’s advantage",
+      "date": "2026/12/17",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「PerfectTed is making AI everyone’s advantage」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-ainews-gemini-titanium-frontier-blue-red-team-cy",
+      "title": "Latent Space: [AINews] Gemini Titanium: frontier blue/red team cybersecurity",
+      "date": "2026/12/17",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Gemini Titanium: frontier blue/red team cybersecurity」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-dyno",
       "title": "Latent Space: 🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -266,31 +316,6 @@
         "AI Coding",
         "開発ワークフロー",
         "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-ainews-template-substack-style-bd107cc9b44bc123",
-      "title": "Latent Space: [AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "date": "2026/12/16",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] GPT-6.3 Unshreds Paper and Shreds Minds」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
       ],
       "isLiveSynced": true
     },
@@ -611,31 +636,6 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-dynamic-weird-machine-programming",
-      "title": "OpenAI: Dynamic Weird Machine Programming",
-      "date": "2026/12/15",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Dynamic Weird Machine Programming」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
       ],
       "isLiveSynced": true
     },
