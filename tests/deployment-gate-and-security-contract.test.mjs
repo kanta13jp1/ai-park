@@ -151,3 +151,13 @@ test("app layout and page avoid javascript: hrefs and eval() calls", () => {
     }
   }
 });
+
+test("app layout and page avoid new Function() and document.cookie direct writes", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /new\s+Function\s*\(|document\.cookie\s*=/);
+    }
+  }
+});
