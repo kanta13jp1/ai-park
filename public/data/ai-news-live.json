@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-16T23:49:53.951Z",
-  "lastSyncedAtFormatted": "2026/12/17 8:49:53",
+  "lastSyncedAt": "2026-12-17T04:59:07.962Z",
+  "lastSyncedAtFormatted": "2026/12/17 13:59:07",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,79 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-dyno",
+      "title": "Latent Space: 🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "date": "2026/12/17",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/dyno/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01790-alpha51",
+      "title": "OpenAI Codex: 0.179.0-alpha.5.1",
+      "date": "2026/12/17",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.179.0-alpha.5.1</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.179.0-alpha.5.1」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-copilot-2026-12-16-github-copilot-in-xcode-now-in-stable",
+      "title": "GitHub Copilot: GitHub Copilot is now generally available in Xcode",
+      "date": "2026/12/17",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in...",
+      "impactForStaff": "GitHub Copilotの公式アップデート「GitHub Copilot is now generally available in Xcode」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-deepmind-introducing-gemini-live-duplex-1-and-gemini-live",
       "title": "Google DeepMind: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -390,30 +463,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01790-alpha5",
-      "title": "OpenAI Codex: 0.179.0-alpha.5",
-      "date": "2026/12/16",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.179.0-alpha.5</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.179.0-alpha.5」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-github-copilot-2026-12-16-mcp-apps-in-ghcp-app-public-preview",
       "title": "GitHub Copilot: MCP Apps in the GitHub Copilot app",
       "date": "2026/12/16",
@@ -662,55 +711,6 @@
         "UI/UX",
         "Design System",
         "デザイン連携"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-harbor",
-      "title": "Latent Space: How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-      "date": "2026/12/15",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/harbor/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-15-github-copilot-models-deprecated-on-d",
-      "title": "GitHub Copilot: GitHub Copilot models deprecated on December 14, 2026",
-      "date": "2026/12/15",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December...",
-      "impactForStaff": "GitHub Copilotの公式アップデート「GitHub Copilot models deprecated on December 14, 2026」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
-        "AI Coding",
-        "公式発表"
       ],
       "isLiveSynced": true
     },
