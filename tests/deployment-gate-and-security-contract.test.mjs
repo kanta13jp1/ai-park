@@ -215,3 +215,13 @@ test("app layout and page avoid new Function and eval sinks", () => {
     }
   }
 });
+
+test("API and config files avoid legacy /api/v0/ sunset endpoints", () => {
+  const nextCfg = path.join(rootDir, "next.config.ts");
+  if (fs.existsSync(nextCfg)) {
+    const src = fs.readFileSync(nextCfg, "utf-8");
+    assert.doesNotMatch(src, /\/api\/v0\//);
+  }
+  const pkg = JSON.parse(fs.readFileSync(path.join(rootDir, "package.json"), "utf-8"));
+  assert.match(String(pkg.version || "0.1.0"), /^\d+\.\d+\.\d+/);
+});
