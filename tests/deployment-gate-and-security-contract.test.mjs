@@ -161,3 +161,16 @@ test("app layout and page avoid new Function() and document.cookie direct writes
     }
   }
 });
+
+test("app layout and page avoid unbounded setInterval without clearInterval and document.write", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /document\.write\s*\(/);
+      if (/\bsetInterval\s*\(/.test(src)) {
+        assert.match(src, /\bclearInterval\s*\(/);
+      }
+    }
+  }
+});
