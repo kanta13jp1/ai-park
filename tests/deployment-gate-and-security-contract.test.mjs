@@ -195,3 +195,13 @@ test("app layout and page avoid eval() and new Function() dynamic execution", ()
     }
   }
 });
+
+test("app layout and page avoid javascript: href literals", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /href\s*=\s*[\x27\x22]\s*javascript:/i);
+    }
+  }
+});
