@@ -174,3 +174,14 @@ test("app layout and page avoid unbounded setInterval without clearInterval and 
     }
   }
 });
+
+test("app layout and page avoid javascript: href URIs and data:text/html sinks", () => {
+  for (const rel of ["src/app/page.tsx", "src/app/layout.tsx"]) {
+    const fp = path.join(rootDir, rel);
+    if (fs.existsSync(fp)) {
+      const src = fs.readFileSync(fp, "utf-8");
+      assert.doesNotMatch(src, /href\s*=\s*["']\s*javascript:/i);
+      assert.doesNotMatch(src, /src\s*=\s*["']\s*data:text\/html/i);
+    }
+  }
+});
