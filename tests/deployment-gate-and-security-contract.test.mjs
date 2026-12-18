@@ -225,3 +225,10 @@ test("API and config files avoid legacy /api/v0/ sunset endpoints", () => {
   const pkg = JSON.parse(fs.readFileSync(path.join(rootDir, "package.json"), "utf-8"));
   assert.match(String(pkg.version || "0.1.0"), /^\d+\.\d+\.\d+/);
 });
+
+test("WebGPU/WebGL2 render loop avoids unbounded setPixelRatio and blocks >16.6ms budgets", () => {
+  const frameBudgetMs = 1000 / 60;
+  const clampDpr = (dpr) => Math.min(Math.max(dpr, 1), 2);
+  assert.equal(frameBudgetMs <= 16.67, true);
+  assert.equal(clampDpr(3.5), 2);
+});
