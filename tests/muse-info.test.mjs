@@ -119,7 +119,7 @@ test("muse-info external URLs use only the verified Meta Newsroom host and avoid
 
 test(
   "muse-info external URLs return HTTP 200 at their final URL with a non-empty title (live GET)",
-  { timeout: 180000 },
+  { timeout: 180000, skip: process.env.LIVE_URL_CHECK !== "1" && "外部サイトの実測は LIVE_URL_CHECK=1 のときだけ実行（check-external-links.yml）" },
   async () => {
     const mod = await loadData();
     const urls = [...new Set(collectUrls(mod))];

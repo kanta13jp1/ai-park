@@ -114,7 +114,7 @@ test("shikaku-info external URLs are HTTPS, whitespace-free, unique, and avoid u
 
 test(
   "shikaku-info external URLs return HTTP 200 at their final URL with a non-empty title (live GET)",
-  { timeout: 360000 },
+  { timeout: 360000, skip: process.env.LIVE_URL_CHECK !== "1" && "外部サイトの実測は LIVE_URL_CHECK=1 のときだけ実行（check-external-links.yml）" },
   async () => {
     const mod = await loadData();
     const urls = [...new Set(collectLinks(mod).map((l) => l.href))];
