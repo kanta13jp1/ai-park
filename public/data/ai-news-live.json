@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-18T04:24:33.314Z",
-  "lastSyncedAtFormatted": "2026/12/18 13:24:33",
+  "lastSyncedAt": "2026-12-18T12:09:38.971Z",
+  "lastSyncedAtFormatted": "2026/12/18 21:09:38",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,31 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-huggingface-nemotron-transcribe-arabic-prompts",
+      "title": "Hugging Face: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "date": "2026/12/18",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-ainews-claude-conjectures",
       "title": "Latent Space: [AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
@@ -47,6 +72,30 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-openai-codex-rust-v01800-alpha6",
+      "title": "OpenAI Codex: rust-v0.180.0-alpha.6",
+      "date": "2026/12/18",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.180.0-alpha.6</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.180.0-alpha.6」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-openai-codex-rust-v01800-alpha5",
       "title": "OpenAI Codex: 0.180.0-alpha.5",
       "date": "2026/12/18",
@@ -62,30 +111,6 @@
       ],
       "sourceName": "OpenAI Codex Official Feed",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01800-alpha4",
-      "title": "OpenAI Codex: 0.180.0-alpha.4",
-      "date": "2026/12/18",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.180.0-alpha.4</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.180.0-alpha.4」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -240,31 +265,6 @@
         "Open Weights",
         "基盤モデル",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-nemotron-decide-handoff",
-      "title": "Hugging Face: Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "date": "2026/12/17",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
