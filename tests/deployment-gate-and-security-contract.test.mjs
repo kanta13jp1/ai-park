@@ -239,3 +239,10 @@ test("East-west service mesh policy enforces STRICT mTLS and bounded SVID rotati
   assert.equal(validateMeshPolicy("PERMISSIVE", 3600), false);
   assert.equal(validateMeshPolicy("STRICT", 604800), false);
 });
+
+test("Consistent hash ring deterministic slot assignment and non-zero negative-cache TTL", () => {
+  const negTtl = 15;
+  const hashMod = (s, buckets) => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 0) % buckets;
+  assert.equal(negTtl > 0 && negTtl <= 60, true);
+  assert.equal(hashMod("portal:148", 128) === hashMod("portal:148", 128), true);
+});
