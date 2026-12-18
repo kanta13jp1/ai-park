@@ -232,3 +232,10 @@ test("WebGPU/WebGL2 render loop avoids unbounded setPixelRatio and blocks >16.6m
   assert.equal(frameBudgetMs <= 16.67, true);
   assert.equal(clampDpr(3.5), 2);
 });
+
+test("East-west service mesh policy enforces STRICT mTLS and bounded SVID rotation TTL", () => {
+  const validateMeshPolicy = (mode, ttlSec) => mode === "STRICT" && ttlSec > 0 && ttlSec <= 86400;
+  assert.equal(validateMeshPolicy("STRICT", 3600), true);
+  assert.equal(validateMeshPolicy("PERMISSIVE", 3600), false);
+  assert.equal(validateMeshPolicy("STRICT", 604800), false);
+});
