@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-17T21:52:30.267Z",
-  "lastSyncedAtFormatted": "2026/12/18 6:52:30",
+  "lastSyncedAt": "2026-12-18T04:24:33.314Z",
+  "lastSyncedAtFormatted": "2026/12/18 13:24:33",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,127 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-ainews-claude-conjectures",
+      "title": "Latent Space: [AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "date": "2026/12/18",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-claude-conjectures/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01800-alpha5",
+      "title": "OpenAI Codex: 0.180.0-alpha.5",
+      "date": "2026/12/18",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.180.0-alpha.5</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.180.0-alpha.5」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01800-alpha4",
+      "title": "OpenAI Codex: 0.180.0-alpha.4",
+      "date": "2026/12/18",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.180.0-alpha.4</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.180.0-alpha.4」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-copilot-2026-12-17-corrected-vs-code-agent-counts-in-cop",
+      "title": "GitHub Copilot: Corrected VS Code agent counts in Copilot usage metrics",
+      "date": "2026/12/18",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics...",
+      "impactForStaff": "GitHub Copilotの公式アップデート「Corrected VS Code agent counts in Copilot usage metrics」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-copilot-2026-12-17-copilot-app-versions-now-available-in",
+      "title": "GitHub Copilot: GitHub Copilot app versions now available in the usage metrics API",
+      "date": "2026/12/18",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub Copilotの公式アップデート「GitHub Copilot app versions now available in the usage metrics API」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-antigravity-agent-view-in-antigravity-cli",
       "title": "Google Antigravity: Introducing Agent View in Antigravity CLI",
@@ -123,6 +244,31 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-huggingface-nemotron-decide-handoff",
+      "title": "Hugging Face: Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "date": "2026/12/17",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-huggingface-molmo3-vllm",
       "title": "Hugging Face: Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "date": "2026/12/17",
@@ -148,26 +294,26 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-huggingface-granite-switch-4-1-2",
-      "title": "Hugging Face: Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "id": "live-github-ai-how-github-copilot-fusion-picks-a-model-and-othe",
+      "title": "GitHub Blog (AI & ML): How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
       "date": "2026/12/17",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from...",
+      "impactForStaff": "GitHub公式AIブログ「How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
       "recommendedFor": [
+        "全社員",
         "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
+        "テックリード"
       ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
       "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
         "技術解説"
       ],
       "isLiveSynced": true
@@ -223,31 +369,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-langchain-agents",
-      "title": "Latent Space: The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "date": "2026/12/17",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/langchain-agents/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-claude-code-v21352",
       "title": "Claude Code: v2.1.352",
       "date": "2026/12/17",
@@ -266,102 +387,6 @@
       "tags": [
         "Claude Code",
         "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01800-alpha3",
-      "title": "OpenAI Codex: 0.180.0-alpha.3",
-      "date": "2026/12/17",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.180.0-alpha.3</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.180.0-alpha.3」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01790",
-      "title": "OpenAI Codex: rust-v0.179.0",
-      "date": "2026/12/17",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.179.0</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.179.0」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-17-sync-your-copilot-customizations-to-t",
-      "title": "GitHub Copilot: Customize GitHub Copilot in the cloud with dotfiles",
-      "date": "2026/12/17",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with...",
-      "impactForStaff": "GitHub Copilotの公式アップデート「Customize GitHub Copilot in the cloud with dotfiles」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-copilot-2026-12-16-github-copilot-in-xcode-now-in-stable",
-      "title": "GitHub Copilot: GitHub Copilot is now generally available in Xcode",
-      "date": "2026/12/17",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in...",
-      "impactForStaff": "GitHub Copilotの公式アップデート「GitHub Copilot is now generally available in Xcode」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
         "AI Coding",
         "公式発表"
       ],
@@ -712,31 +737,6 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-how-github-copilot-fusion-can-save-energy-on-cod",
-      "title": "GitHub Blog (AI & ML): How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "date": "2026/12/15",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub...",
-      "impactForStaff": "GitHub公式AIブログ「How GitHub Copilot Fusion can save energy on coding agent tasks」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
