@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-19T04:18:53.789Z",
-  "lastSyncedAtFormatted": "2026/12/19 13:18:53",
+  "lastSyncedAt": "2026-12-19T11:37:36.170Z",
+  "lastSyncedAtFormatted": "2026/12/19 20:37:36",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,55 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-ainews-gpt-live-1-2",
+      "title": "Latent Space: [AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "date": "2026/12/19",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01800-alpha10",
+      "title": "OpenAI Codex: rust-v0.180.0-alpha.10",
+      "date": "2026/12/19",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.180.0-alpha.10</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.180.0-alpha.10」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-antigravity-gemini-helium-in-google-antigravity",
       "title": "Google Antigravity: Gemini Helium in Google Antigravity",
@@ -248,31 +297,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-atlassian",
-      "title": "Latent Space: Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-      "date": "2026/12/18",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/atlassian/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-meta-muse-meta-2026-highlights-ai-glasses-data-centers-mus",
       "title": "Meta Newsroom (Muse): Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
       "date": "2026/12/18",
@@ -336,30 +360,6 @@
       ],
       "sourceName": "OpenAI Codex Official Feed",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01800-alpha8",
-      "title": "OpenAI Codex: 0.180.0-alpha.8",
-      "date": "2026/12/18",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.180.0-alpha.8</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.180.0-alpha.8」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
