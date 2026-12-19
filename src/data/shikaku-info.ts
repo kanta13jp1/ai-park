@@ -219,7 +219,7 @@ export const shikakuCategories: ShikakuCategory[] = [
           },
           {
             label: "FP技能検定（金融財政事情研究会）",
-            href: "https://products.kinzai.or.jp/exam-fp/",
+            href: "https://www.kinzai.or.jp/exam-fp/",
           },
         ],
         studyLinks: [
@@ -229,7 +229,7 @@ export const shikakuCategories: ShikakuCategory[] = [
           },
           {
             label: "試験問題・模範解答（金融財政事情研究会）",
-            href: "https://products.kinzai.or.jp/exam-fp/model-answers/",
+            href: "https://www.kinzai.or.jp/exam-fp/model-answers/",
           },
         ],
       },
@@ -265,7 +265,7 @@ export const shikakuCategories: ShikakuCategory[] = [
         examLinks: [
           {
             label: "DCプランナー認定試験（公式）",
-            href: "https://products.kinzai.or.jp/exam/dc/",
+            href: "https://www.kinzai.or.jp/exam/dc/",
           },
         ],
         studyLinks: [
