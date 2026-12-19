@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-18T21:41:07.583Z",
-  "lastSyncedAtFormatted": "2026/12/19 6:41:07",
+  "lastSyncedAt": "2026-12-19T04:18:53.789Z",
+  "lastSyncedAtFormatted": "2026/12/19 13:18:53",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 67,
+  "totalCount": 66,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -321,21 +321,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01800-alpha8",
-      "title": "OpenAI Codex: rust-v0.180.0-alpha.8",
+      "id": "live-openai-codex-rust-v01800-alpha9",
+      "title": "OpenAI Codex: rust-v0.180.0-alpha.9",
       "date": "2026/12/18",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.180.0-alpha.8</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.180.0-alpha.8」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.180.0-alpha.9</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.180.0-alpha.9」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -345,21 +345,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01800-alpha7",
-      "title": "OpenAI Codex: 0.180.0-alpha.7",
+      "id": "live-openai-codex-rust-v01800-alpha8",
+      "title": "OpenAI Codex: 0.180.0-alpha.8",
       "date": "2026/12/18",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.180.0-alpha.7</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.180.0-alpha.7」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.180.0-alpha.8</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.180.0-alpha.8」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -762,31 +762,6 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-importai-import-ai-484-semi-autonomous-ai",
-      "title": "Import AI: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "date": "2026/12/07",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Who decides about the moon?",
-      "impactForStaff": "Import AI「Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
-      "recommendedFor": [
-        "エンジニア",
-        "リサーチャー",
-        "企画担当"
-      ],
-      "sourceName": "Import AI Official Feed",
-      "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "tags": [
-        "Import AI",
-        "AI Research",
-        "AI安全性",
-        "先端動向"
       ],
       "isLiveSynced": true
     },
