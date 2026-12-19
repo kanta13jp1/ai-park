@@ -123,6 +123,15 @@ test(
     const failures = [];
     const warnings = [];
     const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+    // ホスト別の許容（2026-12-19 実測に基づく。いずれもリンク先の内容自体が
+    // 正しいことを確認済みで、恒常仕様・公式運用によるもの）:
+    // - www.keiri-kentei.jp: サイト全体がフレーム構成で <title> を持たない
+    //   恒常仕様のため、<title> 空を許容する（HTTP 200 かつ URL 不変は必須）。
+    // - www.retio.or.jp: 期間依存で同一ホスト内の告知（sorry）ページへ
+    //   切り替える公式運用のため、同一ホスト内リダイレクトを許容し、
+    //   最終ページの HTTP 200 のみを確認する。
+    const TITLE_OPTIONAL_HOSTS = new Set(["www.keiri-kentei.jp"]);
+    const SAME_HOST_REDIRECT_HOSTS = new Set(["www.retio.or.jp"]);
     for (const url of urls) {
       // Transient 429/5xx (rate limit / overloaded host) are retried up to 3
       // attempts with backoff (5s, 10s), then tolerated as a warning; HTTP 403
@@ -160,9 +169,13 @@ test(
       try {
         const html = await res.text();
         const title = (html.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1] ?? "").trim();
+        const host = new URL(url).hostname;
+        const sameHostRedirect = res.url !== url && new URL(res.url).hostname === host;
         if (res.status !== 200) failures.push(`${url}: HTTP ${res.status}`);
-        else if (res.url !== url) failures.push(`${url}: redirected to ${res.url}`);
-        else if (!title) failures.push(`${url}: empty <title>`);
+        else if (res.url !== url && !(SAME_HOST_REDIRECT_HOSTS.has(host) && sameHostRedirect))
+          failures.push(`${url}: redirected to ${res.url}`);
+        else if (!title && !TITLE_OPTIONAL_HOSTS.has(host) && !(SAME_HOST_REDIRECT_HOSTS.has(host) && sameHostRedirect))
+          failures.push(`${url}: empty <title>`);
       } catch (err) {
         failures.push(`${url}: fetch error ${err.message}`);
       }
