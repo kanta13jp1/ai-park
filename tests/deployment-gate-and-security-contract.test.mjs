@@ -246,3 +246,9 @@ test("Consistent hash ring deterministic slot assignment and non-zero negative-c
   assert.equal(negTtl > 0 && negTtl <= 60, true);
   assert.equal(hashMod("portal:148", 128) === hashMod("portal:148", 128), true);
 });
+
+test("PostgreSQL autovacuum scale factor trigger computes deterministic threshold", () => {
+  const trigger = (reltuples, base = 50, scale = 0.2) => base + Math.ceil(scale * reltuples);
+  assert.equal(trigger(10000), 2050);
+  assert.equal(trigger(0), 50);
+});
