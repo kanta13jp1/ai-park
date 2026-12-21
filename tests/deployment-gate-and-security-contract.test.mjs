@@ -252,3 +252,12 @@ test("PostgreSQL autovacuum scale factor trigger computes deterministic threshol
   assert.equal(trigger(10000), 2050);
   assert.equal(trigger(0), 50);
 });
+
+test("HTTP Deprecation and Sunset headers follow RFC 9745 and RFC 8594 format guards", () => {
+  const isValidDeprecation = (v) => /^@\d+$/.test(v);
+  const isValidSunset = (v) => !Number.isNaN(Date.parse(v)) && v.endsWith("GMT");
+  assert.equal(isValidDeprecation("@1767225600"), true);
+  assert.equal(isValidDeprecation("true"), false);
+  assert.equal(isValidSunset("Thu, 31 Dec 2026 23:59:59 GMT"), true);
+  assert.equal(isValidSunset("2026-12-31"), false);
+});
