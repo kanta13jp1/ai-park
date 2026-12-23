@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T01:48:08.376Z",
-  "syncedAt": "2026-12-23 10:48",
+  "updatedAt": "2026-12-23T03:57:19.115Z",
+  "syncedAt": "2026-12-23 12:57",
   "dataSource": "Google Cloud Logging & Monitoring 実測同期（Billing は 12/23 確定保護）",
   "isLive": true,
   "gcpInfo": {
@@ -398,7 +398,7 @@
     "authVerified": true,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-23 10:48",
+    "lastAuditCheck": "2026-12-23 12:57",
     "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)"
   },
   "dailyHistorySource": "cloud_monitoring"
