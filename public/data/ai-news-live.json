@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-23T13:16:30.160Z",
-  "lastSyncedAtFormatted": "2026/12/23 22:16:30",
+  "lastSyncedAt": "2026-12-23T22:39:39.600Z",
+  "lastSyncedAtFormatted": "2026/12/24 7:39:39",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 66,
+  "totalCount": 67,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -21,6 +21,56 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-openai-animating-worlds",
+      "title": "OpenAI: Animating worlds",
+      "date": "2026/12/23",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Animating worlds」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/animating-worlds",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-openai-agentic-modes",
+      "title": "Latent Space: OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "date": "2026/12/23",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「OpenAI Best Practices for Persistent Mode, Skydive and Dots」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/openai-agentic-modes/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-ainews-openhands-micro1",
       "title": "Latent Space: [AINews] The $100M market for your company's data",
@@ -71,21 +121,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha9",
-      "title": "OpenAI Codex: 0.181.0-alpha.9",
+      "id": "live-openai-codex-rust-v01810-alpha13",
+      "title": "OpenAI Codex: rust-v0.181.0-alpha.13",
       "date": "2026/12/23",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.9</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.9」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.13</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.181.0-alpha.13」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -95,21 +145,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha8",
-      "title": "OpenAI Codex: 0.181.0-alpha.8",
+      "id": "live-openai-codex-rust-v01810-alpha12",
+      "title": "OpenAI Codex: 0.181.0-alpha.12",
       "date": "2026/12/23",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.8</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.8」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.12</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.12」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -194,31 +244,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-opening-an-openai-office-in-canada",
-      "title": "OpenAI: Opening an OpenAI Office in Canada",
-      "date": "2026/12/22",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「Opening an OpenAI Office in Canada」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-mistral-mistral-discovery",
       "title": "Mistral AI: Mistral Discovery: Frontier AI in the hands of scientists",
       "date": "2026/12/22",
@@ -265,31 +290,6 @@
         "AI Coding",
         "開発ワークフロー",
         "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-ainews-claude-opus-sonnet-5-6",
-      "title": "Latent Space: [AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "date": "2026/12/22",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
       ],
       "isLiveSynced": true
     },
@@ -787,6 +787,31 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-importai-import-ai-484-semi-autonomous-ai",
+      "title": "Import AI: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "date": "2026/12/07",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Who decides about the moon?",
+      "impactForStaff": "Import AI「Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
+      "recommendedFor": [
+        "エンジニア",
+        "リサーチャー",
+        "企画担当"
+      ],
+      "sourceName": "Import AI Official Feed",
+      "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "tags": [
+        "Import AI",
+        "AI Research",
+        "AI安全性",
+        "先端動向"
       ],
       "isLiveSynced": true
     },
