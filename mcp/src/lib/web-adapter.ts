@@ -1,5 +1,5 @@
 import { APP_HTML } from "../generated/app-html.js";
-import { GITHUB_REPO, SITE_BASE_URL } from "./parsers.js";
+import { GITHUB_REPO, RAW_GITHUB_DATA_BASE_URL, SITE_BASE_URL } from "./parsers.js";
 import { fetchWithTimeout, snapshot } from "./portal-service.js";
 import type {
   AiNewsPayload,
@@ -52,27 +52,37 @@ export function createWebAdapter(env: WebAdapterEnv = {}): PlatformAdapter {
     mode: "remote",
 
     async readLiveNews() {
-      try {
-        const res = await fetchWithTimeout(`${SITE_BASE_URL}/data/ai-news-live.json`, {}, 6000);
-        if (res.ok) {
-          const remote = (await res.json()) as AiNewsPayload;
-          if (remote?.items) return { source: "remote_live", data: remote };
+      for (const url of [
+        `${RAW_GITHUB_DATA_BASE_URL}/ai-news-live.json`,
+        `${SITE_BASE_URL}/data/ai-news-live.json`,
+      ]) {
+        try {
+          const res = await fetchWithTimeout(url, { cache: "no-store" }, 6000);
+          if (res.ok) {
+            const remote = (await res.json()) as AiNewsPayload;
+            if (remote?.items) return { source: "remote_live", data: remote };
+          }
+        } catch {
+          // try next endpoint or fallback to snapshot
         }
-      } catch {
-        // fallback to snapshot
       }
       return { source: "snapshot", data: snapshot.aiNewsFallback };
     },
 
     async readLiveGcpUsage() {
-      try {
-        const res = await fetchWithTimeout(`${SITE_BASE_URL}/data/gcp-usage-live.json`, {}, 6000);
-        if (res.ok) {
-          const remote = (await res.json()) as GcpUsagePayload;
-          if (remote?.gcpInfo) return { source: "remote_live", data: remote };
+      for (const url of [
+        `${RAW_GITHUB_DATA_BASE_URL}/gcp-usage-live.json`,
+        `${SITE_BASE_URL}/data/gcp-usage-live.json`,
+      ]) {
+        try {
+          const res = await fetchWithTimeout(url, { cache: "no-store" }, 6000);
+          if (res.ok) {
+            const remote = (await res.json()) as GcpUsagePayload;
+            if (remote?.gcpInfo) return { source: "remote_live", data: remote };
+          }
+        } catch {
+          // try next endpoint or fallback to snapshot
         }
-      } catch {
-        // fallback to snapshot
       }
       return { source: "snapshot", data: snapshot.gcpUsageFallback };
     },

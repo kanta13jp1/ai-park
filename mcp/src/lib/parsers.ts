@@ -14,6 +14,8 @@ import type {
 
 export const GITHUB_REPO = "kanta13jp1/ai-park";
 export const SITE_BASE_URL = "https://portal.ai-park.workers.dev";
+export const RAW_GITHUB_DATA_BASE_URL =
+  "https://raw.githubusercontent.com/kanta13jp1/ai-park/main/public/data";
 export const TOOLS_SHEET_CSV_URL =
   "https://docs.google.com/spreadsheets/d/e/2PACX-1vR49_QiMXyFDle6USwoDRRIzfjljOR0QRHpEWJN-ncHMoxOxR3VdasIjgixvyz43JkQ2aAEGO_aFqCk/pub?gid=895015812&single=true&output=csv";
 

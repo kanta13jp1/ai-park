@@ -255,15 +255,15 @@ export function applyBigQueryBillingDelta(gcpInfo, bqCost, bqCredits) {
 
   const baseRemaining = typeof gcpInfo.baselineRemainingCreditJpy === 'number'
     ? gcpInfo.baselineRemainingCreditJpy
-    : (typeof gcpInfo.remainingCreditJpy === 'number' ? gcpInfo.remainingCreditJpy : 19745.72);
+    : (typeof gcpInfo.remainingCreditJpy === 'number' ? gcpInfo.remainingCreditJpy : 18398.03);
   const baseSpent = typeof gcpInfo.baselineTotalSpentJpy === 'number'
     ? gcpInfo.baselineTotalSpentJpy
-    : (typeof gcpInfo.totalSpentJpy === 'number' ? gcpInfo.totalSpentJpy : 28067.28);
+    : (typeof gcpInfo.totalSpentJpy === 'number' ? gcpInfo.totalSpentJpy : 29414.97);
   const baseGross = typeof gcpInfo.baselineGrossCostJpy === 'number'
     ? gcpInfo.baselineGrossCostJpy
     : (typeof gcpInfo.grossCostJpy === 'number' ? gcpInfo.grossCostJpy : 56100);
 
-  gcpInfo.baselineDate = gcpInfo.baselineDate || '2026-12-10';
+  gcpInfo.baselineDate = gcpInfo.baselineDate || '2026-12-23';
   gcpInfo.baselineRemainingCreditJpy = baseRemaining;
   gcpInfo.baselineTotalSpentJpy = baseSpent;
   gcpInfo.baselineGrossCostJpy = baseGross;
@@ -778,18 +778,22 @@ export async function syncUsageData() {
       projectId: PROJECT_ID,
       billingAccountId: BILLING_ACCOUNT_ID,
       totalCreditUsd: 318.75,
-      remainingCreditUsd: 123.61,
-      totalSpentUsd: 195.14,
+      remainingCreditUsd: 122.65,
+      totalSpentUsd: 196.1,
       grossCostUsd: 374,
       totalCreditJpy: 47813,
-      remainingCreditJpy: 18541.67,
-      totalSpentJpy: 29271.33,
+      remainingCreditJpy: 18398.03,
+      totalSpentJpy: 29414.97,
       grossCostJpy: 56100,
       netCostJpy: 0,
       trialDaysTotal: 90,
-      trialDaysLeft: 33,
+      trialDaysLeft: 8,
       trialEndDate: '2026-12-31',
       monthlyBudgetUsd: 50,
+      baselineDate: '2026-12-23',
+      baselineRemainingCreditJpy: 18398.03,
+      baselineTotalSpentJpy: 29414.97,
+      baselineGrossCostJpy: 56100,
     },
     summary: {
       totalRequests: 1840,
@@ -856,7 +860,7 @@ export async function syncUsageData() {
       try {
         const bqProjectId = BQ_PROJECT_ID;
         const rawBaselineDate = currentData.gcpInfo?.baselineDate || '';
-        const baselineDate = /^\d{4}-\d{2}-\d{2}$/.test(rawBaselineDate) ? rawBaselineDate : '2026-12-10';
+        const baselineDate = /^\d{4}-\d{2}-\d{2}$/.test(rawBaselineDate) ? rawBaselineDate : '2026-12-23';
         const bqResult = await queryBigQueryBillingExport(
           accessToken,
           bqProjectId,
@@ -957,9 +961,9 @@ export async function syncUsageData() {
     currentData.updatedAt = now.toISOString();
     currentData.syncedAt = formattedDate;
     currentData.isLive = true;
-    const rawBaseline = currentData.gcpInfo?.baselineDate || '2026-12-16';
+    const rawBaseline = currentData.gcpInfo?.baselineDate || '2026-12-23';
     const baselineMatch = /^(\d{4})-(\d{2})-(\d{2})$/.exec(rawBaseline);
-    const baselineMd = baselineMatch ? `${baselineMatch[2]}/${baselineMatch[3]}` : '12/16';
+    const baselineMd = baselineMatch ? `${baselineMatch[2]}/${baselineMatch[3]}` : '12/23';
     currentData.dataSource = currentData.gcpInfo?.bigQueryConnected
       ? 'Google Cloud Billing (BigQuery) & Cloud Logging / Monitoring 完全実測同期'
       : `Google Cloud Logging & Monitoring 実測同期（Billing は ${baselineMd} 確定保護）`;

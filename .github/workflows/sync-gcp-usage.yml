@@ -4,6 +4,11 @@ on:
   schedule:
     # 毎日 日本時間 午前9時 (UTC 0:00) および 18時 (UTC 9:00) に自動同期
     - cron: '0 0,9 * * *'
+  push:
+    branches: ["main"]
+    paths:
+      - "public/data/gcp-usage-live.json"
+      - "scripts/sync-gcp-usage.mjs"
   workflow_dispatch: # GitHub画面から手動即時実行も可能
 
 permissions:

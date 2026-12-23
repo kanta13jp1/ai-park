@@ -35078,6 +35078,7 @@ var APP_HTML = '<!doctype html>\n<html lang="ja">\n<head>\n  <meta charset="utf-
 // src/lib/parsers.ts
 var GITHUB_REPO = "kanta13jp1/ai-park";
 var SITE_BASE_URL = "https://portal.ai-park.workers.dev";
+var RAW_GITHUB_DATA_BASE_URL = "https://raw.githubusercontent.com/kanta13jp1/ai-park/main/public/data";
 var TOOLS_SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vR49_QiMXyFDle6USwoDRRIzfjljOR0QRHpEWJN-ncHMoxOxR3VdasIjgixvyz43JkQ2aAEGO_aFqCk/pub?gid=895015812&single=true&output=csv";
 var FEEDBACK_LABEL = "feedback";
 var PROJECT_LABEL = "ai-project";
@@ -37231,10 +37232,10 @@ var portal_snapshot_default = {
     ]
   },
   aiNewsFallback: {
-    lastSyncedAt: "2026-12-10T13:31:54.438Z",
-    lastSyncedAtFormatted: "2026/12/10 22:31:54",
+    lastSyncedAt: "2026-12-22T22:48:54.924Z",
+    lastSyncedAtFormatted: "2026/12/23 7:48:54",
     syncStatus: "live",
-    totalCount: 64,
+    totalCount: 66,
     activeSources: [
       "Google DeepMind Official Feed",
       "Google Antigravity Official Feed",
@@ -37253,417 +37254,22 @@ var portal_snapshot_default = {
     ],
     items: [
       {
-        id: "live-huggingface-transcribepsy2",
-        title: "Hugging Face: QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-        date: "2026/12/10",
-        category: "agent_mcp",
-        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "tech",
-        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
-        summary: "Hugging Face \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
-        impactForStaff: "Hugging Face\u516C\u5F0F\u30D6\u30ED\u30B0\u300CQVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU\u300D\u3002\u30AA\u30FC\u30D7\u30F3\u30BD\u30FC\u30B9AI\u30A8\u30B3\u30B7\u30B9\u30C6\u30E0\u30FB\u30E2\u30C7\u30EB\u8A55\u4FA1\u30FB\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u5B9F\u88C5\u306E\u53C2\u8003\u77E5\u898B\u3067\u3059\u3002",
-        recommendedFor: [
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30C7\u30FC\u30BF\u30B5\u30A4\u30A8\u30F3\u30C6\u30A3\u30B9\u30C8",
-          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8"
-        ],
-        sourceName: "Hugging Face Official Feed",
-        sourceUrl: "https://huggingface.co/blog/qvac/transcribepsy2",
-        tags: [
-          "Hugging Face",
-          "OSS AI",
-          "\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u8A55\u4FA1",
-          "\u6280\u8853\u89E3\u8AAC"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-huggingface-evaleval-eu-ai-office",
-        title: "Hugging Face: Open, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations",
-        date: "2026/12/10",
-        category: "agent_mcp",
-        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "tech",
-        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
-        summary: "Hugging Face \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
-        impactForStaff: "Hugging Face\u516C\u5F0F\u30D6\u30ED\u30B0\u300COpen, Standardized Reporting for the EU AI Office\u2019s Harmful Manipulation Evaluations\u300D\u3002\u30AA\u30FC\u30D7\u30F3\u30BD\u30FC\u30B9AI\u30A8\u30B3\u30B7\u30B9\u30C6\u30E0\u30FB\u30E2\u30C7\u30EB\u8A55\u4FA1\u30FB\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u5B9F\u88C5\u306E\u53C2\u8003\u77E5\u898B\u3067\u3059\u3002",
-        recommendedFor: [
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30C7\u30FC\u30BF\u30B5\u30A4\u30A8\u30F3\u30C6\u30A3\u30B9\u30C8",
-          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8"
-        ],
-        sourceName: "Hugging Face Official Feed",
-        sourceUrl: "https://huggingface.co/blog/evaleval-eu-ai-office",
-        tags: [
-          "Hugging Face",
-          "OSS AI",
-          "\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u8A55\u4FA1",
-          "\u6280\u8853\u89E3\u8AAC"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-github-ai-github-availability-report-november-2026",
-        title: "GitHub Blog (AI & ML): GitHub availability report: November 2026",
-        date: "2026/12/10",
-        category: "agent_mcp",
-        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "tech",
-        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
-        summary: "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
-        impactForStaff: "GitHub\u516C\u5F0FAI\u30D6\u30ED\u30B0\u300CGitHub availability report: November 2026\u300D\u3002GitHub\u9023\u643A\u30FBPR\u30EC\u30D3\u30E5\u30FC\u30FBAI\u30CD\u30A4\u30C6\u30A3\u30D6\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u306E\u6539\u5584\u306B\u5F79\u7ACB\u3061\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30C6\u30C3\u30AF\u30EA\u30FC\u30C9"
-        ],
-        sourceName: "GitHub Blog (AI & ML) Official Feed",
-        sourceUrl: "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-        tags: [
-          "GitHub",
-          "AI Coding",
-          "\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC",
-          "\u6280\u8853\u89E3\u8AAC"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-latentspace-ainews-the-race-for-the-personal-superintelligen",
-        title: "Latent Space: [AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
-        date: "2026/12/10",
-        category: "industry",
-        categoryLabel: "\u696D\u754C\u30FB\u6700\u65B0\u6280\u8853",
-        importance: "tech",
-        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
-        summary: "December 9, 2026 \u2014 Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
-        impactForStaff: "AI\u30A8\u30F3\u30B8\u30CB\u30A2\u30EA\u30F3\u30B0\u5C02\u9580\u30E1\u30C7\u30A3\u30A2 Latent Space\u300C[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14...\u300D\u3002\u6700\u65B0\u306EAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u8A2D\u8A08\u30FB\u5B9F\u52D9\u9069\u7528\u306E\u30C8\u30EC\u30F3\u30C9\u3092\u628A\u63E1\u3067\u304D\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8",
-          "AI\u63A8\u9032\u62C5\u5F53"
-        ],
-        sourceName: "Latent Space Official Feed",
-        sourceUrl: "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
-        tags: [
-          "Latent Space",
-          "AI Engineering",
-          "Agentic AI",
-          "\u6280\u8853\u52D5\u5411"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-openai-codex-rust-v01770-alpha7",
-        title: "OpenAI Codex: 0.177.0-alpha.7",
-        date: "2026/12/10",
-        category: "agent_mcp",
-        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "<p>Release 0.177.0-alpha.7</p>",
-        impactForStaff: "OpenAI\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CCodex\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300C0.177.0-alpha.7\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2"
-        ],
-        sourceName: "OpenAI Codex Official Feed",
-        sourceUrl: "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7",
-        tags: [
-          "OpenAI Codex",
-          "OpenAI",
-          "AI Coding",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-openai-codex-rust-v01770-alpha6",
-        title: "OpenAI Codex: 0.177.0-alpha.6",
-        date: "2026/12/10",
-        category: "agent_mcp",
-        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "<p>Release 0.177.0-alpha.6</p>",
-        impactForStaff: "OpenAI\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CCodex\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300C0.177.0-alpha.6\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2"
-        ],
-        sourceName: "OpenAI Codex Official Feed",
-        sourceUrl: "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6",
-        tags: [
-          "OpenAI Codex",
-          "OpenAI",
-          "AI Coding",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-github-copilot-2026-12-09-create-and-edit-word-excel-and-powerp",
-        title: "GitHub Copilot: Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
-        date: "2026/12/10",
-        category: "agent_mcp",
-        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p\u2026 The post Work with Word, Excel and PowerPoint files in...",
-        impactForStaff: "GitHub Copilot\u306E\u516C\u5F0F\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CWork with Word, Excel and PowerPoint files in the GitHub Copilot app\u300D\u3002GitHub\u9023\u643A\u30FBPR\u30EC\u30D3\u30E5\u30FC\u30FBAI\u30CD\u30A4\u30C6\u30A3\u30D6\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u306E\u6539\u5584\u306B\u5F79\u7ACB\u3061\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2"
-        ],
-        sourceName: "GitHub Copilot Official Feed",
-        sourceUrl: "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
-        tags: [
-          "GitHub Copilot",
-          "GitHub",
-          "AI Coding",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-openai-violence-interventions-in-chatgpt",
-        title: "OpenAI: OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        date: "2026/12/09",
-        category: "model",
-        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-        impactForStaff: "OpenAI\u306E\u6700\u65B0\u6A5F\u80FD\u30FB\u30E2\u30C7\u30EB\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300COpenAI and Moonshot partner to introduce earlier interventions to help prevent...\u300D\u3002\u30C9\u30AD\u30E5\u30E1\u30F3\u30C8\u4F5C\u6210\u30FB\u30B3\u30FC\u30C9\u751F\u6210\u306E\u73FE\u5834\u306B\u304A\u3051\u308B\u751F\u7523\u6027\u5411\u4E0A\u52B9\u679C\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30E9\u30A4\u30BF\u30FC"
-        ],
-        sourceName: "OpenAI Official Feed",
-        sourceUrl: "https://openai.com/index/violence-interventions-in-chatgpt",
-        tags: [
-          "OpenAI",
-          "ChatGPT",
-          "Codex",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-openai-mazda-openai-automotive-design-astra",
-        title: "OpenAI: How Mazda and OpenAI are rethinking automotive design with Astra",
-        date: "2026/12/09",
-        category: "model",
-        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-        impactForStaff: "OpenAI\u306E\u6700\u65B0\u6A5F\u80FD\u30FB\u30E2\u30C7\u30EB\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CHow Mazda and OpenAI are rethinking automotive design with Astra\u300D\u3002\u30C9\u30AD\u30E5\u30E1\u30F3\u30C8\u4F5C\u6210\u30FB\u30B3\u30FC\u30C9\u751F\u6210\u306E\u73FE\u5834\u306B\u304A\u3051\u308B\u751F\u7523\u6027\u5411\u4E0A\u52B9\u679C\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30E9\u30A4\u30BF\u30FC"
-        ],
-        sourceName: "OpenAI Official Feed",
-        sourceUrl: "https://openai.com/index/mazda-openai-automotive-design-astra",
-        tags: [
-          "OpenAI",
-          "ChatGPT",
-          "Codex",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-openai-how-much-water-and-electricity-does-ai-use",
-        title: "OpenAI: How much water and electricity does AI use?",
-        date: "2026/12/09",
-        category: "model",
-        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-        impactForStaff: "OpenAI\u306E\u6700\u65B0\u6A5F\u80FD\u30FB\u30E2\u30C7\u30EB\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CHow much water and electricity does AI use?\u300D\u3002\u30C9\u30AD\u30E5\u30E1\u30F3\u30C8\u4F5C\u6210\u30FB\u30B3\u30FC\u30C9\u751F\u6210\u306E\u73FE\u5834\u306B\u304A\u3051\u308B\u751F\u7523\u6027\u5411\u4E0A\u52B9\u679C\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30E9\u30A4\u30BF\u30FC"
-        ],
-        sourceName: "OpenAI Official Feed",
-        sourceUrl: "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-        tags: [
-          "OpenAI",
-          "ChatGPT",
-          "Codex",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-github-ai-podcast-from-algoraves-to-quantum-computing",
-        title: "GitHub Blog (AI & ML): Creative coding from algoraves to quantum computing",
-        date: "2026/12/09",
-        category: "agent_mcp",
-        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "tech",
-        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
-        summary: "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
-        impactForStaff: "GitHub\u516C\u5F0FAI\u30D6\u30ED\u30B0\u300CCreative coding from algoraves to quantum computing\u300D\u3002GitHub\u9023\u643A\u30FBPR\u30EC\u30D3\u30E5\u30FC\u30FBAI\u30CD\u30A4\u30C6\u30A3\u30D6\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u306E\u6539\u5584\u306B\u5F79\u7ACB\u3061\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30C6\u30C3\u30AF\u30EA\u30FC\u30C9"
-        ],
-        sourceName: "GitHub Blog (AI & ML) Official Feed",
-        sourceUrl: "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-        tags: [
-          "GitHub",
-          "AI Coding",
-          "\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC",
-          "\u6280\u8853\u89E3\u8AAC"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-figma-how-leaders-are-approaching-ai-adoption-that-end",
-        title: "Figma Blog: How leaders are approaching AI adoption that endures",
-        date: "2026/12/09",
-        category: "industry",
-        categoryLabel: "\u696D\u754C\u30FB\u6700\u65B0\u6280\u8853",
-        importance: "tech",
-        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
-        summary: "Figma\u2019s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.",
-        impactForStaff: "Figma\u516C\u5F0F\u30D6\u30ED\u30B0\u300CHow leaders are approaching AI adoption that endures\u300D\u3002UI/UX\u30C7\u30B6\u30A4\u30F3\u3068AI\u30FB\u30B3\u30FC\u30C9\u9023\u643A\u306E\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306B\u53C2\u8003\u3068\u306A\u308B\u60C5\u5831\u3067\u3059\u3002",
-        recommendedFor: [
-          "\u30C7\u30B6\u30A4\u30CA\u30FC",
-          "\u30D5\u30ED\u30F3\u30C8\u30A8\u30F3\u30C9\u958B\u767A\u8005",
-          "\u30D7\u30ED\u30C0\u30AF\u30C8\u30DE\u30CD\u30FC\u30B8\u30E3\u30FC"
-        ],
-        sourceName: "Figma Blog Official Feed",
-        sourceUrl: "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
-        tags: [
-          "Figma",
-          "UI/UX",
-          "Design System",
-          "\u30C7\u30B6\u30A4\u30F3\u9023\u643A"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-figma-inside-a-figma-pms-ai-toolkit",
-        title: "Figma Blog: Inside a Figma PM\u2019s AI toolkit",
-        date: "2026/12/09",
-        category: "industry",
-        categoryLabel: "\u696D\u754C\u30FB\u6700\u65B0\u6280\u8853",
-        importance: "tech",
-        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
-        summary: "Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his team\u2019s experiments became a shared toolkit for other PMs.",
-        impactForStaff: "Figma\u516C\u5F0F\u30D6\u30ED\u30B0\u300CInside a Figma PM\u2019s AI toolkit\u300D\u3002UI/UX\u30C7\u30B6\u30A4\u30F3\u3068AI\u30FB\u30B3\u30FC\u30C9\u9023\u643A\u306E\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306B\u53C2\u8003\u3068\u306A\u308B\u60C5\u5831\u3067\u3059\u3002",
-        recommendedFor: [
-          "\u30C7\u30B6\u30A4\u30CA\u30FC",
-          "\u30D5\u30ED\u30F3\u30C8\u30A8\u30F3\u30C9\u958B\u767A\u8005",
-          "\u30D7\u30ED\u30C0\u30AF\u30C8\u30DE\u30CD\u30FC\u30B8\u30E3\u30FC"
-        ],
-        sourceName: "Figma Blog Official Feed",
-        sourceUrl: "https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/",
-        tags: [
-          "Figma",
-          "UI/UX",
-          "Design System",
-          "\u30C7\u30B6\u30A4\u30F3\u9023\u643A"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-latentspace-ainews-nano-banana-3-editability-is-all-you-need",
-        title: "Latent Space: [AINews] Nano Banana 3: Editability is All You Need",
-        date: "2026/12/09",
-        category: "industry",
-        categoryLabel: "\u696D\u754C\u30FB\u6700\u65B0\u6280\u8853",
-        importance: "tech",
-        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
-        summary: "December 8, 2026 \u2014 Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-        impactForStaff: "AI\u30A8\u30F3\u30B8\u30CB\u30A2\u30EA\u30F3\u30B0\u5C02\u9580\u30E1\u30C7\u30A3\u30A2 Latent Space\u300C[AINews] Nano Banana 3: Editability is All You Need\u300D\u3002\u6700\u65B0\u306EAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u8A2D\u8A08\u30FB\u5B9F\u52D9\u9069\u7528\u306E\u30C8\u30EC\u30F3\u30C9\u3092\u628A\u63E1\u3067\u304D\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8",
-          "AI\u63A8\u9032\u62C5\u5F53"
-        ],
-        sourceName: "Latent Space Official Feed",
-        sourceUrl: "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-        tags: [
-          "Latent Space",
-          "AI Engineering",
-          "Agentic AI",
-          "\u6280\u8853\u52D5\u5411"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-claude-code-v21341",
-        title: "Claude Code: v2.1.341",
-        date: "2026/12/09",
-        category: "agent_mcp",
-        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: `<h2>What's changed</h2> <ul> <li>Added <code>customHeadersHelper</code>, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token</li> <li>Fixed sessions starting in auto mode when <code>"defaultMode":...`,
-        impactForStaff: "Anthropic\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CClaude Code\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300Cv2.1.341\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2"
-        ],
-        sourceName: "Claude Code Official Feed",
-        sourceUrl: "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
-        tags: [
-          "Claude Code",
-          "Anthropic",
-          "AI Coding",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-github-copilot-2026-12-09-filter-comments-by-severity-in-copilo",
-        title: "GitHub Copilot: Severity filters for GitHub Copilot code review",
-        date: "2026/12/09",
-        category: "agent_mcp",
-        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
-        impactForStaff: "GitHub Copilot\u306E\u516C\u5F0F\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CSeverity filters for GitHub Copilot code review\u300D\u3002GitHub\u9023\u643A\u30FBPR\u30EC\u30D3\u30E5\u30FC\u30FBAI\u30CD\u30A4\u30C6\u30A3\u30D6\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u306E\u6539\u5584\u306B\u5F79\u7ACB\u3061\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2"
-        ],
-        sourceName: "GitHub Copilot Official Feed",
-        sourceUrl: "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
-        tags: [
-          "GitHub Copilot",
-          "GitHub",
-          "AI Coding",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-deepmind-nano-banana-3-brings-precise-creative-control-to",
-        title: "Google DeepMind: Nano Banana 3 brings precise creative control to your images",
-        date: "2026/12/08",
+        id: "live-deepmind-bringing-real-time-security-oversight-to-ai-agen",
+        title: "Google DeepMind: Bringing real-time security oversight to AI agents",
+        date: "2026/12/22",
         category: "google",
         categoryLabel: "Google / Antigravity",
         importance: "hot",
         importanceLabel: "HOT \u{1F525}",
-        summary: "Google DeepMind \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
-        impactForStaff: "Google DeepMind\u306E\u6700\u65B0\u77E5\u80FD\u30FB\u63A8\u8AD6\u30E2\u30C7\u30EB\u300CNano Banana 3 brings precise creative control to your images\u300D\u306B\u95A2\u3059\u308B\u516C\u5F0F\u767A\u8868\u3002\u793E\u5185\u3067\u306E\u6D3B\u7528\u691C\u8A3C\u304A\u3088\u3073\u696D\u52D9\u52B9\u7387\u5316\u3078\u306E\u9069\u7528\u3092\u691C\u8A0E\u3057\u307E\u3059\u3002",
+        summary: "An early assessment of Google DeepMind\u2019s built-in security oversight agent.",
+        impactForStaff: "Google DeepMind\u306E\u6700\u65B0\u77E5\u80FD\u30FB\u63A8\u8AD6\u30E2\u30C7\u30EB\u300CBringing real-time security oversight to AI agents\u300D\u306B\u95A2\u3059\u308B\u516C\u5F0F\u767A\u8868\u3002\u793E\u5185\u3067\u306E\u6D3B\u7528\u691C\u8A3C\u304A\u3088\u3073\u696D\u52D9\u52B9\u7387\u5316\u3078\u306E\u9069\u7528\u3092\u691C\u8A0E\u3057\u307E\u3059\u3002",
         recommendedFor: [
           "\u5168\u793E\u54E1",
           "\u30A8\u30F3\u30B8\u30CB\u30A2",
           "\u4F01\u753B\u30FB\u30C7\u30FC\u30BF\u63A8\u9032"
         ],
         sourceName: "Google DeepMind Official Feed",
-        sourceUrl: "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        sourceUrl: "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
         tags: [
           "Google DeepMind",
           "Frontier AI",
@@ -37673,15 +37279,261 @@ var portal_snapshot_default = {
         isLiveSynced: true
       },
       {
-        id: "live-antigravity-nano-banana-3",
-        title: "Google Antigravity: Nano Banana 3 in Google Antigravity",
-        date: "2026/12/08",
+        id: "live-openai-chatgpt-financial-services-updates",
+        title: "OpenAI: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+        date: "2026/12/22",
+        category: "model",
+        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        impactForStaff: "OpenAI\u306E\u6700\u65B0\u6A5F\u80FD\u30FB\u30E2\u30C7\u30EB\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CThe new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra\u300D\u3002\u30C9\u30AD\u30E5\u30E1\u30F3\u30C8\u4F5C\u6210\u30FB\u30B3\u30FC\u30C9\u751F\u6210\u306E\u73FE\u5834\u306B\u304A\u3051\u308B\u751F\u7523\u6027\u5411\u4E0A\u52B9\u679C\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30E9\u30A4\u30BF\u30FC"
+        ],
+        sourceName: "OpenAI Official Feed",
+        sourceUrl: "https://openai.com/index/chatgpt-financial-services-updates",
+        tags: [
+          "OpenAI",
+          "ChatGPT",
+          "Codex",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-openai-openai-safety-cases-update",
+        title: "OpenAI: An update on OpenAI\u2019s approach to safety cases",
+        date: "2026/12/22",
+        category: "model",
+        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        impactForStaff: "OpenAI\u306E\u6700\u65B0\u6A5F\u80FD\u30FB\u30E2\u30C7\u30EB\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CAn update on OpenAI\u2019s approach to safety cases\u300D\u3002\u30C9\u30AD\u30E5\u30E1\u30F3\u30C8\u4F5C\u6210\u30FB\u30B3\u30FC\u30C9\u751F\u6210\u306E\u73FE\u5834\u306B\u304A\u3051\u308B\u751F\u7523\u6027\u5411\u4E0A\u52B9\u679C\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30E9\u30A4\u30BF\u30FC"
+        ],
+        sourceName: "OpenAI Official Feed",
+        sourceUrl: "https://openai.com/index/openai-safety-cases-update",
+        tags: [
+          "OpenAI",
+          "ChatGPT",
+          "Codex",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-openai-opening-an-openai-office-in-canada",
+        title: "OpenAI: Opening an OpenAI Office in Canada",
+        date: "2026/12/22",
+        category: "model",
+        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        impactForStaff: "OpenAI\u306E\u6700\u65B0\u6A5F\u80FD\u30FB\u30E2\u30C7\u30EB\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300COpening an OpenAI Office in Canada\u300D\u3002\u30C9\u30AD\u30E5\u30E1\u30F3\u30C8\u4F5C\u6210\u30FB\u30B3\u30FC\u30C9\u751F\u6210\u306E\u73FE\u5834\u306B\u304A\u3051\u308B\u751F\u7523\u6027\u5411\u4E0A\u52B9\u679C\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30E9\u30A4\u30BF\u30FC"
+        ],
+        sourceName: "OpenAI Official Feed",
+        sourceUrl: "https://openai.com/index/opening-an-openai-office-in-canada",
+        tags: [
+          "OpenAI",
+          "ChatGPT",
+          "Codex",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-mistral-mistral-discovery",
+        title: "Mistral AI: Mistral Discovery: Frontier AI in the hands of scientists",
+        date: "2026/12/22",
+        category: "model",
+        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+        impactForStaff: "Mistral AI\u306E\u516C\u5F0F\u767A\u8868\u300CMistral Discovery: Frontier AI in the hands of scientists\u300D\u3002\u30AA\u30FC\u30D7\u30F3\u30A6\u30A7\u30A4\u30C8\u30E2\u30C7\u30EB\u3084\u9AD8\u52B9\u7387\u63A8\u8AD6\u57FA\u76E4\u306E\u6280\u8853\u52D5\u5411\u3068\u3057\u3066\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8",
+          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
+        ],
+        sourceName: "Mistral AI Official Feed",
+        sourceUrl: "https://mistral.ai/news/mistral-discovery/",
+        tags: [
+          "Mistral AI",
+          "Open Weights",
+          "\u57FA\u76E4\u30E2\u30C7\u30EB",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-github-ai-qubot-season-two-how-githubs-in-house-analytics-",
+        title: "GitHub Blog (AI & ML): What if your data analytics agent can learn in between requests?",
+        date: "2026/12/22",
+        category: "agent_mcp",
+        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
+        importance: "tech",
+        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
+        summary: "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+        impactForStaff: "GitHub\u516C\u5F0FAI\u30D6\u30ED\u30B0\u300CWhat if your data analytics agent can learn in between requests?\u300D\u3002GitHub\u9023\u643A\u30FBPR\u30EC\u30D3\u30E5\u30FC\u30FBAI\u30CD\u30A4\u30C6\u30A3\u30D6\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u306E\u6539\u5584\u306B\u5F79\u7ACB\u3061\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30C6\u30C3\u30AF\u30EA\u30FC\u30C9"
+        ],
+        sourceName: "GitHub Blog (AI & ML) Official Feed",
+        sourceUrl: "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+        tags: [
+          "GitHub",
+          "AI Coding",
+          "\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC",
+          "\u6280\u8853\u89E3\u8AAC"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-latentspace-ainews-claude-opus-sonnet-5-6",
+        title: "Latent Space: [AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+        date: "2026/12/22",
+        category: "industry",
+        categoryLabel: "\u696D\u754C\u30FB\u6700\u65B0\u6280\u8853",
+        importance: "tech",
+        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
+        summary: "December 21, 2026 \u2014 Opus leads on intelligence and cost efficiency as developers push back on Anthropic\u2019s pretraining safeguards.",
+        impactForStaff: "AI\u30A8\u30F3\u30B8\u30CB\u30A2\u30EA\u30F3\u30B0\u5C02\u9580\u30E1\u30C7\u30A3\u30A2 Latent Space\u300C[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of...\u300D\u3002\u6700\u65B0\u306EAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u8A2D\u8A08\u30FB\u5B9F\u52D9\u9069\u7528\u306E\u30C8\u30EC\u30F3\u30C9\u3092\u628A\u63E1\u3067\u304D\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8",
+          "AI\u63A8\u9032\u62C5\u5F53"
+        ],
+        sourceName: "Latent Space Official Feed",
+        sourceUrl: "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        tags: [
+          "Latent Space",
+          "AI Engineering",
+          "Agentic AI",
+          "\u6280\u8853\u52D5\u5411"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-claude-code-v21356",
+        title: "Claude Code: v2.1.356",
+        date: "2026/12/22",
+        category: "agent_mcp",
+        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "<h2>What's changed</h2> <ul> <li>Bug fixes and reliability improvements</li> </ul>",
+        impactForStaff: "Anthropic\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CClaude Code\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300Cv2.1.356\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2"
+        ],
+        sourceName: "Claude Code Official Feed",
+        sourceUrl: "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+        tags: [
+          "Claude Code",
+          "Anthropic",
+          "AI Coding",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-claude-code-v21355",
+        title: "Claude Code: v2.1.355",
+        date: "2026/12/22",
+        category: "agent_mcp",
+        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "<h2>What's changed</h2> <ul> <li>Bug fixes and reliability improvements</li> </ul>",
+        impactForStaff: "Anthropic\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CClaude Code\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300Cv2.1.355\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2"
+        ],
+        sourceName: "Claude Code Official Feed",
+        sourceUrl: "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+        tags: [
+          "Claude Code",
+          "Anthropic",
+          "AI Coding",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-openai-codex-rust-v01810-alpha2",
+        title: "OpenAI Codex: 0.181.0-alpha.2",
+        date: "2026/12/22",
+        category: "agent_mcp",
+        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "<p>Release 0.181.0-alpha.2</p>",
+        impactForStaff: "OpenAI\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CCodex\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300C0.181.0-alpha.2\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2"
+        ],
+        sourceName: "OpenAI Codex Official Feed",
+        sourceUrl: "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
+        tags: [
+          "OpenAI Codex",
+          "OpenAI",
+          "AI Coding",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-openai-codex-rust-v01810-alpha1",
+        title: "OpenAI Codex: 0.181.0-alpha.1",
+        date: "2026/12/22",
+        category: "agent_mcp",
+        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "<p>Release 0.181.0-alpha.1</p>",
+        impactForStaff: "OpenAI\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CCodex\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300C0.181.0-alpha.1\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2"
+        ],
+        sourceName: "OpenAI Codex Official Feed",
+        sourceUrl: "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
+        tags: [
+          "OpenAI Codex",
+          "OpenAI",
+          "AI Coding",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-antigravity-antigravity-mobile",
+        title: "Google Antigravity: Introducing Google Antigravity on Android and iOS",
+        date: "2026/12/21",
         category: "google",
         categoryLabel: "Google / Antigravity",
         importance: "hot",
         importanceLabel: "HOT \u{1F525}",
-        summary: "Starting today, Nano Banana 3 is rolling out in Google Antigravity.",
-        impactForStaff: "Google Antigravity\u306E\u6700\u65B0\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CNano Banana 3 in Google Antigravity\u300D\u3002\u516C\u5F0F\u30D7\u30E9\u30B0\u30A4\u30F3\u3084\u30AB\u30B9\u30BF\u30E0\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u3092\u6D3B\u7528\u3057\u305F\u958B\u767A\u52B9\u7387\u5316\u3068\u5B89\u5168\u306A\u30EA\u30EA\u30FC\u30B9\u30D1\u30A4\u30D7\u30E9\u30A4\u30F3\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
+        summary: "Google Antigravity is now available as a native mobile app on Android and iOS.",
+        impactForStaff: "Google Antigravity\u306E\u6700\u65B0\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CIntroducing Google Antigravity on Android and iOS\u300D\u3002\u516C\u5F0F\u30D7\u30E9\u30B0\u30A4\u30F3\u3084\u30AB\u30B9\u30BF\u30E0\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u3092\u6D3B\u7528\u3057\u305F\u958B\u767A\u52B9\u7387\u5316\u3068\u5B89\u5168\u306A\u30EA\u30EA\u30FC\u30B9\u30D1\u30A4\u30D7\u30E9\u30A4\u30F3\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
         recommendedFor: [
           "\u5168\u793E\u54E1",
           "\u30A8\u30F3\u30B8\u30CB\u30A2",
@@ -37689,7 +37541,7 @@ var portal_snapshot_default = {
           "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
         ],
         sourceName: "Google Antigravity Official Feed",
-        sourceUrl: "https://antigravity.google/blog/nano-banana-3",
+        sourceUrl: "https://antigravity.google/blog/antigravity-mobile",
         tags: [
           "Google Antigravity",
           "Custom Agents",
@@ -37699,45 +37551,121 @@ var portal_snapshot_default = {
         isLiveSynced: true
       },
       {
-        id: "live-claude-code-v21340",
-        title: "Claude Code: v2.1.340",
-        date: "2026/12/08",
+        id: "live-huggingface-lfm3-dflash2",
+        title: "Hugging Face: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        date: "2026/12/21",
         category: "agent_mcp",
         categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "<h2>What's changed</h2> <ul> <li>Added <code>lockedEffortLevel</code> to managed settings, so admins can lock the effort level for their organization</li> <li>Added Google sign-in in <code>/login</code> for organizations that use Vertex AI and are managed...",
-        impactForStaff: "Anthropic\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CClaude Code\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300Cv2.1.340\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        importance: "tech",
+        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
+        summary: "Hugging Face \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
+        impactForStaff: "Hugging Face\u516C\u5F0F\u30D6\u30ED\u30B0\u300CUp to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters\u300D\u3002\u30AA\u30FC\u30D7\u30F3\u30BD\u30FC\u30B9AI\u30A8\u30B3\u30B7\u30B9\u30C6\u30E0\u30FB\u30E2\u30C7\u30EB\u8A55\u4FA1\u30FB\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u5B9F\u88C5\u306E\u53C2\u8003\u77E5\u898B\u3067\u3059\u3002",
         recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2"
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30C7\u30FC\u30BF\u30B5\u30A4\u30A8\u30F3\u30C6\u30A3\u30B9\u30C8",
+          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8"
         ],
-        sourceName: "Claude Code Official Feed",
-        sourceUrl: "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+        sourceName: "Hugging Face Official Feed",
+        sourceUrl: "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
         tags: [
-          "Claude Code",
-          "Anthropic",
-          "AI Coding",
-          "\u516C\u5F0F\u767A\u8868"
+          "Hugging Face",
+          "OSS AI",
+          "\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u8A55\u4FA1",
+          "\u6280\u8853\u89E3\u8AAC"
         ],
         isLiveSynced: true
       },
       {
-        id: "live-meta-muse-meet-muse-your-personal-ai-agent-now-in-the-eu",
-        title: "Meta Newsroom (Muse): Meet Muse: Your Personal AI Agent, Now in the EU",
-        date: "2026/12/07",
+        id: "live-huggingface-from-prompt-to-action-agentic-control-of-microdu",
+        title: "Hugging Face: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        date: "2026/12/21",
+        category: "agent_mcp",
+        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
+        importance: "tech",
+        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
+        summary: "Hugging Face \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
+        impactForStaff: "Hugging Face\u516C\u5F0F\u30D6\u30ED\u30B0\u300CFrom Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano\u300D\u3002\u30AA\u30FC\u30D7\u30F3\u30BD\u30FC\u30B9AI\u30A8\u30B3\u30B7\u30B9\u30C6\u30E0\u30FB\u30E2\u30C7\u30EB\u8A55\u4FA1\u30FB\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u5B9F\u88C5\u306E\u53C2\u8003\u77E5\u898B\u3067\u3059\u3002",
+        recommendedFor: [
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30C7\u30FC\u30BF\u30B5\u30A4\u30A8\u30F3\u30C6\u30A3\u30B9\u30C8",
+          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8"
+        ],
+        sourceName: "Hugging Face Official Feed",
+        sourceUrl: "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        tags: [
+          "Hugging Face",
+          "OSS AI",
+          "\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u8A55\u4FA1",
+          "\u6280\u8853\u89E3\u8AAC"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-github-ai-highlights-from-git-2-98",
+        title: "GitHub Blog (AI & ML): Highlights from Git 2.98",
+        date: "2026/12/21",
+        category: "agent_mcp",
+        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
+        importance: "tech",
+        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
+        summary: "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.",
+        impactForStaff: "GitHub\u516C\u5F0FAI\u30D6\u30ED\u30B0\u300CHighlights from Git 2.98\u300D\u3002GitHub\u9023\u643A\u30FBPR\u30EC\u30D3\u30E5\u30FC\u30FBAI\u30CD\u30A4\u30C6\u30A3\u30D6\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u306E\u6539\u5584\u306B\u5F79\u7ACB\u3061\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30C6\u30C3\u30AF\u30EA\u30FC\u30C9"
+        ],
+        sourceName: "GitHub Blog (AI & ML) Official Feed",
+        sourceUrl: "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        tags: [
+          "GitHub",
+          "AI Coding",
+          "\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC",
+          "\u6280\u8853\u89E3\u8AAC"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-latentspace-how-y-combinator-reinvented-itself-for-ai-jared-",
+        title: "Latent Space: How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+        date: "2026/12/21",
+        category: "industry",
+        categoryLabel: "\u696D\u754C\u30FB\u6700\u65B0\u6280\u8853",
+        importance: "tech",
+        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
+        summary: "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+        impactForStaff: "AI\u30A8\u30F3\u30B8\u30CB\u30A2\u30EA\u30F3\u30B0\u5C02\u9580\u30E1\u30C7\u30A3\u30A2 Latent Space\u300CHow Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator\u300D\u3002\u6700\u65B0\u306EAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u8A2D\u8A08\u30FB\u5B9F\u52D9\u9069\u7528\u306E\u30C8\u30EC\u30F3\u30C9\u3092\u628A\u63E1\u3067\u304D\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8",
+          "AI\u63A8\u9032\u62C5\u5F53"
+        ],
+        sourceName: "Latent Space Official Feed",
+        sourceUrl: "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        tags: [
+          "Latent Space",
+          "AI Engineering",
+          "Agentic AI",
+          "\u6280\u8853\u52D5\u5411"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-meta-muse-muse-network-connect-your-muses-and-get-more-don",
+        title: "Meta Newsroom (Muse): Muse Network: Connect Your Muses and Get More Done Together",
+        date: "2026/12/21",
         category: "muse",
         categoryLabel: "Meta / Muse",
         importance: "official",
         importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts at Berlin\u2019s Christmas markets to suit the people on your list &#8211; Muse can help you get it done. And from today, Meta\u2019s...",
-        impactForStaff: "Meta\u516C\u5F0F\u767A\u8868\u300CMeet Muse: Your Personal AI Agent, Now in the EU\u300D\u3002Meta\u306E\u30D1\u30FC\u30BD\u30CA\u30EBAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CMuse\u300D\u306E\u63D0\u4F9B\u52D5\u5411\u3068\u3057\u3066\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        summary: "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf. The post Muse Network: Connect Your Muses and Get More Done Together appeared first on Meta Newsroom.",
+        impactForStaff: "Meta\u516C\u5F0F\u767A\u8868\u300CMuse Network: Connect Your Muses and Get More Done Together\u300D\u3002Meta\u306E\u30D1\u30FC\u30BD\u30CA\u30EBAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CMuse\u300D\u306E\u63D0\u4F9B\u52D5\u5411\u3068\u3057\u3066\u78BA\u8A8D\u3057\u307E\u3059\u3002",
         recommendedFor: [
           "\u5168\u793E\u54E1",
           "\u30A8\u30F3\u30B8\u30CB\u30A2"
         ],
         sourceName: "Meta Newsroom (Muse) Official Feed",
-        sourceUrl: "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+        sourceUrl: "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
         tags: [
           "Meta",
           "Muse",
@@ -37747,26 +37675,350 @@ var portal_snapshot_default = {
         isLiveSynced: true
       },
       {
-        id: "live-claude-code-v21339",
-        title: "Claude Code: v2.1.339",
-        date: "2026/12/07",
+        id: "live-claude-code-v21354",
+        title: "Claude Code: v2.1.354",
+        date: "2026/12/21",
         category: "agent_mcp",
         categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
         importance: "official",
         importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "<h2>What's changed</h2> <ul> <li>Added Haiku 5.5 to <code>/model</code> on Bedrock, Vertex and Foundry</li> <li>Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit,...",
-        impactForStaff: "Anthropic\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CClaude Code\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300Cv2.1.339\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        summary: "<h2>What's changed</h2> <ul> <li>Added Claude Opus 5.6 (<code>claude-opus-5-6</code>), now the default Opus model on most plans and providers \u2014 1M context, $4/$20 per Mtok</li> <li>Added Claude Sonnet 5.6 (<code>claude-sonnet-5-6</code>), now the default...",
+        impactForStaff: "Anthropic\u306E\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CClaude Code\u300D\u306E\u516C\u5F0F\u30EA\u30EA\u30FC\u30B9\u300Cv2.1.354\u300D\u3002AI\u30B3\u30FC\u30C7\u30A3\u30F3\u30B0\u652F\u63F4\u306E\u73FE\u5834\u9069\u7528\u3068\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306E\u89B3\u70B9\u3067\u78BA\u8A8D\u3057\u307E\u3059\u3002",
         recommendedFor: [
           "\u5168\u793E\u54E1",
           "\u30A8\u30F3\u30B8\u30CB\u30A2"
         ],
         sourceName: "Claude Code Official Feed",
-        sourceUrl: "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+        sourceUrl: "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
         tags: [
           "Claude Code",
           "Anthropic",
           "AI Coding",
           "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-github-copilot-2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6",
+        title: "GitHub Copilot: Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+        date: "2026/12/21",
+        category: "agent_mcp",
+        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog.",
+        impactForStaff: "GitHub Copilot\u306E\u516C\u5F0F\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CClaude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot\u300D\u3002GitHub\u9023\u643A\u30FBPR\u30EC\u30D3\u30E5\u30FC\u30FBAI\u30CD\u30A4\u30C6\u30A3\u30D6\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u306E\u6539\u5584\u306B\u5F79\u7ACB\u3061\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2"
+        ],
+        sourceName: "GitHub Copilot Official Feed",
+        sourceUrl: "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+        tags: [
+          "GitHub Copilot",
+          "GitHub",
+          "AI Coding",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-github-copilot-2026-12-21-gpt-ada-is-now-in-private-preview-for",
+        title: "GitHub Copilot: GPT-Ada is now in private preview for GitHub Copilot",
+        date: "2026/12/21",
+        category: "agent_mcp",
+        categoryLabel: "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u30FBMCP",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog.",
+        impactForStaff: "GitHub Copilot\u306E\u516C\u5F0F\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CGPT-Ada is now in private preview for GitHub Copilot\u300D\u3002GitHub\u9023\u643A\u30FBPR\u30EC\u30D3\u30E5\u30FC\u30FBAI\u30CD\u30A4\u30C6\u30A3\u30D6\u958B\u767A\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u306E\u6539\u5584\u306B\u5F79\u7ACB\u3061\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2"
+        ],
+        sourceName: "GitHub Copilot Official Feed",
+        sourceUrl: "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+        tags: [
+          "GitHub Copilot",
+          "GitHub",
+          "AI Coding",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-antigravity-gemini-helium-in-google-antigravity",
+        title: "Google Antigravity: Gemini Helium in Google Antigravity",
+        date: "2026/12/18",
+        category: "google",
+        categoryLabel: "Google / Antigravity",
+        importance: "hot",
+        importanceLabel: "HOT \u{1F525}",
+        summary: "Today, we're rolling out Gemini Helium in Google Antigravity, bringing best-in-class intelligence with speed and efficiency for high-frequency workflows and\u2026",
+        impactForStaff: "Google Antigravity\u306E\u6700\u65B0\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CGemini Helium in Google Antigravity\u300D\u3002\u516C\u5F0F\u30D7\u30E9\u30B0\u30A4\u30F3\u3084\u30AB\u30B9\u30BF\u30E0\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u3092\u6D3B\u7528\u3057\u305F\u958B\u767A\u52B9\u7387\u5316\u3068\u5B89\u5168\u306A\u30EA\u30EA\u30FC\u30B9\u30D1\u30A4\u30D7\u30E9\u30A4\u30F3\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30E2\u30D0\u30A4\u30EB\u958B\u767A\u8005",
+          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
+        ],
+        sourceName: "Google Antigravity Official Feed",
+        sourceUrl: "https://antigravity.google/blog/gemini-helium-in-google-antigravity",
+        tags: [
+          "Google Antigravity",
+          "Custom Agents",
+          "Plugins",
+          "\u516C\u5F0F\u30D6\u30ED\u30B0"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-figma-jeetu-patels-10-rules",
+        title: "Figma Blog: Jeetu Patel\u2019s 10 rules for building AI products at scale",
+        date: "2026/12/18",
+        category: "industry",
+        categoryLabel: "\u696D\u754C\u30FB\u6700\u65B0\u6280\u8853",
+        importance: "tech",
+        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
+        summary: "Cisco\u2019s President and Chief Product Officer shares his approach to sweating the details, giving designers a seat at the table, and building products people can\u2019t help talking about.",
+        impactForStaff: "Figma\u516C\u5F0F\u30D6\u30ED\u30B0\u300CJeetu Patel\u2019s 10 rules for building AI products at scale\u300D\u3002UI/UX\u30C7\u30B6\u30A4\u30F3\u3068AI\u30FB\u30B3\u30FC\u30C9\u9023\u643A\u306E\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306B\u53C2\u8003\u3068\u306A\u308B\u60C5\u5831\u3067\u3059\u3002",
+        recommendedFor: [
+          "\u30C7\u30B6\u30A4\u30CA\u30FC",
+          "\u30D5\u30ED\u30F3\u30C8\u30A8\u30F3\u30C9\u958B\u767A\u8005",
+          "\u30D7\u30ED\u30C0\u30AF\u30C8\u30DE\u30CD\u30FC\u30B8\u30E3\u30FC"
+        ],
+        sourceName: "Figma Blog Official Feed",
+        sourceUrl: "https://www.figma.com/blog/jeetu-patels-10-rules/",
+        tags: [
+          "Figma",
+          "UI/UX",
+          "Design System",
+          "\u30C7\u30B6\u30A4\u30F3\u9023\u643A"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-meta-muse-meta-2026-highlights-ai-glasses-data-centers-mus",
+        title: "Meta Newsroom (Muse): Meta\u2019s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+        date: "2026/12/18",
+        category: "muse",
+        categoryLabel: "Meta / Muse",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "This year, we launched Muse, the world\u2019s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is...",
+        impactForStaff: "Meta\u516C\u5F0F\u767A\u8868\u300CMeta\u2019s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future\u300D\u3002Meta\u306E\u30D1\u30FC\u30BD\u30CA\u30EBAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CMuse\u300D\u306E\u63D0\u4F9B\u52D5\u5411\u3068\u3057\u3066\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2"
+        ],
+        sourceName: "Meta Newsroom (Muse) Official Feed",
+        sourceUrl: "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+        tags: [
+          "Meta",
+          "Muse",
+          "\u30D1\u30FC\u30BD\u30CA\u30EBAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-antigravity-agent-view-in-antigravity-cli",
+        title: "Google Antigravity: Introducing Agent View in Antigravity CLI",
+        date: "2026/12/17",
+        category: "google",
+        categoryLabel: "Google / Antigravity",
+        importance: "hot",
+        importanceLabel: "HOT \u{1F525}",
+        summary: "If you use the Antigravity CLI (agy) every day, you probably run multiple agents in parallel across repositories, branches, and SSH hosts.",
+        impactForStaff: "Google Antigravity\u306E\u6700\u65B0\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CIntroducing Agent View in Antigravity CLI\u300D\u3002\u516C\u5F0F\u30D7\u30E9\u30B0\u30A4\u30F3\u3084\u30AB\u30B9\u30BF\u30E0\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u3092\u6D3B\u7528\u3057\u305F\u958B\u767A\u52B9\u7387\u5316\u3068\u5B89\u5168\u306A\u30EA\u30EA\u30FC\u30B9\u30D1\u30A4\u30D7\u30E9\u30A4\u30F3\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30E2\u30D0\u30A4\u30EB\u958B\u767A\u8005",
+          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
+        ],
+        sourceName: "Google Antigravity Official Feed",
+        sourceUrl: "https://antigravity.google/blog/agent-view-in-antigravity-cli",
+        tags: [
+          "Google Antigravity",
+          "Custom Agents",
+          "Plugins",
+          "\u516C\u5F0F\u30D6\u30ED\u30B0"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-mistral-mistral-5",
+        title: "Mistral AI: Mistral 5. Nano and Flash",
+        date: "2026/12/17",
+        category: "model",
+        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "Mistral AI \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
+        impactForStaff: "Mistral AI\u306E\u516C\u5F0F\u767A\u8868\u300CMistral 5. Nano and Flash\u300D\u3002\u30AA\u30FC\u30D7\u30F3\u30A6\u30A7\u30A4\u30C8\u30E2\u30C7\u30EB\u3084\u9AD8\u52B9\u7387\u63A8\u8AD6\u57FA\u76E4\u306E\u6280\u8853\u52D5\u5411\u3068\u3057\u3066\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8",
+          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
+        ],
+        sourceName: "Mistral AI Official Feed",
+        sourceUrl: "https://mistral.ai/news/mistral-5/",
+        tags: [
+          "Mistral AI",
+          "Open Weights",
+          "\u57FA\u76E4\u30E2\u30C7\u30EB",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-figma-how-we-built-a-data-ecosystem-for-ai-agents",
+        title: "Figma Blog: How we built a data ecosystem for AI agents",
+        date: "2026/12/17",
+        category: "industry",
+        categoryLabel: "\u696D\u754C\u30FB\u6700\u65B0\u6280\u8853",
+        importance: "tech",
+        importanceLabel: "\u6280\u8853\u89E3\u8AAC",
+        summary: "Here\u2019s how we surround our agents with context and skills for data science, making them more useful and trustworthy for our team.",
+        impactForStaff: "Figma\u516C\u5F0F\u30D6\u30ED\u30B0\u300CHow we built a data ecosystem for AI agents\u300D\u3002UI/UX\u30C7\u30B6\u30A4\u30F3\u3068AI\u30FB\u30B3\u30FC\u30C9\u9023\u643A\u306E\u30EF\u30FC\u30AF\u30D5\u30ED\u30FC\u6539\u5584\u306B\u53C2\u8003\u3068\u306A\u308B\u60C5\u5831\u3067\u3059\u3002",
+        recommendedFor: [
+          "\u30C7\u30B6\u30A4\u30CA\u30FC",
+          "\u30D5\u30ED\u30F3\u30C8\u30A8\u30F3\u30C9\u958B\u767A\u8005",
+          "\u30D7\u30ED\u30C0\u30AF\u30C8\u30DE\u30CD\u30FC\u30B8\u30E3\u30FC"
+        ],
+        sourceName: "Figma Blog Official Feed",
+        sourceUrl: "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/",
+        tags: [
+          "Figma",
+          "UI/UX",
+          "Design System",
+          "\u30C7\u30B6\u30A4\u30F3\u9023\u643A"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-deepmind-introducing-gemini-live-duplex-1-and-gemini-live",
+        title: "Google DeepMind: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        date: "2026/12/16",
+        category: "google",
+        categoryLabel: "Google / Antigravity",
+        importance: "hot",
+        importanceLabel: "HOT \u{1F525}",
+        summary: "Google DeepMind \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
+        impactForStaff: "Google DeepMind\u306E\u6700\u65B0\u77E5\u80FD\u30FB\u63A8\u8AD6\u30E2\u30C7\u30EB\u300CPushing the frontier of natural conversations with Gemini Live 1 and Gemini Live...\u300D\u306B\u95A2\u3059\u308B\u516C\u5F0F\u767A\u8868\u3002\u793E\u5185\u3067\u306E\u6D3B\u7528\u691C\u8A3C\u304A\u3088\u3073\u696D\u52D9\u52B9\u7387\u5316\u3078\u306E\u9069\u7528\u3092\u691C\u8A0E\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u4F01\u753B\u30FB\u30C7\u30FC\u30BF\u63A8\u9032"
+        ],
+        sourceName: "Google DeepMind Official Feed",
+        sourceUrl: "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        tags: [
+          "Google DeepMind",
+          "Frontier AI",
+          "Gemini",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-deepmind-advancing-frontier-cyber-defense-with-gemini-tit",
+        title: "Google DeepMind: Advancing frontier cyber defense with Gemini Titanium",
+        date: "2026/12/16",
+        category: "google",
+        categoryLabel: "Google / Antigravity",
+        importance: "hot",
+        importanceLabel: "HOT \u{1F525}",
+        summary: "Google DeepMind \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
+        impactForStaff: "Google DeepMind\u306E\u6700\u65B0\u77E5\u80FD\u30FB\u63A8\u8AD6\u30E2\u30C7\u30EB\u300CAdvancing frontier cyber defense with Gemini Titanium\u300D\u306B\u95A2\u3059\u308B\u516C\u5F0F\u767A\u8868\u3002\u793E\u5185\u3067\u306E\u6D3B\u7528\u691C\u8A3C\u304A\u3088\u3073\u696D\u52D9\u52B9\u7387\u5316\u3078\u306E\u9069\u7528\u3092\u691C\u8A0E\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u4F01\u753B\u30FB\u30C7\u30FC\u30BF\u63A8\u9032"
+        ],
+        sourceName: "Google DeepMind Official Feed",
+        sourceUrl: "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        tags: [
+          "Google DeepMind",
+          "Frontier AI",
+          "Gemini",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-meta-muse-introducing-muse-image-2-muse-video-2-new-ai-fea",
+        title: "Meta Newsroom (Muse): Tell Your Story With New Muse Image and Video Features",
+        date: "2026/12/16",
+        category: "muse",
+        categoryLabel: "Meta / Muse",
+        importance: "official",
+        importanceLabel: "\u516C\u5F0F\u767A\u8868",
+        summary: "Today, we're introducing new ways to create with Muse, powered by Muse Video 2 and Muse Image 2. The post Tell Your Story With New Muse Image and Video Features appeared first on Meta Newsroom.",
+        impactForStaff: "Meta\u516C\u5F0F\u767A\u8868\u300CTell Your Story With New Muse Image and Video Features\u300D\u3002Meta\u306E\u30D1\u30FC\u30BD\u30CA\u30EBAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u300CMuse\u300D\u306E\u63D0\u4F9B\u52D5\u5411\u3068\u3057\u3066\u78BA\u8A8D\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2"
+        ],
+        sourceName: "Meta Newsroom (Muse) Official Feed",
+        sourceUrl: "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+        tags: [
+          "Meta",
+          "Muse",
+          "\u30D1\u30FC\u30BD\u30CA\u30EBAI\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-deepmind-lyria-4-evolving-music-generation-into-co-produc",
+        title: "Google DeepMind: Lyria 4: Evolving music generation into co-production",
+        date: "2026/12/15",
+        category: "google",
+        categoryLabel: "Google / Antigravity",
+        importance: "hot",
+        importanceLabel: "HOT \u{1F525}",
+        summary: "Google DeepMind \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
+        impactForStaff: "Google DeepMind\u306E\u6700\u65B0\u77E5\u80FD\u30FB\u63A8\u8AD6\u30E2\u30C7\u30EB\u300CLyria 4: Evolving music generation into co-production\u300D\u306B\u95A2\u3059\u308B\u516C\u5F0F\u767A\u8868\u3002\u793E\u5185\u3067\u306E\u6D3B\u7528\u691C\u8A3C\u304A\u3088\u3073\u696D\u52D9\u52B9\u7387\u5316\u3078\u306E\u9069\u7528\u3092\u691C\u8A0E\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u4F01\u753B\u30FB\u30C7\u30FC\u30BF\u63A8\u9032"
+        ],
+        sourceName: "Google DeepMind Official Feed",
+        sourceUrl: "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        tags: [
+          "Google DeepMind",
+          "Frontier AI",
+          "Gemini",
+          "\u516C\u5F0F\u767A\u8868"
+        ],
+        isLiveSynced: true
+      },
+      {
+        id: "live-antigravity-accelerating-simulation-engines-with-gemini",
+        title: "Google Antigravity: Accelerating science's simulation engines with Gemini 4",
+        date: "2026/12/15",
+        category: "google",
+        categoryLabel: "Google / Antigravity",
+        importance: "hot",
+        importanceLabel: "HOT \u{1F525}",
+        summary: "Behind almost every new battery material, drug candidate, and weather forecast sits a simulation engine that predicts how atoms and molecules behave.",
+        impactForStaff: "Google Antigravity\u306E\u6700\u65B0\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CAccelerating science's simulation engines with Gemini 4\u300D\u3002\u516C\u5F0F\u30D7\u30E9\u30B0\u30A4\u30F3\u3084\u30AB\u30B9\u30BF\u30E0\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u3092\u6D3B\u7528\u3057\u305F\u958B\u767A\u52B9\u7387\u5316\u3068\u5B89\u5168\u306A\u30EA\u30EA\u30FC\u30B9\u30D1\u30A4\u30D7\u30E9\u30A4\u30F3\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
+        recommendedFor: [
+          "\u5168\u793E\u54E1",
+          "\u30A8\u30F3\u30B8\u30CB\u30A2",
+          "\u30E2\u30D0\u30A4\u30EB\u958B\u767A\u8005",
+          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
+        ],
+        sourceName: "Google Antigravity Official Feed",
+        sourceUrl: "https://antigravity.google/blog/accelerating-simulation-engines-with-gemini",
+        tags: [
+          "Google Antigravity",
+          "Custom Agents",
+          "Plugins",
+          "\u516C\u5F0F\u30D6\u30ED\u30B0"
         ],
         isLiveSynced: true
       },
@@ -37791,209 +38043,6 @@ var portal_snapshot_default = {
           "AI Coding",
           "\u958B\u767A\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8",
           "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-antigravity-autonomous-codebase-optimization-with-teamwork",
-        title: "Google Antigravity: Autonomous codebase optimization with Antigravity and Gemini",
-        date: "2026/12/03",
-        category: "google",
-        categoryLabel: "Google / Antigravity",
-        importance: "hot",
-        importanceLabel: "HOT \u{1F525}",
-        summary: "Agents in Google Antigravity, powered by Gemini, deliver up to 2.69\xD7 speedups on DeepSeek-V4 TPU kernels, find candidate scheduling changes that cut TPU\u2026",
-        impactForStaff: "Google Antigravity\u306E\u6700\u65B0\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CAutonomous codebase optimization with Antigravity and Gemini\u300D\u3002\u516C\u5F0F\u30D7\u30E9\u30B0\u30A4\u30F3\u3084\u30AB\u30B9\u30BF\u30E0\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u3092\u6D3B\u7528\u3057\u305F\u958B\u767A\u52B9\u7387\u5316\u3068\u5B89\u5168\u306A\u30EA\u30EA\u30FC\u30B9\u30D1\u30A4\u30D7\u30E9\u30A4\u30F3\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30E2\u30D0\u30A4\u30EB\u958B\u767A\u8005",
-          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
-        ],
-        sourceName: "Google Antigravity Official Feed",
-        sourceUrl: "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork",
-        tags: [
-          "Google Antigravity",
-          "Custom Agents",
-          "Plugins",
-          "\u516C\u5F0F\u30D6\u30ED\u30B0"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-mistral-mistral-crash-dynamics",
-        title: "Mistral AI: Introducing Mistral Crash Dynamics.",
-        date: "2026/12/03",
-        category: "model",
-        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
-        impactForStaff: "Mistral AI\u306E\u516C\u5F0F\u767A\u8868\u300CIntroducing Mistral Crash Dynamics.\u300D\u3002\u30AA\u30FC\u30D7\u30F3\u30A6\u30A7\u30A4\u30C8\u30E2\u30C7\u30EB\u3084\u9AD8\u52B9\u7387\u63A8\u8AD6\u57FA\u76E4\u306E\u6280\u8853\u52D5\u5411\u3068\u3057\u3066\u78BA\u8A8D\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8",
-          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
-        ],
-        sourceName: "Mistral AI Official Feed",
-        sourceUrl: "https://mistral.ai/news/mistral-crash-dynamics/",
-        tags: [
-          "Mistral AI",
-          "Open Weights",
-          "\u57FA\u76E4\u30E2\u30C7\u30EB",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-mistral-keyrings-textorca-watermark",
-        title: "Mistral AI: Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-        date: "2026/12/02",
-        category: "model",
-        categoryLabel: "\u57FA\u76E4\u30E2\u30C7\u30EB\u30FBLLM",
-        importance: "official",
-        importanceLabel: "\u516C\u5F0F\u767A\u8868",
-        summary: "Mistral AI \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
-        impactForStaff: "Mistral AI\u306E\u516C\u5F0F\u767A\u8868\u300CKeyrings and TextOrca: a diversity-preserving, distortion-free watermark and a...\u300D\u3002\u30AA\u30FC\u30D7\u30F3\u30A6\u30A7\u30A4\u30C8\u30E2\u30C7\u30EB\u3084\u9AD8\u52B9\u7387\u63A8\u8AD6\u57FA\u76E4\u306E\u6280\u8853\u52D5\u5411\u3068\u3057\u3066\u78BA\u8A8D\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30A2\u30FC\u30AD\u30C6\u30AF\u30C8",
-          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
-        ],
-        sourceName: "Mistral AI Official Feed",
-        sourceUrl: "https://mistral.ai/news/keyrings-textorca-watermark/",
-        tags: [
-          "Mistral AI",
-          "Open Weights",
-          "\u57FA\u76E4\u30E2\u30C7\u30EB",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-deepmind-cellgemma-predicting-cell-responses-to-help-acce",
-        title: "Google DeepMind: CellGemma: Predicting cell responses to help accelerate cancer research",
-        date: "2026/12/01",
-        category: "google",
-        categoryLabel: "Google / Antigravity",
-        importance: "hot",
-        importanceLabel: "HOT \u{1F525}",
-        summary: "Google DeepMind \u516C\u5F0F\u30A2\u30CA\u30A6\u30F3\u30B9\u30E1\u30F3\u30C8\u3002\u6700\u65B0\u306E\u6280\u8853\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u3068\u63D0\u4F9B\u958B\u59CB\u60C5\u5831\u3067\u3059\u3002",
-        impactForStaff: "Google DeepMind\u306E\u6700\u65B0\u77E5\u80FD\u30FB\u63A8\u8AD6\u30E2\u30C7\u30EB\u300CCellGemma: Predicting cell responses to help accelerate cancer research\u300D\u306B\u95A2\u3059\u308B\u516C\u5F0F\u767A\u8868\u3002\u793E\u5185\u3067\u306E\u6D3B\u7528\u691C\u8A3C\u304A\u3088\u3073\u696D\u52D9\u52B9\u7387\u5316\u3078\u306E\u9069\u7528\u3092\u691C\u8A0E\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u4F01\u753B\u30FB\u30C7\u30FC\u30BF\u63A8\u9032"
-        ],
-        sourceName: "Google DeepMind Official Feed",
-        sourceUrl: "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-        tags: [
-          "Google DeepMind",
-          "Frontier AI",
-          "Gemini",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-deepmind-scientific-data-curation-citation-verification-w",
-        title: "Google DeepMind: Accurate scientific data curation and citation verification with Google Antigravity",
-        date: "2026/12/01",
-        category: "google",
-        categoryLabel: "Google / Antigravity",
-        importance: "hot",
-        importanceLabel: "HOT \u{1F525}",
-        summary: "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-        impactForStaff: "Google DeepMind\u306E\u6700\u65B0\u77E5\u80FD\u30FB\u63A8\u8AD6\u30E2\u30C7\u30EB\u300CAccurate scientific data curation and citation verification with Google Antigravity\u300D\u306B\u95A2\u3059\u308B\u516C\u5F0F\u767A\u8868\u3002\u793E\u5185\u3067\u306E\u6D3B\u7528\u691C\u8A3C\u304A\u3088\u3073\u696D\u52D9\u52B9\u7387\u5316\u3078\u306E\u9069\u7528\u3092\u691C\u8A0E\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u4F01\u753B\u30FB\u30C7\u30FC\u30BF\u63A8\u9032"
-        ],
-        sourceName: "Google DeepMind Official Feed",
-        sourceUrl: "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-        tags: [
-          "Google DeepMind",
-          "Frontier AI",
-          "Gemini",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-deepmind-interpreting-mass-spectra-with-google-antigravit",
-        title: "Google DeepMind: From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-        date: "2026/11/24",
-        category: "google",
-        categoryLabel: "Google / Antigravity",
-        importance: "hot",
-        importanceLabel: "HOT \u{1F525}",
-        summary: "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-        impactForStaff: "Google DeepMind\u306E\u6700\u65B0\u77E5\u80FD\u30FB\u63A8\u8AD6\u30E2\u30C7\u30EB\u300CFrom spectrum to structure: Identifying molecules with Mass Spec Skills for Google...\u300D\u306B\u95A2\u3059\u308B\u516C\u5F0F\u767A\u8868\u3002\u793E\u5185\u3067\u306E\u6D3B\u7528\u691C\u8A3C\u304A\u3088\u3073\u696D\u52D9\u52B9\u7387\u5316\u3078\u306E\u9069\u7528\u3092\u691C\u8A0E\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u4F01\u753B\u30FB\u30C7\u30FC\u30BF\u63A8\u9032"
-        ],
-        sourceName: "Google DeepMind Official Feed",
-        sourceUrl: "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-        tags: [
-          "Google DeepMind",
-          "Frontier AI",
-          "Gemini",
-          "\u516C\u5F0F\u767A\u8868"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-antigravity-leveling-up-game-development-for-a-good-cause",
-        title: "Google Antigravity: Leveling up game development for a good cause",
-        date: "2026/11/24",
-        category: "google",
-        categoryLabel: "Google / Antigravity",
-        importance: "hot",
-        importanceLabel: "HOT \u{1F525}",
-        summary: "In 2017, Hollywood special effects made pop-culture history by digitally erasing Henry Cavill's mustache.",
-        impactForStaff: "Google Antigravity\u306E\u6700\u65B0\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CLeveling up game development for a good cause\u300D\u3002\u516C\u5F0F\u30D7\u30E9\u30B0\u30A4\u30F3\u3084\u30AB\u30B9\u30BF\u30E0\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u3092\u6D3B\u7528\u3057\u305F\u958B\u767A\u52B9\u7387\u5316\u3068\u5B89\u5168\u306A\u30EA\u30EA\u30FC\u30B9\u30D1\u30A4\u30D7\u30E9\u30A4\u30F3\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30E2\u30D0\u30A4\u30EB\u958B\u767A\u8005",
-          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
-        ],
-        sourceName: "Google Antigravity Official Feed",
-        sourceUrl: "https://antigravity.google/blog/leveling-up-game-development-for-a-good-cause",
-        tags: [
-          "Google Antigravity",
-          "Custom Agents",
-          "Plugins",
-          "\u516C\u5F0F\u30D6\u30ED\u30B0"
-        ],
-        isLiveSynced: true
-      },
-      {
-        id: "live-antigravity-mcp-apps-in-antigravity",
-        title: "Google Antigravity: Bringing MCP Apps to Antigravity",
-        date: "2026/11/24",
-        category: "google",
-        categoryLabel: "Google / Antigravity",
-        importance: "hot",
-        importanceLabel: "HOT \u{1F525}",
-        summary: "Today, we are adding MCP Apps support to Google Antigravity.",
-        impactForStaff: "Google Antigravity\u306E\u6700\u65B0\u30A2\u30C3\u30D7\u30C7\u30FC\u30C8\u300CBringing MCP Apps to Antigravity\u300D\u3002\u516C\u5F0F\u30D7\u30E9\u30B0\u30A4\u30F3\u3084\u30AB\u30B9\u30BF\u30E0\u30A8\u30FC\u30B8\u30A7\u30F3\u30C8\u3092\u6D3B\u7528\u3057\u305F\u958B\u767A\u52B9\u7387\u5316\u3068\u5B89\u5168\u306A\u30EA\u30EA\u30FC\u30B9\u30D1\u30A4\u30D7\u30E9\u30A4\u30F3\u3092\u691C\u8A3C\u3057\u307E\u3059\u3002",
-        recommendedFor: [
-          "\u5168\u793E\u54E1",
-          "\u30A8\u30F3\u30B8\u30CB\u30A2",
-          "\u30E2\u30D0\u30A4\u30EB\u958B\u767A\u8005",
-          "\u30BB\u30AD\u30E5\u30EA\u30C6\u30A3\u62C5\u5F53"
-        ],
-        sourceName: "Google Antigravity Official Feed",
-        sourceUrl: "https://antigravity.google/blog/mcp-apps-in-antigravity",
-        tags: [
-          "Google Antigravity",
-          "Custom Agents",
-          "Plugins",
-          "\u516C\u5F0F\u30D6\u30ED\u30B0"
         ],
         isLiveSynced: true
       },
@@ -38880,9 +38929,9 @@ var portal_snapshot_default = {
     ]
   },
   gcpUsageFallback: {
-    updatedAt: "2026-12-10T18:11:58.015Z",
-    syncedAt: "2026-12-11 03:11",
-    dataSource: "Google Cloud Logging & Monitoring \u5B9F\u6E2C\u540C\u671F\uFF08Billing \u306F 11/27 \u78BA\u5B9A\u4FDD\u8B77\uFF09",
+    updatedAt: "2026-12-22T16:18:10.485Z",
+    syncedAt: "2026-12-23 01:18",
+    dataSource: "Google Cloud Logging & Monitoring \u5B9F\u6E2C\u540C\u671F\uFF08Billing \u306F 12/23 \u78BA\u5B9A\u4FDD\u8B77\uFF09",
     isLive: true,
     gcpInfo: {
       org: "ml-mightylink.com",
@@ -38890,155 +38939,35 @@ var portal_snapshot_default = {
       projectId: "antigravity-pj-xxxxxx",
       billingAccountId: "012EB1-xxxxxx-xxxxxx",
       totalCreditJpy: 47813,
-      remainingCreditJpy: 19745.72,
-      totalSpentJpy: 28067.28,
+      remainingCreditJpy: 18398.03,
+      totalSpentJpy: 29414.97,
       grossCostJpy: 56100,
       costReductionJpy: 56100,
       netCostJpy: 0,
       totalCreditUsd: 318.75,
-      remainingCreditUsd: 131.64,
-      totalSpentUsd: 187.11,
+      remainingCreditUsd: 122.65,
+      totalSpentUsd: 196.1,
       grossCostUsd: 374,
       trialDaysTotal: 90,
-      trialDaysLeft: 20,
+      trialDaysLeft: 8,
       trialEndDate: "2026-12-31",
       monthlyBudgetUsd: 50,
       billingAccountStatus: "ACTIVE",
       currencyCode: "JPY",
       bigQueryExportDataset: "antigravity-pj-xxxxxx:gcp_billing_export",
       bigQueryConnected: false,
-      baselineDate: "2026-12-10",
-      baselineRemainingCreditJpy: 19745.72,
-      baselineTotalSpentJpy: 28067.28,
+      baselineDate: "2026-12-23",
+      baselineRemainingCreditJpy: 18398.03,
+      baselineTotalSpentJpy: 29414.97,
       baselineGrossCostJpy: 56100
     },
     summary: {
-      totalRequests: 2001,
-      totalTokens: 39124500,
+      totalRequests: 2135,
+      totalTokens: 39727500,
       activeUsers: 3,
       totalUsers: 3
     },
     dailyHistory: [
-      {
-        date: "11/12",
-        isoDate: "2026-11-12",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/13",
-        isoDate: "2026-11-13",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/14",
-        isoDate: "2026-11-14",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/15",
-        isoDate: "2026-11-15",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/16",
-        isoDate: "2026-11-16",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/17",
-        isoDate: "2026-11-17",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/18",
-        isoDate: "2026-11-18",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/19",
-        isoDate: "2026-11-19",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/20",
-        isoDate: "2026-11-20",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/21",
-        isoDate: "2026-11-21",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/22",
-        isoDate: "2026-11-22",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
-      {
-        date: "11/23",
-        isoDate: "2026-11-23",
-        requests: 0,
-        tokens: 0,
-        costUsd: 0,
-        costJpy: 0,
-        source: "cloud_monitoring",
-        isEstimatedCost: true
-      },
       {
         date: "11/24",
         isoDate: "2026-11-24",
@@ -39212,6 +39141,126 @@ var portal_snapshot_default = {
       {
         date: "12/11",
         isoDate: "2026-12-11",
+        requests: 4,
+        tokens: 18e3,
+        costUsd: 0.1,
+        costJpy: 15,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/12",
+        isoDate: "2026-12-12",
+        requests: 0,
+        tokens: 0,
+        costUsd: 0,
+        costJpy: 0,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/13",
+        isoDate: "2026-12-13",
+        requests: 4,
+        tokens: 18e3,
+        costUsd: 0.1,
+        costJpy: 15,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/14",
+        isoDate: "2026-12-14",
+        requests: 0,
+        tokens: 0,
+        costUsd: 0,
+        costJpy: 0,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/15",
+        isoDate: "2026-12-15",
+        requests: 103,
+        tokens: 463500,
+        costUsd: 2.47,
+        costJpy: 371,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/16",
+        isoDate: "2026-12-16",
+        requests: 148,
+        tokens: 666e3,
+        costUsd: 3.55,
+        costJpy: 533,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/17",
+        isoDate: "2026-12-17",
+        requests: 0,
+        tokens: 0,
+        costUsd: 0,
+        costJpy: 0,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/18",
+        isoDate: "2026-12-18",
+        requests: 0,
+        tokens: 0,
+        costUsd: 0,
+        costJpy: 0,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/19",
+        isoDate: "2026-12-19",
+        requests: 0,
+        tokens: 0,
+        costUsd: 0,
+        costJpy: 0,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/20",
+        isoDate: "2026-12-20",
+        requests: 0,
+        tokens: 0,
+        costUsd: 0,
+        costJpy: 0,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/21",
+        isoDate: "2026-12-21",
+        requests: 0,
+        tokens: 0,
+        costUsd: 0,
+        costJpy: 0,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/22",
+        isoDate: "2026-12-22",
+        requests: 0,
+        tokens: 0,
+        costUsd: 0,
+        costJpy: 0,
+        source: "cloud_monitoring",
+        isEstimatedCost: true
+      },
+      {
+        date: "12/23",
+        isoDate: "2026-12-23",
         requests: 0,
         tokens: 0,
         costUsd: 0,
@@ -39259,16 +39308,16 @@ var portal_snapshot_default = {
         email: "h-***@ml-mightylink.com",
         department: "\u793E\u5185",
         role: "Agent Platform \u30E6\u30FC\u30B6\u30FC",
-        requestCount: 161,
-        inputTokens: 611800,
-        outputTokens: 112700,
-        totalTokens: 724500,
-        costUsd: 3.86,
-        costJpy: 579,
-        lastActive: "2026/12/10 20:39",
+        requestCount: 295,
+        inputTokens: 1121e3,
+        outputTokens: 206500,
+        totalTokens: 1327500,
+        costUsd: 7.08,
+        costJpy: 1062,
+        lastActive: "2026/12/16 15:49",
         status: "active",
         primaryModel: "gemini-3.8-flash",
-        auditLogRequestCount: 161,
+        auditLogRequestCount: 295,
         metricsSource: "audit_log",
         isEstimatedCost: true
       }
@@ -39279,7 +39328,7 @@ var portal_snapshot_default = {
       authVerified: true,
       projectId: "antigravity-pj-xxxxxx",
       billingAccountId: "012EB1-xxxxxx-xxxxxx",
-      lastAuditCheck: "2026-12-11 03:11",
+      lastAuditCheck: "2026-12-23 01:18",
       nextScheduledSync: "09:00 / 18:00 JST (GitHub Actions)"
     },
     dailyHistorySource: "cloud_monitoring"
@@ -39600,24 +39649,34 @@ function createWebAdapter(env = {}) {
   return {
     mode: "remote",
     async readLiveNews() {
-      try {
-        const res = await fetchWithTimeout(`${SITE_BASE_URL}/data/ai-news-live.json`, {}, 6e3);
-        if (res.ok) {
-          const remote = await res.json();
-          if (remote?.items) return { source: "remote_live", data: remote };
+      for (const url2 of [
+        `${RAW_GITHUB_DATA_BASE_URL}/ai-news-live.json`,
+        `${SITE_BASE_URL}/data/ai-news-live.json`
+      ]) {
+        try {
+          const res = await fetchWithTimeout(url2, { cache: "no-store" }, 6e3);
+          if (res.ok) {
+            const remote = await res.json();
+            if (remote?.items) return { source: "remote_live", data: remote };
+          }
+        } catch {
         }
-      } catch {
       }
       return { source: "snapshot", data: snapshot.aiNewsFallback };
     },
     async readLiveGcpUsage() {
-      try {
-        const res = await fetchWithTimeout(`${SITE_BASE_URL}/data/gcp-usage-live.json`, {}, 6e3);
-        if (res.ok) {
-          const remote = await res.json();
-          if (remote?.gcpInfo) return { source: "remote_live", data: remote };
+      for (const url2 of [
+        `${RAW_GITHUB_DATA_BASE_URL}/gcp-usage-live.json`,
+        `${SITE_BASE_URL}/data/gcp-usage-live.json`
+      ]) {
+        try {
+          const res = await fetchWithTimeout(url2, { cache: "no-store" }, 6e3);
+          if (res.ok) {
+            const remote = await res.json();
+            if (remote?.gcpInfo) return { source: "remote_live", data: remote };
+          }
+        } catch {
         }
-      } catch {
       }
       return { source: "snapshot", data: snapshot.gcpUsageFallback };
     },

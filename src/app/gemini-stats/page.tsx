@@ -8,6 +8,7 @@ import TiltCard from "@/components/TiltCard";
 import GeminiStatsSyncStatus from "@/components/GeminiStatsSyncStatus";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import { basePath } from "@/lib/basePath";
+import { mergePreferredGcpUsagePayload } from "@/lib/gcp-usage-merge";
 import { playCyberClick, playCyberHover, playCyberSuccess } from "@/lib/sound";
 import {
   BarChart3,
@@ -30,23 +31,23 @@ import {
   Database,
 } from "lucide-react";
 
-// 社内本番環境の確定情報 (Google Cloud Billing 実画面照合 2026/11/27 確定)
+// 社内本番環境の確定情報 (Google Cloud Billing 実画面照合 2026/12/23 確定)
 const DEFAULT_GCP_INFO = {
   org: "ml-mightylink.com",
   projectId: "antigravity-pj-xxxxxx",
   billingAccountId: "012EB1-xxxxxx-xxxxxx",
   totalCreditJpy: 47813,
-  remainingCreditJpy: 19745.72, // 2026/11/27 Cloud Billing 実機コンソール確定 (¥19,745.72)
-  totalSpentJpy: 28067.28,
+  remainingCreditJpy: 18398.03, // 2026/12/23 Cloud Billing 実機コンソール確定 (¥18,398.03)
+  totalSpentJpy: 29414.97,
   grossCostJpy: 56100, // 合計費用 (2026/08/30〜2026/11/27 過去90日): ¥56,100
   costReductionJpy: 56100, // コスト削減: -¥56,100
   netCostJpy: 0, // 総費用: ¥0
   totalCreditUsd: 318.75,
-  remainingCreditUsd: 131.64,
-  totalSpentUsd: 187.11,
+  remainingCreditUsd: 122.65,
+  totalSpentUsd: 196.1,
   grossCostUsd: 374,
   trialDaysTotal: 90,
-  trialDaysLeft: 33, // 初期スナップショット確定値（画面上は現在時刻から自動再計算）
+  trialDaysLeft: 8, // 初期スナップショット確定値（画面上は現在時刻から自動再計算）
   trialEndDate: "2026-12-31",
   monthlyBudgetUsd: 50,
   bigQueryExportDataset: "antigravity-pj-xxxxxx:gcp_billing_export",
@@ -182,17 +183,8 @@ export default function GeminiStatsPage() {
   const fetchLatestGcpUsagePayload = useCallback(async () => {
     const isWorkersHost =
       typeof window !== "undefined" && window.location.hostname.endsWith(".workers.dev");
-    const urls = isWorkersHost
-      ? [
-          "/api/gcp-usage-live",
-          `${basePath}/data/gcp-usage-live.json`,
-        ]
-      : [
-          "https://raw.githubusercontent.com/kanta13jp1/ai-park/main/public/data/gcp-usage-live.json",
-          `${basePath}/data/gcp-usage-live.json`,
-        ];
     const cacheBuster = Date.now();
-    for (const url of urls) {
+    const fetchJson = async (url: string) => {
       try {
         const res = await fetch(`${url}?t=${cacheBuster}`, {
           cache: "no-store",
@@ -207,6 +199,26 @@ export default function GeminiStatsPage() {
       } catch {
         // 次のエンドポイントへフォールバック
       }
+      return null;
+    };
+
+    if (isWorkersHost) {
+      const [kvResult, staticResult] = await Promise.allSettled([
+        fetchJson("/api/gcp-usage-live"),
+        fetchJson(`${basePath}/data/gcp-usage-live.json`),
+      ]);
+      const kvPayload = kvResult.status === "fulfilled" ? kvResult.value : null;
+      const staticPayload = staticResult.status === "fulfilled" ? staticResult.value : null;
+      return mergePreferredGcpUsagePayload(kvPayload, staticPayload);
+    }
+
+    const urls = [
+      "https://raw.githubusercontent.com/kanta13jp1/ai-park/main/public/data/gcp-usage-live.json",
+      `${basePath}/data/gcp-usage-live.json`,
+    ];
+    for (const url of urls) {
+      const data = await fetchJson(url);
+      if (data) return data;
     }
     return null;
   }, []);
