@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-23T05:10:23.345Z",
-  "lastSyncedAtFormatted": "2026/12/23 14:10:23",
+  "lastSyncedAt": "2026-12-23T13:16:30.160Z",
+  "lastSyncedAtFormatted": "2026/12/23 22:16:30",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,31 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-ainews-openhands-micro1",
+      "title": "Latent Space: [AINews] The $100M market for your company's data",
+      "date": "2026/12/23",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] The $100M market for your company's data」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-openhands-micro1/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-claude-code-v21357",
       "title": "Claude Code: v2.1.357",
@@ -46,21 +71,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha5",
-      "title": "OpenAI Codex: 0.181.0-alpha.5",
+      "id": "live-openai-codex-rust-v01810-alpha9",
+      "title": "OpenAI Codex: 0.181.0-alpha.9",
       "date": "2026/12/23",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.5</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.5」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.9</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.9」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -70,21 +95,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha4",
-      "title": "OpenAI Codex: 0.181.0-alpha.4",
+      "id": "live-openai-codex-rust-v01810-alpha8",
+      "title": "OpenAI Codex: 0.181.0-alpha.8",
       "date": "2026/12/23",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.4</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.4」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.8</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.8」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -414,31 +439,6 @@
         "AI Coding",
         "開発ワークフロー",
         "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-how-y-combinator-reinvented-itself-for-ai-jared-",
-      "title": "Latent Space: How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "date": "2026/12/21",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
       ],
       "isLiveSynced": true
     },
