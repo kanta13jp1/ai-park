@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-22T22:48:54.924Z",
-  "lastSyncedAtFormatted": "2026/12/23 7:48:54",
+  "lastSyncedAt": "2026-12-23T05:10:23.345Z",
+  "lastSyncedAtFormatted": "2026/12/23 14:10:23",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,78 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-claude-code-v21357",
+      "title": "Claude Code: v2.1.357",
+      "date": "2026/12/23",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Bug fixes and reliability improvements</li> </ul>",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.357」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01810-alpha5",
+      "title": "OpenAI Codex: 0.181.0-alpha.5",
+      "date": "2026/12/23",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.181.0-alpha.5</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.5」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01810-alpha4",
+      "title": "OpenAI Codex: 0.181.0-alpha.4",
+      "date": "2026/12/23",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.181.0-alpha.4</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.4」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-deepmind-bringing-real-time-security-oversight-to-ai-agen",
       "title": "Google DeepMind: Bringing real-time security oversight to AI agents",
@@ -245,54 +317,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha2",
-      "title": "OpenAI Codex: 0.181.0-alpha.2",
-      "date": "2026/12/22",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.2</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.2」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01810-alpha1",
-      "title": "OpenAI Codex: 0.181.0-alpha.1",
-      "date": "2026/12/22",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.1</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.1」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-antigravity-antigravity-mobile",
       "title": "Google Antigravity: Introducing Google Antigravity on Android and iOS",
       "date": "2026/12/21",
@@ -438,30 +462,6 @@
         "Meta",
         "Muse",
         "パーソナルAIエージェント",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-claude-code-v21354",
-      "title": "Claude Code: v2.1.354",
-      "date": "2026/12/21",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Added Claude Opus 5.6 (<code>claude-opus-5-6</code>), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok</li> <li>Added Claude Sonnet 5.6 (<code>claude-sonnet-5-6</code>), now the default...",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.354」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
         "公式発表"
       ],
       "isLiveSynced": true
