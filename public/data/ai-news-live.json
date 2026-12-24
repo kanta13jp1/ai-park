@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-23T22:39:39.600Z",
-  "lastSyncedAtFormatted": "2026/12/24 7:39:39",
+  "lastSyncedAt": "2026-12-24T05:16:27.991Z",
+  "lastSyncedAtFormatted": "2026/12/24 14:16:27",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 67,
+  "totalCount": 66,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -22,6 +22,78 @@
   ],
   "items": [
     {
+      "id": "live-claude-code-v21358",
+      "title": "Claude Code: v2.1.358",
+      "date": "2026/12/24",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<h2>What's changed</h2> <ul> <li>Windows: Improved auto mode to check an <code>rm</code> in Git Bash whose target isn't written out, such as <code>cd out &amp;&amp; rm -rf *</code>, instead of asking or refusing</li> </ul>",
+      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.358」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "Claude Code Official Feed",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01810-alpha15",
+      "title": "OpenAI Codex: 0.181.0-alpha.15",
+      "date": "2026/12/24",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.181.0-alpha.15</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.15」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01810-alpha14",
+      "title": "OpenAI Codex: 0.181.0-alpha.14",
+      "date": "2026/12/24",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.181.0-alpha.14</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.14」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-openai-animating-worlds",
       "title": "OpenAI: Animating worlds",
       "date": "2026/12/23",
@@ -38,6 +110,31 @@
       ],
       "sourceName": "OpenAI Official Feed",
       "sourceUrl": "https://openai.com/index/animating-worlds",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-surprising-agent-behavior-in-eim1",
+      "title": "OpenAI: A Sonnet for Another Machine",
+      "date": "2026/12/23",
+      "category": "model",
+      "categoryLabel": "基盤モデル・LLM",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "impactForStaff": "OpenAIの最新機能・モデルアップデート「A Sonnet for Another Machine」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "ライター"
+      ],
+      "sourceName": "OpenAI Official Feed",
+      "sourceUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "tags": [
         "OpenAI",
         "ChatGPT",
@@ -121,54 +218,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha13",
-      "title": "OpenAI Codex: rust-v0.181.0-alpha.13",
-      "date": "2026/12/23",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.13</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.181.0-alpha.13」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01810-alpha12",
-      "title": "OpenAI Codex: 0.181.0-alpha.12",
-      "date": "2026/12/23",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.12</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.12」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-deepmind-bringing-real-time-security-oversight-to-ai-agen",
       "title": "Google DeepMind: Bringing real-time security oversight to AI agents",
       "date": "2026/12/22",
@@ -210,31 +259,6 @@
       ],
       "sourceName": "OpenAI Official Feed",
       "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
-      "tags": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-openai-safety-cases-update",
-      "title": "OpenAI: An update on OpenAI’s approach to safety cases",
-      "date": "2026/12/22",
-      "category": "model",
-      "categoryLabel": "基盤モデル・LLM",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "impactForStaff": "OpenAIの最新機能・モデルアップデート「An update on OpenAI’s approach to safety cases」。ドキュメント作成・コード生成の現場における生産性向上効果を検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "ライター"
-      ],
-      "sourceName": "OpenAI Official Feed",
-      "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
       "tags": [
         "OpenAI",
         "ChatGPT",
@@ -309,30 +333,6 @@
       ],
       "sourceName": "Claude Code Official Feed",
       "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
-      "tags": [
-        "Claude Code",
-        "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-claude-code-v21355",
-      "title": "Claude Code: v2.1.355",
-      "date": "2026/12/22",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<h2>What's changed</h2> <ul> <li>Bug fixes and reliability improvements</li> </ul>",
-      "impactForStaff": "Anthropicの開発エージェント「Claude Code」の公式リリース「v2.1.355」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "Claude Code Official Feed",
-      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
       "tags": [
         "Claude Code",
         "Anthropic",
@@ -787,31 +787,6 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-importai-import-ai-484-semi-autonomous-ai",
-      "title": "Import AI: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "date": "2026/12/07",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Who decides about the moon?",
-      "impactForStaff": "Import AI「Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
-      "recommendedFor": [
-        "エンジニア",
-        "リサーチャー",
-        "企画担当"
-      ],
-      "sourceName": "Import AI Official Feed",
-      "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "tags": [
-        "Import AI",
-        "AI Research",
-        "AI安全性",
-        "先端動向"
       ],
       "isLiveSynced": true
     },
