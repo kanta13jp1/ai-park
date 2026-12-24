@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-24T13:26:32.264Z",
-  "lastSyncedAtFormatted": "2026/12/24 22:26:32",
+  "lastSyncedAt": "2026-12-24T22:34:46.138Z",
+  "lastSyncedAtFormatted": "2026/12/25 7:34:46",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 66,
+  "totalCount": 67,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -44,6 +44,31 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-greptile",
+      "title": "Latent Space: The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "date": "2026/12/24",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「The Death of Human Code Review? — Greptile CEO Daksh Gupta」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/greptile/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
       ],
       "isLiveSynced": true
     },
@@ -97,21 +122,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha15",
-      "title": "OpenAI Codex: 0.181.0-alpha.15",
+      "id": "live-openai-codex-rust-v01810-alpha19",
+      "title": "OpenAI Codex: 0.181.0-alpha.19",
       "date": "2026/12/24",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.15</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.15」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.19</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.19」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -121,24 +146,48 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha14",
-      "title": "OpenAI Codex: 0.181.0-alpha.14",
+      "id": "live-openai-codex-rust-v01810-alpha18",
+      "title": "OpenAI Codex: 0.181.0-alpha.18",
       "date": "2026/12/24",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.14</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.14」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.18</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.18」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-github-copilot-2026-12-24-automations-cron-trigger-and-more-in-",
+      "title": "GitHub Copilot: Automations cron trigger and more in Copilot for JetBrains",
+      "date": "2026/12/24",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot...",
+      "impactForStaff": "GitHub Copilotの公式アップデート「Automations cron trigger and more in Copilot for JetBrains」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "GitHub Copilot Official Feed",
+      "sourceUrl": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "tags": [
+        "GitHub Copilot",
+        "GitHub",
         "AI Coding",
         "公式発表"
       ],
@@ -191,31 +240,6 @@
         "ChatGPT",
         "Codex",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-openai-agentic-modes",
-      "title": "Latent Space: OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "date": "2026/12/23",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「OpenAI Best Practices for Persistent Mode, Skydive and Dots」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/openai-agentic-modes/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
       ],
       "isLiveSynced": true
     },
@@ -517,30 +541,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-github-copilot-2026-12-21-gpt-ada-is-now-in-private-preview-for",
-      "title": "GitHub Copilot: GPT-Ada is now in private preview for GitHub Copilot",
-      "date": "2026/12/21",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub Copilotの公式アップデート「GPT-Ada is now in private preview for GitHub Copilot」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "GitHub Copilot Official Feed",
-      "sourceUrl": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
-      "tags": [
-        "GitHub Copilot",
-        "GitHub",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-antigravity-gemini-helium-in-google-antigravity",
       "title": "Google Antigravity: Gemini Helium in Google Antigravity",
       "date": "2026/12/18",
@@ -787,6 +787,31 @@
         "Frontier AI",
         "Gemini",
         "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-importai-import-ai-484-semi-autonomous-ai",
+      "title": "Import AI: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "date": "2026/12/07",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Who decides about the moon?",
+      "impactForStaff": "Import AI「Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
+      "recommendedFor": [
+        "エンジニア",
+        "リサーチャー",
+        "企画担当"
+      ],
+      "sourceName": "Import AI Official Feed",
+      "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "tags": [
+        "Import AI",
+        "AI Research",
+        "AI安全性",
+        "先端動向"
       ],
       "isLiveSynced": true
     },
