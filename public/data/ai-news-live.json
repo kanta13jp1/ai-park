@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-24T05:16:27.991Z",
-  "lastSyncedAtFormatted": "2026/12/24 14:16:27",
+  "lastSyncedAt": "2026-12-24T13:26:32.264Z",
+  "lastSyncedAtFormatted": "2026/12/24 22:26:32",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,57 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-antigravity-holiday-virtual-fireplace-with-antigravity-apps",
+      "title": "Google Antigravity: Build a holiday virtual fireplace with Antigravity Apps",
+      "date": "2026/12/24",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "Build, customize, and deploy an interactive holiday virtual fireplace on a live .cloud.run URL.",
+      "impactForStaff": "Google Antigravityの最新アップデート「Build a holiday virtual fireplace with Antigravity Apps」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "モバイル開発者",
+        "セキュリティ担当"
+      ],
+      "sourceName": "Google Antigravity Official Feed",
+      "sourceUrl": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps",
+      "tags": [
+        "Google Antigravity",
+        "Custom Agents",
+        "Plugins",
+        "公式ブログ"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-ainews-agent-oversight",
+      "title": "Latent Space: [AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "date": "2026/12/24",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-agent-oversight/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-claude-code-v21358",
       "title": "Claude Code: v2.1.358",
@@ -160,31 +211,6 @@
       ],
       "sourceName": "Latent Space Official Feed",
       "sourceUrl": "https://latent.space/p/openai-agentic-modes/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-ainews-openhands-micro1",
-      "title": "Latent Space: [AINews] The $100M market for your company's data",
-      "date": "2026/12/23",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] The $100M market for your company's data」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-openhands-micro1/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -349,7 +375,7 @@
       "categoryLabel": "Google / Antigravity",
       "importance": "hot",
       "importanceLabel": "HOT 🔥",
-      "summary": "Google Antigravity is now available as a native mobile app on Android and iOS.",
+      "summary": "Google Antigravity is now available as a native mobile app on Android and iOS. Build locally or remotely, watch live progress, and guide agents in real time on mobile devices.",
       "impactForStaff": "Google Antigravityの最新アップデート「Introducing Google Antigravity on Android and iOS」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
       "recommendedFor": [
         "全社員",
@@ -522,7 +548,7 @@
       "categoryLabel": "Google / Antigravity",
       "importance": "hot",
       "importanceLabel": "HOT 🔥",
-      "summary": "Today, we're rolling out Gemini Helium in Google Antigravity, bringing best-in-class intelligence with speed and efficiency for high-frequency workflows and…",
+      "summary": "Gemini Helium brings faster execution, improved task focus, and upgraded subagent performance in Google Antigravity.",
       "impactForStaff": "Google Antigravityの最新アップデート「Gemini Helium in Google Antigravity」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
       "recommendedFor": [
         "全社員",
@@ -761,32 +787,6 @@
         "Frontier AI",
         "Gemini",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-antigravity-accelerating-simulation-engines-with-gemini",
-      "title": "Google Antigravity: Accelerating science's simulation engines with Gemini 4",
-      "date": "2026/12/15",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Behind almost every new battery material, drug candidate, and weather forecast sits a simulation engine that predicts how atoms and molecules behave.",
-      "impactForStaff": "Google Antigravityの最新アップデート「Accelerating science's simulation engines with Gemini 4」。公式プラグインやカスタムエージェントを活用した開発効率化と安全なリリースパイプラインを検証します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "モバイル開発者",
-        "セキュリティ担当"
-      ],
-      "sourceName": "Google Antigravity Official Feed",
-      "sourceUrl": "https://antigravity.google/blog/accelerating-simulation-engines-with-gemini",
-      "tags": [
-        "Google Antigravity",
-        "Custom Agents",
-        "Plugins",
-        "公式ブログ"
       ],
       "isLiveSynced": true
     },
