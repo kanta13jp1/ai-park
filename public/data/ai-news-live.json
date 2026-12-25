@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-24T22:34:46.138Z",
-  "lastSyncedAtFormatted": "2026/12/25 7:34:46",
+  "lastSyncedAt": "2026-12-25T04:59:24.306Z",
+  "lastSyncedAtFormatted": "2026/12/25 13:59:24",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 67,
+  "totalCount": 66,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -21,6 +21,54 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-openai-codex-rust-v01810-alpha22",
+      "title": "OpenAI Codex: 0.181.0-alpha.22",
+      "date": "2026/12/25",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.181.0-alpha.22</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.22」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01810-alpha21",
+      "title": "OpenAI Codex: 0.181.0-alpha.21",
+      "date": "2026/12/25",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.181.0-alpha.21</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.21」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-antigravity-holiday-virtual-fireplace-with-antigravity-apps",
       "title": "Google Antigravity: Build a holiday virtual fireplace with Antigravity Apps",
@@ -116,54 +164,6 @@
       "tags": [
         "Claude Code",
         "Anthropic",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01810-alpha19",
-      "title": "OpenAI Codex: 0.181.0-alpha.19",
-      "date": "2026/12/24",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.19</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.19」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01810-alpha18",
-      "title": "OpenAI Codex: 0.181.0-alpha.18",
-      "date": "2026/12/24",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.18</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.18」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
         "AI Coding",
         "公式発表"
       ],
@@ -787,31 +787,6 @@
         "Frontier AI",
         "Gemini",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-importai-import-ai-484-semi-autonomous-ai",
-      "title": "Import AI: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "date": "2026/12/07",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Who decides about the moon?",
-      "impactForStaff": "Import AI「Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
-      "recommendedFor": [
-        "エンジニア",
-        "リサーチャー",
-        "企画担当"
-      ],
-      "sourceName": "Import AI Official Feed",
-      "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "tags": [
-        "Import AI",
-        "AI Research",
-        "AI安全性",
-        "先端動向"
       ],
       "isLiveSynced": true
     },
