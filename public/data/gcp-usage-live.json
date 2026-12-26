@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T03:45:13.450Z",
-  "syncedAt": "2026-12-26 12:45",
+  "updatedAt": "2026-12-26T15:24:24.009Z",
+  "syncedAt": "2026-12-27 00:24",
   "dataSource": "Google Cloud Logging & Monitoring 実測同期（Billing は 12/23 確定保護）",
   "isLive": true,
   "gcpInfo": {
@@ -19,7 +19,7 @@
     "totalSpentUsd": 196.1,
     "grossCostUsd": 374,
     "trialDaysTotal": 90,
-    "trialDaysLeft": 5,
+    "trialDaysLeft": 4,
     "trialEndDate": "2026-12-31",
     "monthlyBudgetUsd": 50,
     "billingAccountStatus": "ACTIVE",
@@ -38,16 +38,6 @@
     "totalUsers": 3
   },
   "dailyHistory": [
-    {
-      "date": "11/27",
-      "isoDate": "2026-11-27",
-      "requests": 0,
-      "tokens": 0,
-      "costUsd": 0,
-      "costJpy": 0,
-      "source": "cloud_monitoring",
-      "isEstimatedCost": true
-    },
     {
       "date": "11/28",
       "isoDate": "2026-11-28",
@@ -301,20 +291,20 @@
     {
       "date": "12/23",
       "isoDate": "2026-12-23",
-      "requests": 421,
-      "tokens": 1894500,
-      "costUsd": 10.1,
-      "costJpy": 1515,
+      "requests": 553,
+      "tokens": 2488500,
+      "costUsd": 13.27,
+      "costJpy": 1991,
       "source": "cloud_monitoring",
       "isEstimatedCost": true
     },
     {
       "date": "12/24",
       "isoDate": "2026-12-24",
-      "requests": 885,
-      "tokens": 3982500,
-      "costUsd": 21.24,
-      "costJpy": 3186,
+      "requests": 753,
+      "tokens": 3388500,
+      "costUsd": 18.07,
+      "costJpy": 2711,
       "source": "cloud_monitoring",
       "isEstimatedCost": true
     },
@@ -331,6 +321,16 @@
     {
       "date": "12/26",
       "isoDate": "2026-12-26",
+      "requests": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "costJpy": 0,
+      "source": "cloud_monitoring",
+      "isEstimatedCost": true
+    },
+    {
+      "date": "12/27",
+      "isoDate": "2026-12-27",
       "requests": 0,
       "tokens": 0,
       "costUsd": 0,
@@ -399,7 +399,7 @@
     "authVerified": true,
     "projectId": "antigravity-pj-xxxxxx",
     "billingAccountId": "012EB1-xxxxxx-xxxxxx",
-    "lastAuditCheck": "2026-12-26 12:45",
+    "lastAuditCheck": "2026-12-27 00:24",
     "nextScheduledSync": "09:00 / 18:00 JST (GitHub Actions)"
   },
   "dailyHistorySource": "cloud_monitoring"
