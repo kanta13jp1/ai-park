@@ -36,3 +36,21 @@ test("IAM permissions boundary intersects effective actions with least-privilege
     ["s3:GetObject"],
   );
 });
+
+test("OIDC audience allowlist requires strict HTTPS origin without wildcards or whitespace", () => {
+  const isStrictAudience = (aud) => {
+    if (typeof aud !== "string" || aud !== aud.trim() || !aud) return false;
+    if (aud.includes("*")) return false;
+    try {
+      const parsed = new URL(aud);
+      return parsed.protocol === "https:" && parsed.hostname.length > 0;
+    } catch {
+      return false;
+    }
+  };
+  assert.equal(isStrictAudience("https://sts.googleapis.com/projects/123"), true);
+  assert.equal(isStrictAudience("http://sts.googleapis.com/projects/123"), false);
+  assert.equal(isStrictAudience("https://example.com/*"), false);
+  assert.equal(isStrictAudience(" https://sts.googleapis.com/"), false);
+  assert.equal(isStrictAudience(""), false);
+});
