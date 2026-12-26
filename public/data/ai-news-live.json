@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-26T04:58:08.990Z",
-  "lastSyncedAtFormatted": "2026/12/26 13:58:08",
+  "lastSyncedAt": "2026-12-26T12:36:31.553Z",
+  "lastSyncedAtFormatted": "2026/12/26 21:36:31",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -22,6 +22,30 @@
   ],
   "items": [
     {
+      "id": "live-openai-codex-rust-v01810-alpha23",
+      "title": "OpenAI Codex: 0.181.0-alpha.23",
+      "date": "2026/12/26",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.181.0-alpha.23</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.23」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-openai-codex-rust-v01810-alpha22",
       "title": "OpenAI Codex: 0.181.0-alpha.22",
       "date": "2026/12/25",
@@ -37,30 +61,6 @@
       ],
       "sourceName": "OpenAI Codex Official Feed",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01810-alpha21",
-      "title": "OpenAI Codex: 0.181.0-alpha.21",
-      "date": "2026/12/25",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.21</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.21」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
