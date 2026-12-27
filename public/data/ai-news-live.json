@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-27T04:46:59.864Z",
-  "lastSyncedAtFormatted": "2026/12/27 13:46:59",
+  "lastSyncedAt": "2026-12-27T12:48:26.125Z",
+  "lastSyncedAtFormatted": "2026/12/27 21:48:26",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -22,21 +22,21 @@
   ],
   "items": [
     {
-      "id": "live-openai-codex-rust-v01810-alpha26",
-      "title": "OpenAI Codex: rust-v0.181.0-alpha.26",
+      "id": "live-openai-codex-rust-v01810-alpha30",
+      "title": "OpenAI Codex: rust-v0.181.0-alpha.30",
       "date": "2026/12/27",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.26</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.181.0-alpha.26」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.30</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.181.0-alpha.30」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -46,21 +46,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha25",
-      "title": "OpenAI Codex: 0.181.0-alpha.25",
+      "id": "live-openai-codex-rust-v01810-alpha29",
+      "title": "OpenAI Codex: 0.181.0-alpha.29",
       "date": "2026/12/27",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.25</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.25」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.29</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.29」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
