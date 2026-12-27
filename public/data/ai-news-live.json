@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-27T12:48:26.125Z",
-  "lastSyncedAtFormatted": "2026/12/27 21:48:26",
+  "lastSyncedAt": "2026-12-27T21:56:55.330Z",
+  "lastSyncedAtFormatted": "2026/12/28 6:56:55",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -22,21 +22,46 @@
   ],
   "items": [
     {
-      "id": "live-openai-codex-rust-v01810-alpha30",
-      "title": "OpenAI Codex: rust-v0.181.0-alpha.30",
+      "id": "live-deepmind-dedicated-cryptanalysis-safeguards-for-gemini",
+      "title": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
+      "date": "2026/12/27",
+      "category": "google",
+      "categoryLabel": "Google / Antigravity",
+      "importance": "hot",
+      "importanceLabel": "HOT 🔥",
+      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Dedicated cryptanalysis safeguards for Gemini」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "企画・データ推進"
+      ],
+      "sourceName": "Google DeepMind Official Feed",
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "tags": [
+        "Google DeepMind",
+        "Frontier AI",
+        "Gemini",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01810-alpha32",
+      "title": "OpenAI Codex: 0.181.0-alpha.32",
       "date": "2026/12/27",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.30</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.181.0-alpha.30」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.32</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.32」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -46,21 +71,21 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha29",
-      "title": "OpenAI Codex: 0.181.0-alpha.29",
+      "id": "live-openai-codex-rust-v01810-alpha31",
+      "title": "OpenAI Codex: 0.181.0-alpha.31",
       "date": "2026/12/27",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.29</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.29」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.31</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.31」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -761,31 +786,6 @@
         "Meta",
         "Muse",
         "パーソナルAIエージェント",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-deepmind-lyria-4-evolving-music-generation-into-co-produc",
-      "title": "Google DeepMind: Lyria 4: Evolving music generation into co-production",
-      "date": "2026/12/15",
-      "category": "google",
-      "categoryLabel": "Google / Antigravity",
-      "importance": "hot",
-      "importanceLabel": "HOT 🔥",
-      "summary": "Google DeepMind 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Google DeepMindの最新知能・推論モデル「Lyria 4: Evolving music generation into co-production」に関する公式発表。社内での活用検証および業務効率化への適用を検討します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "企画・データ推進"
-      ],
-      "sourceName": "Google DeepMind Official Feed",
-      "sourceUrl": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "tags": [
-        "Google DeepMind",
-        "Frontier AI",
-        "Gemini",
         "公式発表"
       ],
       "isLiveSynced": true
