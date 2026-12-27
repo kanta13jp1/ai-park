@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-26T21:29:42.494Z",
-  "lastSyncedAtFormatted": "2026/12/27 6:29:42",
+  "lastSyncedAt": "2026-12-27T04:46:59.864Z",
+  "lastSyncedAtFormatted": "2026/12/27 13:46:59",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -22,21 +22,21 @@
   ],
   "items": [
     {
-      "id": "live-openai-codex-rust-v01810-alpha23",
-      "title": "OpenAI Codex: 0.181.0-alpha.23",
-      "date": "2026/12/26",
+      "id": "live-openai-codex-rust-v01810-alpha26",
+      "title": "OpenAI Codex: rust-v0.181.0-alpha.26",
+      "date": "2026/12/27",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.23</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.23」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.26</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「rust-v0.181.0-alpha.26」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -46,26 +46,51 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-openai-codex-rust-v01810-alpha22",
-      "title": "OpenAI Codex: 0.181.0-alpha.22",
-      "date": "2026/12/25",
+      "id": "live-openai-codex-rust-v01810-alpha25",
+      "title": "OpenAI Codex: 0.181.0-alpha.25",
+      "date": "2026/12/27",
       "category": "agent_mcp",
       "categoryLabel": "開発エージェント・MCP",
       "importance": "official",
       "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.22</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.22」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "summary": "<p>Release 0.181.0-alpha.25</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.25」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
       "recommendedFor": [
         "全社員",
         "エンジニア"
       ],
       "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
         "AI Coding",
         "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-goodfire-2",
+      "title": "Latent Space: Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "date": "2026/12/26",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/goodfire-2/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
       ],
       "isLiveSynced": true
     },
@@ -112,31 +137,6 @@
       ],
       "sourceName": "Latent Space Official Feed",
       "sourceUrl": "https://latent.space/p/greptile/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-ainews-agent-oversight",
-      "title": "Latent Space: [AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "date": "2026/12/24",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-agent-oversight/",
       "tags": [
         "Latent Space",
         "AI Engineering",
