@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-28T05:13:28.889Z",
-  "lastSyncedAtFormatted": "2026/12/28 14:13:28",
+  "lastSyncedAt": "2026-12-28T15:48:47.293Z",
+  "lastSyncedAtFormatted": "2026/12/29 0:48:47",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,55 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-ai-media-2026",
+      "title": "Latent Space: AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "date": "2026/12/28",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ai-media-2026/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01810-alpha33",
+      "title": "OpenAI Codex: 0.181.0-alpha.33",
+      "date": "2026/12/28",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.181.0-alpha.33</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.33」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-deepmind-dedicated-cryptanalysis-safeguards-for-gemini",
       "title": "Google DeepMind: Dedicated cryptanalysis safeguards for Gemini",
@@ -62,30 +111,6 @@
       ],
       "sourceName": "OpenAI Codex Official Feed",
       "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01810-alpha31",
-      "title": "OpenAI Codex: 0.181.0-alpha.31",
-      "date": "2026/12/27",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.31</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.31」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
       "tags": [
         "OpenAI Codex",
         "OpenAI",
@@ -142,31 +167,6 @@
         "Custom Agents",
         "Plugins",
         "公式ブログ"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-greptile",
-      "title": "Latent Space: The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "date": "2026/12/24",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「The Death of Human Code Review? — Greptile CEO Daksh Gupta」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/greptile/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
       ],
       "isLiveSynced": true
     },
