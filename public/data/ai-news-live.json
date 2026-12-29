@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-28T15:48:47.293Z",
-  "lastSyncedAtFormatted": "2026/12/29 0:48:47",
+  "lastSyncedAt": "2026-12-29T01:33:18.440Z",
+  "lastSyncedAtFormatted": "2026/12/29 10:33:18",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,31 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-github-ai-re-architecting-githubs-dns-building-a-simpler-m",
+      "title": "GitHub Blog (AI & ML): Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "date": "2026/12/28",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a...",
+      "impactForStaff": "GitHub公式AIブログ「Re-architecting GitHub’s DNS: Building a simpler, more resilient stack」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-ai-media-2026",
       "title": "Latent Space: AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
@@ -43,6 +68,30 @@
         "AI Engineering",
         "Agentic AI",
         "技術動向"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-openai-codex-rust-v01810-alpha34",
+      "title": "OpenAI Codex: 0.181.0-alpha.34",
+      "date": "2026/12/28",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "official",
+      "importanceLabel": "公式発表",
+      "summary": "<p>Release 0.181.0-alpha.34</p>",
+      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.34」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア"
+      ],
+      "sourceName": "OpenAI Codex Official Feed",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+      "tags": [
+        "OpenAI Codex",
+        "OpenAI",
+        "AI Coding",
+        "公式発表"
       ],
       "isLiveSynced": true
     },
@@ -91,30 +140,6 @@
         "Google DeepMind",
         "Frontier AI",
         "Gemini",
-        "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-openai-codex-rust-v01810-alpha32",
-      "title": "OpenAI Codex: 0.181.0-alpha.32",
-      "date": "2026/12/27",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "official",
-      "importanceLabel": "公式発表",
-      "summary": "<p>Release 0.181.0-alpha.32</p>",
-      "impactForStaff": "OpenAIの開発エージェント「Codex」の公式リリース「0.181.0-alpha.32」。AIコーディング支援の現場適用と開発ワークフロー改善の観点で確認します。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア"
-      ],
-      "sourceName": "OpenAI Codex Official Feed",
-      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
-      "tags": [
-        "OpenAI Codex",
-        "OpenAI",
-        "AI Coding",
         "公式発表"
       ],
       "isLiveSynced": true
@@ -488,31 +513,6 @@
         "Hugging Face",
         "OSS AI",
         "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-highlights-from-git-2-98",
-      "title": "GitHub Blog (AI & ML): Highlights from Git 2.98",
-      "date": "2026/12/21",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub公式AIブログ「Highlights from Git 2.98」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
         "技術解説"
       ],
       "isLiveSynced": true
