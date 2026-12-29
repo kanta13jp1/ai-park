@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-29T14:41:19.576Z",
-  "lastSyncedAtFormatted": "2026/12/29 23:41:19",
+  "lastSyncedAt": "2026-12-29T23:12:47.938Z",
+  "lastSyncedAtFormatted": "2026/12/30 8:12:47",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 66,
+  "totalCount": 67,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -21,6 +21,56 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-github-ai-niels-provos-on-bcrypt-honeypots-ai-agents-and-i",
+      "title": "GitHub Blog (AI & ML): Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "date": "2026/12/29",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how...",
+      "impactForStaff": "GitHub公式AIブログ「Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-dailygram",
+      "title": "Latent Space: The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "date": "2026/12/29",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/dailygram/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-ainews-declaude",
       "title": "Latent Space: [AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
@@ -68,31 +118,6 @@
         "AI Coding",
         "開発ワークフロー",
         "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-ai-media-2026",
-      "title": "Latent Space: AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-      "date": "2026/12/28",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ai-media-2026/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
       ],
       "isLiveSynced": true
     },
@@ -389,31 +414,6 @@
         "Open Weights",
         "基盤モデル",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-qubot-season-two-how-githubs-in-house-analytics-",
-      "title": "GitHub Blog (AI & ML): What if your data analytics agent can learn in between requests?",
-      "date": "2026/12/22",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
-      "impactForStaff": "GitHub公式AIブログ「What if your data analytics agent can learn in between requests?」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
@@ -787,6 +787,31 @@
         "Muse",
         "パーソナルAIエージェント",
         "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-importai-import-ai-484-semi-autonomous-ai",
+      "title": "Import AI: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "date": "2026/12/07",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Who decides about the moon?",
+      "impactForStaff": "Import AI「Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
+      "recommendedFor": [
+        "エンジニア",
+        "リサーチャー",
+        "企画担当"
+      ],
+      "sourceName": "Import AI Official Feed",
+      "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "tags": [
+        "Import AI",
+        "AI Research",
+        "AI安全性",
+        "先端動向"
       ],
       "isLiveSynced": true
     },
