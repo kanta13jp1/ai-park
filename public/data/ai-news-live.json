@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-29T01:33:18.440Z",
-  "lastSyncedAtFormatted": "2026/12/29 10:33:18",
+  "lastSyncedAt": "2026-12-29T14:41:19.576Z",
+  "lastSyncedAtFormatted": "2026/12/29 23:41:19",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,31 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-ainews-declaude",
+      "title": "Latent Space: [AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "date": "2026/12/29",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/ainews-declaude/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-github-ai-re-architecting-githubs-dns-building-a-simpler-m",
       "title": "GitHub Blog (AI & ML): Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
@@ -145,31 +170,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-goodfire-2",
-      "title": "Latent Space: Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "date": "2026/12/26",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/goodfire-2/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-antigravity-holiday-virtual-fireplace-with-antigravity-apps",
       "title": "Google Antigravity: Build a holiday virtual fireplace with Antigravity Apps",
       "date": "2026/12/24",
@@ -186,7 +186,7 @@
         "セキュリティ担当"
       ],
       "sourceName": "Google Antigravity Official Feed",
-      "sourceUrl": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps",
+      "sourceUrl": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
       "tags": [
         "Google Antigravity",
         "Custom Agents",
@@ -458,7 +458,7 @@
         "セキュリティ担当"
       ],
       "sourceName": "Google Antigravity Official Feed",
-      "sourceUrl": "https://antigravity.google/blog/antigravity-mobile",
+      "sourceUrl": "https://antigravity.google/blog/antigravity-mobile/",
       "tags": [
         "Google Antigravity",
         "Custom Agents",
@@ -582,7 +582,7 @@
         "セキュリティ担当"
       ],
       "sourceName": "Google Antigravity Official Feed",
-      "sourceUrl": "https://antigravity.google/blog/gemini-helium-in-google-antigravity",
+      "sourceUrl": "https://antigravity.google/blog/gemini-helium-in-google-antigravity/",
       "tags": [
         "Google Antigravity",
         "Custom Agents",
@@ -657,7 +657,7 @@
         "セキュリティ担当"
       ],
       "sourceName": "Google Antigravity Official Feed",
-      "sourceUrl": "https://antigravity.google/blog/agent-view-in-antigravity-cli",
+      "sourceUrl": "https://antigravity.google/blog/agent-view-in-antigravity-cli/",
       "tags": [
         "Google Antigravity",
         "Custom Agents",
