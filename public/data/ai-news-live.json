@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-30T13:48:38.201Z",
-  "lastSyncedAtFormatted": "2026/12/30 22:48:38",
+  "lastSyncedAt": "2026-12-30T23:21:52.401Z",
+  "lastSyncedAtFormatted": "2026/12/31 8:21:52",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -21,6 +21,56 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-github-ai-coding-agents-automation-and-git-under-the-hood-",
+      "title": "GitHub Blog (AI & ML): Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "date": "2026/12/30",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+      "impactForStaff": "GitHub公式AIブログ「Coding agents, automation, and Git under the hood: Top blog posts of 2026」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
+      "recommendedFor": [
+        "全社員",
+        "エンジニア",
+        "テックリード"
+      ],
+      "sourceName": "GitHub Blog (AI & ML) Official Feed",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "tags": [
+        "GitHub",
+        "AI Coding",
+        "開発ワークフロー",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-latentspace-how-ai-agents-are-transforming-healthcare-dhruv-",
+      "title": "Latent Space: How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "date": "2026/12/30",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-ainews-gemini-4-breach",
       "title": "Latent Space: [AINews] AI Engineer Europe: the Major Themes of 2027",
@@ -63,56 +113,6 @@
       ],
       "sourceName": "GitHub Blog (AI & ML) Official Feed",
       "sourceUrl": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "tags": [
-        "GitHub",
-        "AI Coding",
-        "開発ワークフロー",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-dailygram",
-      "title": "Latent Space: The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
-      "date": "2026/12/29",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/dailygram/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-github-ai-re-architecting-githubs-dns-building-a-simpler-m",
-      "title": "GitHub Blog (AI & ML): Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-      "date": "2026/12/28",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a...",
-      "impactForStaff": "GitHub公式AIブログ「Re-architecting GitHub’s DNS: Building a simpler, more resilient stack」。GitHub連携・PRレビュー・AIネイティブ開発ワークフローの改善に役立ちます。",
-      "recommendedFor": [
-        "全社員",
-        "エンジニア",
-        "テックリード"
-      ],
-      "sourceName": "GitHub Blog (AI & ML) Official Feed",
-      "sourceUrl": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
       "tags": [
         "GitHub",
         "AI Coding",
