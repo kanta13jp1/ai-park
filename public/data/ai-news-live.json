@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2026-12-31T14:00:36.942Z",
-  "lastSyncedAtFormatted": "2026/12/31 23:00:36",
+  "lastSyncedAt": "2026-12-31T23:14:38.021Z",
+  "lastSyncedAtFormatted": "2027/1/1 8:14:38",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 67,
+  "totalCount": 66,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -21,6 +21,31 @@
     "GitHub Copilot Official Feed"
   ],
   "items": [
+    {
+      "id": "live-latentspace-2026-recap",
+      "title": "Latent Space: Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "date": "2026/12/31",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call ...",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "recommendedFor": [
+        "エンジニア",
+        "アーキテクト",
+        "AI推進担当"
+      ],
+      "sourceName": "Latent Space Official Feed",
+      "sourceUrl": "https://latent.space/p/2026-recap/",
+      "tags": [
+        "Latent Space",
+        "AI Engineering",
+        "Agentic AI",
+        "技術動向"
+      ],
+      "isLiveSynced": true
+    },
     {
       "id": "live-latentspace-ainews-alibaba-ships-the-3-image-model-and-the-1",
       "title": "Latent Space: [AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
@@ -47,6 +72,31 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-huggingface-agentic-resource-discovery",
+      "title": "Hugging Face: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "date": "2026/12/30",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-github-ai-coding-agents-automation-and-git-under-the-hood-",
       "title": "GitHub Blog (AI & ML): Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "date": "2026/12/30",
@@ -68,31 +118,6 @@
         "AI Coding",
         "開発ワークフロー",
         "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-latentspace-how-ai-agents-are-transforming-healthcare-dhruv-",
-      "title": "Latent Space: How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
-      "date": "2026/12/30",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
-      "recommendedFor": [
-        "エンジニア",
-        "アーキテクト",
-        "AI推進担当"
-      ],
-      "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
-      "tags": [
-        "Latent Space",
-        "AI Engineering",
-        "Agentic AI",
-        "技術動向"
       ],
       "isLiveSynced": true
     },
@@ -493,31 +518,6 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-huggingface-from-prompt-to-action-agentic-control-of-microdu",
-      "title": "Hugging Face: From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "date": "2026/12/21",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
-      ],
-      "isLiveSynced": true
-    },
-    {
       "id": "live-meta-muse-muse-network-connect-your-muses-and-get-more-don",
       "title": "Meta Newsroom (Muse): Muse Network: Connect Your Muses and Get More Done Together",
       "date": "2026/12/21",
@@ -787,31 +787,6 @@
         "Muse",
         "パーソナルAIエージェント",
         "公式発表"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-importai-import-ai-484-semi-autonomous-ai",
-      "title": "Import AI: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "date": "2026/12/07",
-      "category": "industry",
-      "categoryLabel": "業界・最新技術",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Who decides about the moon?",
-      "impactForStaff": "Import AI「Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
-      "recommendedFor": [
-        "エンジニア",
-        "リサーチャー",
-        "企画担当"
-      ],
-      "sourceName": "Import AI Official Feed",
-      "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-      "tags": [
-        "Import AI",
-        "AI Research",
-        "AI安全性",
-        "先端動向"
       ],
       "isLiveSynced": true
     },
