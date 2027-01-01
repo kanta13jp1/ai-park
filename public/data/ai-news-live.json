@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2027-01-01T14:39:29.866Z",
-  "lastSyncedAtFormatted": "2027/1/1 23:39:29",
+  "lastSyncedAt": "2027-01-01T23:20:49.737Z",
+  "lastSyncedAtFormatted": "2027/1/2 8:20:49",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -47,6 +47,31 @@
       "isLiveSynced": true
     },
     {
+      "id": "live-huggingface-agentic-resource-discovery",
+      "title": "Hugging Face: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "date": "2026/12/31",
+      "category": "agent_mcp",
+      "categoryLabel": "開発エージェント・MCP",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
+      "impactForStaff": "Hugging Face公式ブログ「Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
+      "recommendedFor": [
+        "エンジニア",
+        "データサイエンティスト",
+        "アーキテクト"
+      ],
+      "sourceName": "Hugging Face Official Feed",
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "tags": [
+        "Hugging Face",
+        "OSS AI",
+        "エージェント評価",
+        "技術解説"
+      ],
+      "isLiveSynced": true
+    },
+    {
       "id": "live-latentspace-2026-recap",
       "title": "Latent Space: Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
       "date": "2026/12/31",
@@ -68,31 +93,6 @@
         "AI Engineering",
         "Agentic AI",
         "技術動向"
-      ],
-      "isLiveSynced": true
-    },
-    {
-      "id": "live-huggingface-agentic-resource-discovery",
-      "title": "Hugging Face: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "date": "2026/12/30",
-      "category": "agent_mcp",
-      "categoryLabel": "開発エージェント・MCP",
-      "importance": "tech",
-      "importanceLabel": "技術解説",
-      "summary": "Hugging Face 公式アナウンスメント。最新の技術アップデートと提供開始情報です。",
-      "impactForStaff": "Hugging Face公式ブログ「Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data」。オープンソースAIエコシステム・モデル評価・エージェント実装の参考知見です。",
-      "recommendedFor": [
-        "エンジニア",
-        "データサイエンティスト",
-        "アーキテクト"
-      ],
-      "sourceName": "Hugging Face Official Feed",
-      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
-      "tags": [
-        "Hugging Face",
-        "OSS AI",
-        "エージェント評価",
-        "技術解説"
       ],
       "isLiveSynced": true
     },
