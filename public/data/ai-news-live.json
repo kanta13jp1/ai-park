@@ -1,6 +1,6 @@
 {
-  "lastSyncedAt": "2026-12-31T23:14:38.021Z",
-  "lastSyncedAtFormatted": "2027/1/1 8:14:38",
+  "lastSyncedAt": "2027-01-01T05:48:14.013Z",
+  "lastSyncedAtFormatted": "2027/1/1 14:48:14",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
   "totalCount": 66,
@@ -22,22 +22,22 @@
   ],
   "items": [
     {
-      "id": "live-latentspace-2026-recap",
-      "title": "Latent Space: Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-      "date": "2026/12/31",
+      "id": "live-latentspace-ainews-grok-5",
+      "title": "Latent Space: [AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "date": "2027/01/01",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call ...",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/2026-recap/",
+      "sourceUrl": "https://latent.space/p/ainews-grok-5/",
       "tags": [
         "Latent Space",
         "AI Engineering",
@@ -47,22 +47,22 @@
       "isLiveSynced": true
     },
     {
-      "id": "live-latentspace-ainews-alibaba-ships-the-3-image-model-and-the-1",
-      "title": "Latent Space: [AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "id": "live-latentspace-2026-recap",
+      "title": "Latent Space: Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
       "date": "2026/12/31",
       "category": "industry",
       "categoryLabel": "業界・最新技術",
       "importance": "tech",
       "importanceLabel": "技術解説",
-      "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
-      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
+      "summary": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "impactForStaff": "AIエンジニアリング専門メディア Latent Space「Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in...」。最新のAIエージェント設計・実務適用のトレンドを把握できます。",
       "recommendedFor": [
         "エンジニア",
         "アーキテクト",
         "AI推進担当"
       ],
       "sourceName": "Latent Space Official Feed",
-      "sourceUrl": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "sourceUrl": "https://latent.space/p/2026-recap/",
       "tags": [
         "Latent Space",
         "AI Engineering",
