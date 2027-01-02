@@ -65,9 +65,12 @@ test("pick matches section keys by prefix and returns empty string when missing"
   assert.equal(pick(sections, "所属部署"), "");
 });
 
-test("formatDate formats an ISO timestamp as YYYY/MM/DD", () => {
+test("formatDate formats an ISO timestamp as deterministic JST YYYY/MM/DD and returns empty string for invalid inputs", () => {
   assert.equal(formatDate("2026-05-15T06:00:00Z"), "2026/05/15");
   assert.equal(formatDate("2026-01-05T06:00:00Z"), "2026/01/05");
+  assert.equal(formatDate("2026-05-15T15:30:00Z"), "2026/05/16");
+  assert.equal(formatDate(""), "");
+  assert.equal(formatDate("invalid-date"), "");
 });
 
 test("issueToFeedbackItem parses form fields, strips title prefix, and maps valid metadata", () => {

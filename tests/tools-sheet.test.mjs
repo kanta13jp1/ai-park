@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { csvToTools, parseCsv } from "../src/lib/toolsSheet.ts";
+import { csvToTools, parseCsv, sanitizeManualUrl } from "../src/lib/toolsSheet.ts";
 
 test("parseCsv strips UTF-8 BOM and handles LF and CRLF line endings", () => {
   const lfCsv = "\uFEFFname,form,status\nTool Alpha,Web,利用可能\nTool Beta,CLI,検証中\n";
@@ -125,4 +125,32 @@ test("csvToTools preserves all valid status values and optional fields", () => {
   assert.equal(two.manualUrl, undefined);
   assert.equal(two.statusNote, undefined);
   assert.equal(two.licenseCount, undefined);
+});
+
+test("sanitizeManualUrl rejects unsafe schemes/credentials/traversal and allows safe http(s) or relative paths", () => {
+  assert.equal(sanitizeManualUrl("https://example.com/manual"), "https://example.com/manual");
+  assert.equal(sanitizeManualUrl("http://example.com/manual"), "http://example.com/manual");
+  assert.equal(sanitizeManualUrl("/guides/manual"), "/guides/manual");
+  assert.equal(sanitizeManualUrl("javascript:alert(1)"), undefined);
+  assert.equal(sanitizeManualUrl("data:text/html,<script>alert(1)</script>"), undefined);
+  assert.equal(sanitizeManualUrl("vbscript:msgbox(1)"), undefined);
+  assert.equal(sanitizeManualUrl("//evil.example/manual"), undefined);
+  assert.equal(sanitizeManualUrl("/guides/../secret"), undefined);
+  assert.equal(sanitizeManualUrl("https://user:pass@example.com/manual"), undefined);
+});
+
+test("csvToTools sanitizes manualUrl and clamps Infinity scores to 0", () => {
+  const csv = [
+    "name,status,manualUrl,dev_score,doc_score,research_score,auto_score",
+    "Unsafe Tool,検証中,javascript:alert(1),Infinity,-Infinity,NaN,2",
+    "Relative Tool,利用可能,/guides/manual,3,2,1,0",
+  ].join("\n");
+
+  const [unsafeTool, relTool] = csvToTools(csv);
+  assert.equal(unsafeTool.manualUrl, undefined);
+  assert.deepEqual(
+    [unsafeTool.dev.score, unsafeTool.doc.score, unsafeTool.research.score, unsafeTool.auto.score],
+    [0, 0, 0, 2]
+  );
+  assert.equal(relTool.manualUrl, "/guides/manual");
 });
