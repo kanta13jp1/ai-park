@@ -1,9 +1,9 @@
 {
-  "lastSyncedAt": "2027-01-02T05:14:48.903Z",
-  "lastSyncedAtFormatted": "2027/1/2 14:14:48",
+  "lastSyncedAt": "2027-01-02T13:28:34.149Z",
+  "lastSyncedAtFormatted": "2027/1/2 22:28:34",
   "syncStatus": "live",
   "pipelineVersion": "v1.2-auto",
-  "totalCount": 66,
+  "totalCount": 67,
   "activeSources": [
     "Google DeepMind Official Feed",
     "Google Antigravity Official Feed",
@@ -787,6 +787,31 @@
         "Muse",
         "パーソナルAIエージェント",
         "公式発表"
+      ],
+      "isLiveSynced": true
+    },
+    {
+      "id": "live-importai-import-ai-484-semi-autonomous-ai",
+      "title": "Import AI: Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "date": "2026/12/07",
+      "category": "industry",
+      "categoryLabel": "業界・最新技術",
+      "importance": "tech",
+      "importanceLabel": "技術解説",
+      "summary": "Who decides about the moon?",
+      "impactForStaff": "Import AI「Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for...」。AI安全性・評価ベンチマーク・先端研究の週次トレンドとして共有します。",
+      "recommendedFor": [
+        "エンジニア",
+        "リサーチャー",
+        "企画担当"
+      ],
+      "sourceName": "Import AI Official Feed",
+      "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "tags": [
+        "Import AI",
+        "AI Research",
+        "AI安全性",
+        "先端動向"
       ],
       "isLiveSynced": true
     },
