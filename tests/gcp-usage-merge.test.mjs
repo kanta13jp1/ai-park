@@ -78,3 +78,30 @@ test("mergePreferredGcpUsagePayload falls back cleanly when one side is missing"
   assert.equal(mergePreferredGcpUsagePayload(onlyKv, null), onlyKv);
   assert.equal(mergePreferredGcpUsagePayload(null, null), null);
 });
+
+test("mergePreferredGcpUsagePayload ignores non-existent calendar baselineDate values", () => {
+  const validStatic = {
+    updatedAt: "2026-12-23T01:00:00.000Z",
+    gcpInfo: { baselineDate: "2026-12-23", remainingCreditJpy: 18398.03 },
+  };
+  const invalidFebKv = {
+    updatedAt: "2026-12-22T01:00:00.000Z",
+    gcpInfo: { baselineDate: "2026-02-31", remainingCreditJpy: 100 },
+  };
+  const invalidMonthStatic = {
+    updatedAt: "2026-12-22T01:00:00.000Z",
+    gcpInfo: { baselineDate: "2026-99-99", remainingCreditJpy: 100 },
+  };
+  const validKv = {
+    updatedAt: "2026-12-23T02:00:00.000Z",
+    gcpInfo: { baselineDate: "2026-12-23", remainingCreditJpy: 18000.0 },
+  };
+
+  const preferValidStatic = mergePreferredGcpUsagePayload(invalidFebKv, validStatic);
+  assert.equal(preferValidStatic?.gcpInfo?.baselineDate, "2026-12-23");
+  assert.equal(preferValidStatic?.gcpInfo?.remainingCreditJpy, 18398.03);
+
+  const preferValidKv = mergePreferredGcpUsagePayload(validKv, invalidMonthStatic);
+  assert.equal(preferValidKv, validKv);
+  assert.equal(preferValidKv?.gcpInfo?.remainingCreditJpy, 18000.0);
+});

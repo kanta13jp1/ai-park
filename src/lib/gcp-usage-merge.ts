@@ -15,11 +15,21 @@ export interface GcpUsagePayloadLike {
   [key: string]: unknown;
 }
 
-const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const ISO_DATE_RE = /^(\d{4})-(\d{2})-(\d{2})$/;
+
+function isValidIsoDate(raw: string): boolean {
+  const m = ISO_DATE_RE.exec(raw);
+  if (!m) return false;
+  const y = Number(m[1]);
+  const mo = Number(m[2]);
+  const d = Number(m[3]);
+  const dt = new Date(Date.UTC(y, mo - 1, d));
+  return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;
+}
 
 function getBaselineDate(payload: GcpUsagePayloadLike | null | undefined): string {
   const raw = payload?.gcpInfo?.baselineDate;
-  return typeof raw === "string" && ISO_DATE_RE.test(raw) ? raw : "";
+  return typeof raw === "string" && isValidIsoDate(raw) ? raw : "";
 }
 
 function getUpdatedMs(payload: GcpUsagePayloadLike | null | undefined): number {

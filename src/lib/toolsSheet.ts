@@ -73,9 +73,30 @@ export function parseCsv(text: string): string[][] {
   return rows.filter((r) => r.some((v) => v.trim() !== ""));
 }
 
+export function sanitizeManualUrl(raw: string): string | undefined {
+  const trimmed = raw.trim();
+  if (!trimmed || trimmed.length > 2000) return undefined;
+  if (trimmed.startsWith("/")) {
+    if (trimmed.startsWith("//") || trimmed.includes("..") || /[\r\n\t\\]/.test(trimmed)) {
+      return undefined;
+    }
+    return trimmed;
+  }
+  try {
+    const url = new URL(trimmed);
+    if ((url.protocol === "https:" || url.protocol === "http:") && !url.username && !url.password) {
+      return trimmed;
+    }
+  } catch {
+    return undefined;
+  }
+  return undefined;
+}
+
 const toScore = (v: string): Score => {
   if (v.trim() === "") return 0;
   const n = Number(v);
+  if (!Number.isFinite(n)) return 0;
   return n >= 3 ? 3 : n >= 2 ? 2 : n >= 1 ? 1 : 0;
 };
 
@@ -101,7 +122,7 @@ export function csvToTools(text: string): SheetTool[] {
         initialBg: get(r, "initialBg") || "bg-slate-600 text-white",
         name,
         form: get(r, "form"),
-        manualUrl: get(r, "manualUrl") || undefined,
+        manualUrl: sanitizeManualUrl(get(r, "manualUrl")),
         applyRequired: get(r, "applyRequired").toUpperCase() === "TRUE" || undefined,
         status: (statuses as readonly string[]).includes(status)
           ? (status as SheetTool["status"])

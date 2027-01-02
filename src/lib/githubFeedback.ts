@@ -68,8 +68,20 @@ export function pick(sections: Record<string, string>, prefix: string): string {
 }
 
 export function formatDate(iso: string): string {
+  if (typeof iso !== "string" || !iso.trim()) return "";
   const d = new Date(iso);
-  return `${d.getFullYear()}/${String(d.getMonth() + 1).padStart(2, "0")}/${String(d.getDate()).padStart(2, "0")}`;
+  if (!Number.isFinite(d.getTime())) return "";
+  const parts = new Intl.DateTimeFormat("en", {
+    timeZone: "Asia/Tokyo",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(d);
+  const part = (type: string) => parts.find((p) => p.type === type)?.value ?? "";
+  const year = part("year");
+  const month = part("month");
+  const day = part("day");
+  return year && month && day ? `${year}/${month}/${day}` : "";
 }
 
 export function issueToFeedbackItem(issue: GitHubIssue): GitHubFeedbackItem {
