@@ -3,27 +3,42 @@ name: Deploy Next.js site to Cloudflare Workers
 on:
   push:
     branches: ["main"]
+  pull_request:
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: "cloudflare-portal"
-  cancel-in-progress: false
+  group: >-
+    ${{ github.event_name == 'pull_request' && format('cloudflare-portal-pr-{0}', github.event.pull_request.number) || 'cloudflare-portal' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   deploy-cloudflare-portal:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
 
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
           node-version: "22"
           cache: "npm"
+
+      - name: Classify portal build and deploy scope
+        id: scope
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: node .github/scripts/classify-portal-deploy-scope.mjs
 
       - name: Install dependencies
         run: npm ci
@@ -41,12 +56,14 @@ jobs:
         run: npm run check:gate
 
       - name: Build static export for Cloudflare Workers Portal
+        if: steps.scope.outputs.should_build_deploy == 'true'
         env:
           NODE_ENV: production
         run: npx --no-install next build --webpack
 
       - name: Check Cloudflare deploy credentials
         id: cf-check
+        if: github.event_name != 'pull_request' && steps.scope.outputs.should_build_deploy == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
@@ -59,7 +76,7 @@ jobs:
           fi
 
       - name: Deploy Portal to Cloudflare Workers
-        if: steps.cf-check.outputs.enabled == 'true'
+        if: github.event_name != 'pull_request' && steps.scope.outputs.should_build_deploy == 'true' && steps.cf-check.outputs.enabled == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}

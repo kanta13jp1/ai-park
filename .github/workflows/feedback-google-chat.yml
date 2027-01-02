@@ -17,6 +17,7 @@ jobs:
       contains(github.event.issue.labels.*.name, 'ambassador') ||
       contains(github.event.issue.labels.*.name, 'idea')
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Post to Google Chat
         env:
